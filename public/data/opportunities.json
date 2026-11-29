@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-11-28T16:19:40+05:30",
+  "discoveredAt": "2026-11-29T16:25:48+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,153 @@
     }
   ],
   "discovered": [
+    {
+      "id": "a05b8b7892da8d52",
+      "org": "SIDBI Bank",
+      "post": "SIDBI Bank Jobs Tamil | 68 Officer (Grade A & Grade B) | ₹1,20,000 சம்பளம்! - YouTube",
+      "title": "SIDBI Bank Jobs Recruitment 2026 Tamil | 68 Officer (Grade A & Grade B) Posts | ₹1,20,000 சம்பளம்! - YouTube",
+      "track": "general",
+      "sector": "regulator",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NeU1kV2FDUUVYX3VNNE9ETERIQ1Z0Z1ZsaTRtaGFHZWVZTHM2SGRjWmhEa1VmUlFaalA4MzdWaWYtekFVckppdDRNUkFVOEhacnItOE5XT1BWT2FR?oc=5",
+      "source": "News · grade A regulator",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: grade a",
+        "regulator"
+      ],
+      "status": "open",
+      "publishedAt": "2026-11-26",
+      "firstSeen": "2026-11-29T16:25:48+05:30",
+      "curated": false
+    },
+    {
+      "id": "487e69373d170d01",
+      "org": "District",
+      "post": "District Programme Officer, Sultanpur Anganwadi Sahayika – 106",
+      "title": "District Programme Officer, Sultanpur Anganwadi Sahayika Recruitment 2026 – Apply Online for 106 Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/district-programme-officer-sultanpur-anganwadi-recruitment-2026-3085713",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-11-29",
+      "firstSeen": "2026-11-29T16:25:48+05:30",
+      "curated": false
+    },
+    {
+      "id": "5bd30ea77134c8ff",
+      "org": "Nalanda University Placement Officer",
+      "post": "Nalanda University Placement Officer",
+      "title": "Nalanda University Placement Officer Recruitment 2026 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/nalanda-university-placement-officer-recruitment-2026-3085687",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-11-28",
+      "firstSeen": "2026-11-29T16:25:48+05:30",
+      "curated": false
+    },
+    {
+      "id": "9eab92345236b768",
+      "org": "Greater Chennai Corporation",
+      "post": "Greater Chennai Corporation – Apply Offline 174 Medical Officer, MPHW and More",
+      "title": "Greater Chennai Corporation Recruitment 2026 Notification Out – Apply Offline for 174 Medical Officer, MPHW and More Posts",
+      "track": "general",
+      "sector": "psu",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/greater-chennai-corporation-recruitment-2026-medical-officer-3085657",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 65,
+      "fitWhy": [
+        "role: officer",
+        "psu",
+        "South / all-India"
+      ],
+      "status": "open",
+      "publishedAt": "2026-11-28",
+      "firstSeen": "2026-11-29T16:25:48+05:30",
+      "curated": false
+    },
+    {
+      "id": "3dfeb465738717d6",
+      "org": "DRDO CABS",
+      "post": "DRDO CABS – Apply Offline 3 Consultant, Consultant",
+      "title": "DRDO CABS Recruitment 2026 – Apply Offline for 3 Consultant, Consultant Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/drdo-cabs-recruitment-2026-consultant-technical-consultant-admin-3085347",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: consultant"
+      ],
+      "status": "open",
+      "publishedAt": "2026-11-28",
+      "firstSeen": "2026-11-29T16:25:48+05:30",
+      "curated": false
+    },
+    {
+      "id": "669fbff5783954c9",
+      "org": "APTRANSCO",
+      "post": "APTRANSCO – Apply Offline 4 Deputy Tahsildar / Tahsildar",
+      "title": "APTRANSCO Recruitment 2026 – Apply Offline for 4 Deputy Tahsildar / Tahsildar Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/aptransco-deputy-tahsildar-retd-tahsildar-retd-recruitment-2026-3085365",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: tahsildar"
+      ],
+      "status": "open",
+      "publishedAt": "2026-11-28",
+      "firstSeen": "2026-11-29T16:25:48+05:30",
+      "curated": false
+    },
     {
       "id": "cd5a7a43dc6faaa9",
       "org": "Shubhi",
@@ -10393,7 +10540,7 @@
       "summary": null,
       "id": "portal-86508bc8f443",
       "firstSeen": "2026-11-28T16:19:59+05:30",
-      "lastSeen": "2026-11-28T16:19:59+05:30"
+      "lastSeen": "2026-11-29T16:26:08+05:30"
     },
     {
       "org": "Shree Balaji Employment Services Pvt. Ltd",
@@ -10494,6 +10641,104 @@
       "lastSeen": "2026-11-23T16:39:57+05:30"
     },
     {
+      "org": "nuvama group",
+      "post": "CS Management Trainee - Compliance (Structured Products)",
+      "title": "CS Management Trainee - Compliance (Structured Products)",
+      "sector": "private",
+      "track": "private",
+      "eligibility": "Fresher programme by its title — years of experience not stated in the listing",
+      "experienceText": "not stated",
+      "experienceMinYears": 0.0,
+      "experienceSource": "title",
+      "experienceNote": "Fresher programme by its title — years of experience not stated in the listing",
+      "checkedVia": null,
+      "pay": null,
+      "payLakh": null,
+      "payMinLakh": null,
+      "payMaxLakh": null,
+      "payStated": false,
+      "trust": "verified",
+      "trustWhy": "nuvama",
+      "website": null,
+      "checked": false,
+      "locations": [
+        "Mumbai",
+        "India"
+      ],
+      "link": "https://www.foundit.in/job/cs-management-trainee-compliance-structured-products-nuvama-group-mumbai-india-69952846",
+      "source": "Foundit",
+      "sourceType": "portal",
+      "fit": 60,
+      "fitWhy": [
+        "role: management trainee",
+        "MBA eligible",
+        "private",
+        "pay not listed",
+        "verified employer",
+        "fresher programme by title"
+      ],
+      "status": "open",
+      "postedAt": "2026-11-28",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "curated": false,
+      "kind": "portal",
+      "summary": null,
+      "id": "portal-8e0e80cff24d",
+      "firstSeen": "2026-11-29T16:26:08+05:30",
+      "lastSeen": "2026-11-29T16:26:08+05:30"
+    },
+    {
+      "org": "nuvama group",
+      "post": "Management Trainee - Quant Research",
+      "title": "Management Trainee - Quant Research",
+      "sector": "private",
+      "track": "private",
+      "eligibility": "Fresher programme by its title — years of experience not stated in the listing",
+      "experienceText": "not stated",
+      "experienceMinYears": 0.0,
+      "experienceSource": "title",
+      "experienceNote": "Fresher programme by its title — years of experience not stated in the listing",
+      "checkedVia": null,
+      "pay": null,
+      "payLakh": null,
+      "payMinLakh": null,
+      "payMaxLakh": null,
+      "payStated": false,
+      "trust": "verified",
+      "trustWhy": "nuvama",
+      "website": null,
+      "checked": false,
+      "locations": [
+        "Mumbai",
+        "India"
+      ],
+      "link": "https://www.foundit.in/job/management-trainee-quant-research-nuvama-group-mumbai-india-69987121",
+      "source": "Foundit",
+      "sourceType": "portal",
+      "fit": 60,
+      "fitWhy": [
+        "role: management trainee",
+        "MBA eligible",
+        "private",
+        "pay not listed",
+        "verified employer",
+        "fresher programme by title"
+      ],
+      "status": "open",
+      "postedAt": "2026-11-28",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "curated": false,
+      "kind": "portal",
+      "summary": null,
+      "id": "portal-faea68c5f7a2",
+      "firstSeen": "2026-11-29T16:26:08+05:30",
+      "lastSeen": "2026-11-29T16:26:08+05:30"
+    },
+    {
       "org": "Aditya Birla Group",
       "post": "Sales Trainee - Collections - Retail Telecollections - Chandigarh",
       "title": "Sales Trainee - Collections - Retail Telecollections - Chandigarh",
@@ -10537,7 +10782,7 @@
       "summary": null,
       "id": "portal-ae94c68590cf",
       "firstSeen": "2026-11-28T16:19:59+05:30",
-      "lastSeen": "2026-11-28T16:19:59+05:30"
+      "lastSeen": "2026-11-29T16:26:08+05:30"
     },
     {
       "org": "DP World",
@@ -10586,7 +10831,7 @@
       "summary": null,
       "id": "portal-084617f13573",
       "firstSeen": "2026-11-26T16:56:39+05:30",
-      "lastSeen": "2026-11-28T16:19:59+05:30"
+      "lastSeen": "2026-11-29T16:26:08+05:30"
     },
     {
       "org": "The Muthoot Group",
@@ -10786,7 +11031,7 @@
       "summary": null,
       "id": "portal-ff31c8e8a5e7",
       "firstSeen": "2026-11-20T15:54:37+05:30",
-      "lastSeen": "2026-11-28T16:19:59+05:30"
+      "lastSeen": "2026-11-29T16:26:08+05:30"
     },
     {
       "org": "ReBIT | Reserve Bank Information Technology Pvt. Ltd.",
@@ -10982,7 +11227,7 @@
       "summary": null,
       "id": "portal-7e29a8f427a8",
       "firstSeen": "2026-11-15T15:20:32+05:30",
-      "lastSeen": "2026-11-28T16:19:59+05:30"
+      "lastSeen": "2026-11-29T16:26:08+05:30"
     },
     {
       "org": "Wipro Limited",
@@ -11129,7 +11374,7 @@
       "lastSeen": "2026-11-15T15:20:32+05:30"
     }
   ],
-  "portalAt": "2026-11-28T16:19:59+05:30",
+  "portalAt": "2026-11-29T16:26:08+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -11144,19 +11389,19 @@
     },
     {
       "name": "Glassdoor",
-      "ok": true,
-      "fetched": 30,
-      "errors": 1,
+      "ok": false,
+      "fetched": 0,
+      "errors": 2,
       "error": "blocked (reader: no job links)",
-      "state": "partial",
-      "reason": "some queries failed",
-      "scanned": 30
+      "state": "blocked",
+      "reason": "reader: no job links",
+      "scanned": 0
     },
     {
       "name": "Naukri",
       "ok": false,
       "fetched": 0,
-      "errors": 5,
+      "errors": 8,
       "error": "blocked (recaptcha) — 406 Client Error: Not Acceptable for url: https://www.naukri",
       "state": "blocked",
       "reason": "recaptcha",
@@ -11165,32 +11410,32 @@
     {
       "name": "Foundit",
       "ok": true,
-      "fetched": 313,
+      "fetched": 320,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 313
+      "scanned": 320
     },
     {
       "name": "Unstop",
       "ok": true,
-      "fetched": 356,
+      "fetched": 355,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 356
+      "scanned": 355
     },
     {
       "name": "LinkedIn",
       "ok": true,
-      "fetched": 80,
-      "errors": 2,
+      "fetched": 40,
+      "errors": 6,
       "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
       "state": "partial",
       "reason": "some queries failed",
-      "scanned": 80
+      "scanned": 40
     },
     {
       "name": "Internshala",
@@ -11216,7 +11461,7 @@
       "name": "TimesJobs",
       "ok": false,
       "fetched": 0,
-      "errors": 7,
+      "errors": 4,
       "error": "blocked (listing loads client-side)",
       "state": "blocked",
       "reason": "listing loads client-sid",
@@ -11234,13 +11479,13 @@
     },
     {
       "name": "Freshersworld",
-      "ok": false,
-      "fetched": 0,
-      "errors": 6,
-      "error": "blocked (http 403)",
-      "state": "blocked",
-      "reason": "http 403",
-      "scanned": 0
+      "ok": true,
+      "fetched": 120,
+      "errors": 0,
+      "error": null,
+      "state": "ok",
+      "reason": null,
+      "scanned": 120
     },
     {
       "name": "Adzuna",

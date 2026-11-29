@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-28T16:17:44+05:30",
+  "updatedAt": "2026-11-29T16:23:53+05:30",
   "baseline": false,
   "updates": [
     {
-      "id": "0c049c5288a83106",
+      "id": "47b93a3159a70187",
       "examId": "pfrda-grade-a-2026",
       "title": "Recruitment of Grade A (Assistant...",
-      "url": "http://ibpsreg.ibps.in/pfrdajul26/oecla_nov26/login.php?appid=4e5b9d7c7360448fd110dbb610d4b684",
+      "url": "https://www.pfrda.org.in/en/web/pfrda/w/recruitment-of-grade-a-assistant-manager-2026-information-handout-for-phase-ii",
       "source": "PFRDA careers",
       "publishedAt": null,
-      "firstSeen": "2026-11-28T16:17:44+05:30",
+      "firstSeen": "2026-11-29T16:23:53+05:30",
       "kind": "other",
       "alsoIn": 4
     },
@@ -644,7 +644,7 @@
       "firstSeen": "2026-11-16T15:35:46+05:30",
       "publisher": "Adda247",
       "kind": "cut-off",
-      "alsoIn": 14
+      "alsoIn": 15
     },
     {
       "id": "79d3780612ffde62",
@@ -788,7 +788,7 @@
       "firstSeen": "2026-11-11T15:17:10+05:30",
       "publisher": "Career Power",
       "kind": "notification",
-      "alsoIn": 16
+      "alsoIn": 17
     },
     {
       "id": "e59cba7045e0a07c",
@@ -824,7 +824,7 @@
       "firstSeen": "2026-11-12T15:40:06+05:30",
       "publisher": "India Today",
       "kind": "result",
-      "alsoIn": 17
+      "alsoIn": 18
     },
     {
       "id": "adda70bc9162a4c8",
@@ -860,7 +860,7 @@
       "firstSeen": "2026-11-10T15:47:33+05:30",
       "publisher": "Education Times",
       "kind": "admit-card",
-      "alsoIn": 70
+      "alsoIn": 74
     },
     {
       "id": "ebc9090c35be358f",
@@ -1203,7 +1203,7 @@
       "firstSeen": "2026-11-05T15:17:19+05:30",
       "publisher": "The Times of India",
       "kind": "answer-key",
-      "alsoIn": 23
+      "alsoIn": 24
     },
     {
       "id": "937f4a42e9d47e46",
@@ -1623,7 +1623,7 @@
       "firstSeen": "2026-11-03T15:26:47+05:30",
       "publisher": "Jagran Josh",
       "kind": "exam-date",
-      "alsoIn": 15
+      "alsoIn": 17
     },
     {
       "id": "8632c69031c36bde",
@@ -1695,7 +1695,7 @@
       "firstSeen": "2026-10-31T14:15:56+05:30",
       "publisher": "Jagran Josh",
       "kind": "notification",
-      "alsoIn": 8
+      "alsoIn": 9
     },
     {
       "id": "cd131c7f3cbf09be",
@@ -1899,7 +1899,7 @@
       "firstSeen": "2026-10-26T13:33:59+05:30",
       "publisher": "EdexLive",
       "kind": "notification",
-      "alsoIn": 16
+      "alsoIn": 17
     },
     {
       "id": "35c8768885fda087",
@@ -2247,7 +2247,7 @@
       "firstSeen": "2026-10-18T12:54:04+05:30",
       "publisher": "Moneycontrol.com",
       "kind": "notification",
-      "alsoIn": 26
+      "alsoIn": 27
     },
     {
       "id": "307f72dfb095c2e4",
@@ -2511,7 +2511,7 @@
       "firstSeen": "2026-11-06T15:15:28+05:30",
       "publisher": "Jagran Josh",
       "kind": "admit-card",
-      "alsoIn": 16
+      "alsoIn": 17
     },
     {
       "id": "a12c8c03d6e37cfd",
@@ -2619,7 +2619,7 @@
       "firstSeen": "2026-10-15T12:00:19+05:30",
       "publisher": "India Today",
       "kind": "admit-card",
-      "alsoIn": 61
+      "alsoIn": 62
     },
     {
       "id": "ad5c82470d7b07a0",
@@ -3075,7 +3075,7 @@
       "firstSeen": "2026-11-20T15:52:38+05:30",
       "publisher": "Jagran Josh",
       "kind": "admit-card",
-      "alsoIn": 10
+      "alsoIn": 11
     },
     {
       "id": "03d8a245c14a9b55",
@@ -3709,90 +3709,6 @@
       "firstSeen": "2026-10-29T14:20:10+05:30",
       "publisher": "Careers360",
       "kind": "exam-date",
-      "alsoIn": 1
-    },
-    {
-      "id": "ea192a218df32117",
-      "examId": "upsc-epfo-apfc-2026",
-      "title": "UPSC Assistant Professor Recruitment 2026 Out for 64 Vacancies, Apply Online Link and Fees",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbXh0bGJmd1dnSDVfWXM4ckthUUl2RmE2cVdMX2lpTGpTNVozaGIwbFNnRzE0d1UxY0JIQ1RZdFRiRkprTlZDU1J1YjdpbGMxTExZMDFla2Y4b1ZrNi1mRFUwa3VSZ3ZxamQwUEhaZ1RoTW54RERYSVBhT0lHU1JWM0dVd0g0QkEweG03VjJnR1JuV3NRaGRFa2NqQS1uTm1LdW95UkNqUDBReDBKdFptbFFTWFBibjFKZ09SNzVXNWZicEszcHc?oc=5",
-      "source": "UPSC EPFO news (Google News)",
-      "publishedAt": "2026-09-29",
-      "firstSeen": "2026-10-15T08:13:17+05:30",
-      "publisher": "Adda247",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "a55ab763b3e1815b",
-      "examId": "appsc-group1-2026",
-      "title": "AP Universities Recruitment 2026: APPSC announces Exam Dates for Assistant Professor and RGUKT AP Lecturer",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdWJ4TURCVmtTVFFGTGRkMExzVWJtT08xeUVBcE1XVUIwOUhMcUZnT05Tdk9vOExqVVprLS0wRG5CZk96MC1UOWJRQXNwOHMtNnZzNGxfd0Y1a2ZFWGRtQ2ZuR081WW5ER08xSmQ3SDZZT012Yk9CZnF6VEVpcDEydGU2NHo0Rk5qU3oxU05Pa3B4N1JMRjY0eXVKck1renBHdEMyX1BSWkpEUXRuVUUxS1RFNHNneU0zbkpZd2tscGgzcGZnSVRnMWpDT1F2cDNaOWfSAd8BQVVfeXFMTllsSU4xdmd2bGdiOUpfVk1CR1FDcEN6RWhJb3NZYmJtclVWOUs5S21Id0NOZ2lYZklEcG1LSkwtM2w4WEV4NWxodVJzRng3bzJocXR2N3o1b3Y0cHc0ampubmFseTUtbEw5ak1RQmNwMlh4Y19LTWIzMXVucTdkSVlVTGVVbGpSZGxoY0ZQMk9IWHFDTDFzR24yS3Z3MVFGZDcxRk1XU3dva2x0XzBidnh4bjl0b3FBQVRrM2Y1TlQ2a2JERTJlOEtaSjNzMkNrS1RTOExwR0dRR010UUR2WQ?oc=5",
-      "source": "APPSC news (Google News)",
-      "publishedAt": "2026-09-29",
-      "firstSeen": "2026-10-15T03:59:13+05:30",
-      "publisher": "EdexLive",
-      "kind": "exam-date",
-      "alsoIn": 1
-    },
-    {
-      "id": "c9c0f81bbbd931ba",
-      "examId": "appsc-group1-2026",
-      "title": "AP Scientific Assistant Recruitment 2026 Notification Out For 43 Posts, Apply Online, Eligibility",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSGpPUjNtMmlVSW52TW5uZGFyazJOLXgzdE9scEYyT28xc1dsT1d3Z2RtazdESTVPenh2ZVl4RjZYbHpiREdhRGpSTFEtYVU3SUFvQWNlV3ZKM3hINVRHdEhkbVVDazcxVUw4RzllbUpsaFdKcW5jeEl4dEZjQ3BKVXc3ckdJS18tMU1Pc1BaUGZiMFU?oc=5",
-      "source": "APPSC news (Google News)",
-      "publishedAt": "2026-09-29",
-      "firstSeen": "2026-10-15T03:59:13+05:30",
-      "publisher": "Adda247",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "69a8dc2fe0e4ce38",
-      "examId": "ssc-cgl-2026",
-      "title": "SSC CGL Exam 2026: Tier 1 from tomorrow; check shift timings, documents, exam-day guidelines",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTDhPblIzRVFHeW9xNHpqSXJxM3JRSW5QWVBMTWZjdUNFVm14MnNTOVlsX3dzY3V5Qko0bnJLSW9leHVQdVFTajZ2SFNRTDF6WFpvTlIyUWhwN0JQYzVhN1BBRl9tR2k2Wl9uYXRrdFRBbmMyVVB4R2xSZnNUQkFxSE05M0N0NjhOdWJVdDBfUHc1MkFZTW52OVJRZVJqSDQzWnBJekNxZHgyOVVwR1R1RzcxLVJSdnJVNTN0TzJLZ2VWUTZlTWw4NG5aMzg0ejN3QmxUUU9xcjA2Z3fSAeABQVVfeXFMTzU3N3ZTNDlfejMwcjFZLUxWQWIzY2NYN3hlbFVlcnVLVEI4U0dtclBuVjR4eVVTelp4cjNtMm1WRG1kZkdHRXJWVVF0bktEVVBrZjIxNlE5R2xZTk1zeTZvS1JXcGhUR0o3bVl2NUZRSWFMenZySVh5b2tEaFBnTmR4OUlLTk9pSmRYb0E2SlRDRXRJY0F2MERjbnB1U0NMWXhPekxCMkptT1NzMTVidENfZ0UxVjF6U2t2bVZOOW5VVW9fWjNIS1F6REZKdXBEYTY1WGRJWElzUjBSUmRpWXc?oc=5",
-      "source": "SSC news (Google News)",
-      "publishedAt": "2026-09-29",
-      "firstSeen": "2026-10-15T03:42:48+05:30",
-      "publisher": "Careers360",
-      "kind": "exam-date",
-      "alsoIn": 1
-    },
-    {
-      "id": "967c568baf44e447",
-      "examId": "ssc-cgl-2026",
-      "title": "SSC CGL Tier 1 Exam 2026 From Tomorrow; Check Shift Timings & Guidelines to Follow",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMl9iU3J2R19pQVdoY09ZMnlMMWNaaEM5aVVFa3pHc1JIY1FCWnlIdjM5MkJRN0Q1WTc0S25GZWtXeUtFRGJwcmt5RG42WWZTMVB4UE1kU3lnV3htLUQ4aFVMTDhoQkNZRkFhQUhFWVRXclF4UnU2NGcwSFJUWFhjMTl0aG9FLVZiRDRubnh1REVxRXlMeXpYY0s2aDZWd3J1VDJGRU1LcS1kdG1KN0d6Vk02RnlXUmN4VWVsN0Z4em11bVZyMnN4QlR6d2NjeGVqbkE?oc=5",
-      "source": "SSC news (Google News)",
-      "publishedAt": "2026-09-29",
-      "firstSeen": "2026-10-15T03:42:48+05:30",
-      "publisher": "Shiksha",
-      "kind": "exam-date",
-      "alsoIn": 17
-    },
-    {
-      "id": "4920e65d1edc6a00",
-      "examId": "uiic-ao-2026",
-      "title": "UIIC AO Recruitment 2026 Last Date Extended - Apply Online for 225 Administrative Officer Posts",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY0VIRW1qaDE0alJadzExZ1c1RlVZZXR5SWFnSndkRVliTlI1TUt4b1BiV18tQXpQclVEb3Z5akgzaWY3cjB1Nlo0NWZqSU94U1RxUS02eXM0WjRlNnNOcGRhbUF4R0RPLUQtWktEQ09FWFBzV2RKRzlHNUc3MHU2VUhfSklJLWxWY3U1dWN5OGgwN3JUWFowbHl3WGhBLWxzTUJQUEs1TWI4TkloakFBanRaeXA4RDAx?oc=5",
-      "source": "UIIC news (Google News)",
-      "publishedAt": "2026-09-29",
-      "firstSeen": "2026-10-15T12:00:19+05:30",
-      "publisher": "FreeJobAlert.Com",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "6381f9bcee3383c7",
-      "examId": "uiic-ao-2026",
-      "title": "UIIC AO Recruitment 2026 Notification Out for 225 Posts, Apply Online",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOVNqRGlISUVMc1l3Qy1PVXloUWtXZk5HSi1UT3dqLXZaUTdEUnp1Q0g0czQ1V3VKSDhmdndvZHl6Mk9sQklsRHBIYjlMbmdqOFZpdWhac3VjaTlITWQ1azg3emVQWnJpaW4zVGpGeXpEeXFaeGlSdmE3U3lmZ0oyU2duUzcydzQwQ1ZQRWszQkRJZ0pBWGpVQ2w4dVAzSUtk?oc=5",
-      "source": "UIIC news (Google News)",
-      "publishedAt": "2026-09-29",
-      "firstSeen": "2026-10-16T12:58:53+05:30",
-      "publisher": "KollegeApply News",
-      "kind": "notification",
       "alsoIn": 1
     }
   ]
