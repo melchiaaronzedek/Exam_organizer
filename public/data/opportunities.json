@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-11-29T16:25:48+05:30",
+  "discoveredAt": "2026-11-30T17:41:40+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,54 @@
     }
   ],
   "discovered": [
+    {
+      "id": "07d236138dd74bcd",
+      "org": "WBPSC",
+      "post": "WBPSC – 237 Veterinary Officer, Assistant Director and More",
+      "title": "WBPSC Recruitment 2026 – Apply Online for 237 Veterinary Officer, Assistant Director and More Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/wbpsc-recruitment-2026-apply-online-for-237-veterinary-officer-assistant-director-and-more-posts-3085936",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-11-30",
+      "firstSeen": "2026-11-30T17:41:40+05:30",
+      "curated": false
+    },
+    {
+      "id": "93076c494584f318",
+      "org": "DH&FW Samiti Cooch Behar",
+      "post": "DH&FW Samiti Cooch Behar – 63 Staff Nurse, Medical Officer Ayush and More",
+      "title": "DH&FW Samiti Cooch Behar Recruitment 2026 – Apply Online for 63 Staff Nurse, Medical Officer Ayush and More Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/dh-fw-samiti-cooch-behar-recruitment-2026-staff-nurse-3085127",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-11-30",
+      "firstSeen": "2026-11-30T17:41:40+05:30",
+      "curated": false
+    },
     {
       "id": "a05b8b7892da8d52",
       "org": "SIDBI Bank",
@@ -10540,7 +10588,7 @@
       "summary": null,
       "id": "portal-86508bc8f443",
       "firstSeen": "2026-11-28T16:19:59+05:30",
-      "lastSeen": "2026-11-29T16:26:08+05:30"
+      "lastSeen": "2026-11-30T17:42:03+05:30"
     },
     {
       "org": "Shree Balaji Employment Services Pvt. Ltd",
@@ -10641,6 +10689,100 @@
       "lastSeen": "2026-11-23T16:39:57+05:30"
     },
     {
+      "org": "NLC India Limited",
+      "post": "Graduate Executive Trainee",
+      "title": "Graduate Executive Trainee",
+      "sector": "private",
+      "track": "private",
+      "eligibility": "Fresher programme by its title — years of experience not stated in the listing",
+      "experienceText": "not stated",
+      "experienceMinYears": 0.0,
+      "experienceSource": "title",
+      "experienceNote": "Fresher programme by its title — years of experience not stated in the listing",
+      "checkedVia": null,
+      "pay": null,
+      "payLakh": null,
+      "payMinLakh": null,
+      "payMaxLakh": null,
+      "payStated": false,
+      "trust": "verified",
+      "trustWhy": "nlc",
+      "website": null,
+      "checked": false,
+      "locations": [
+        "Cuddalore"
+      ],
+      "link": "https://unstop.com/jobs/graduate-executive-trainee-nlc-india-limited-1829973",
+      "source": "Unstop",
+      "sourceType": "portal",
+      "fit": 55,
+      "fitWhy": [
+        "role: executive trainee",
+        "graduate eligible",
+        "private",
+        "pay not listed",
+        "verified employer",
+        "fresher programme by title"
+      ],
+      "status": "open",
+      "postedAt": null,
+      "applyCloses": "2026-12-17",
+      "examDate": null,
+      "examDateType": "tba",
+      "curated": false,
+      "kind": "portal",
+      "summary": "NLC India Limited is hiring for the role of Graduate Executive Trainee (GET)! Responsibilities of the Candidate: Undergo one year of training as a Graduate Executive Trainee. Work in assigned areas such as Thermal Power Stations, Mines and Allied Services, Renewable Energy Projects and Planning, or Services and",
+      "id": "portal-ba2de918d571",
+      "firstSeen": "2026-11-30T17:42:03+05:30",
+      "lastSeen": "2026-11-30T17:42:03+05:30"
+    },
+    {
+      "org": "Aditya Birla Capital",
+      "post": "Sales Trainee - Collections - Retail Telecollections - Chandigarh",
+      "title": "Sales Trainee - Collections - Retail Telecollections - Chandigarh",
+      "sector": "private",
+      "track": "private",
+      "eligibility": "Fresher OK — the listing says 0 to 4 Yrs",
+      "experienceText": "0 to 4 Yrs",
+      "experienceMinYears": 0.0,
+      "experienceSource": "listing",
+      "experienceNote": "Fresher OK — the listing says 0 to 4 Yrs",
+      "checkedVia": null,
+      "pay": null,
+      "payLakh": null,
+      "payMinLakh": null,
+      "payMaxLakh": null,
+      "payStated": false,
+      "trust": "verified",
+      "trustWhy": "aditya birla",
+      "website": null,
+      "checked": false,
+      "locations": [
+        "Chandigarh"
+      ],
+      "link": "https://www.shine.com/jobs/sales-trainee-collections-retail-telecollections-chandigarh/aditya-birla-capital/20166792",
+      "source": "Shine",
+      "sourceType": "portal",
+      "fit": 10,
+      "fitWhy": [
+        "private",
+        "pay not listed",
+        "verified employer",
+        "fresher OK"
+      ],
+      "status": "open",
+      "postedAt": null,
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "curated": false,
+      "kind": "portal",
+      "summary": null,
+      "id": "portal-69c99a0a7d81",
+      "firstSeen": "2026-11-30T17:42:03+05:30",
+      "lastSeen": "2026-11-30T17:42:03+05:30"
+    },
+    {
       "org": "nuvama group",
       "post": "CS Management Trainee - Compliance (Structured Products)",
       "title": "CS Management Trainee - Compliance (Structured Products)",
@@ -10687,7 +10829,7 @@
       "summary": null,
       "id": "portal-8e0e80cff24d",
       "firstSeen": "2026-11-29T16:26:08+05:30",
-      "lastSeen": "2026-11-29T16:26:08+05:30"
+      "lastSeen": "2026-11-30T17:42:03+05:30"
     },
     {
       "org": "nuvama group",
@@ -10736,7 +10878,7 @@
       "summary": null,
       "id": "portal-faea68c5f7a2",
       "firstSeen": "2026-11-29T16:26:08+05:30",
-      "lastSeen": "2026-11-29T16:26:08+05:30"
+      "lastSeen": "2026-11-30T17:42:03+05:30"
     },
     {
       "org": "Aditya Birla Group",
@@ -10782,7 +10924,7 @@
       "summary": null,
       "id": "portal-ae94c68590cf",
       "firstSeen": "2026-11-28T16:19:59+05:30",
-      "lastSeen": "2026-11-29T16:26:08+05:30"
+      "lastSeen": "2026-11-30T17:42:03+05:30"
     },
     {
       "org": "DP World",
@@ -10831,7 +10973,7 @@
       "summary": null,
       "id": "portal-084617f13573",
       "firstSeen": "2026-11-26T16:56:39+05:30",
-      "lastSeen": "2026-11-29T16:26:08+05:30"
+      "lastSeen": "2026-11-30T17:42:03+05:30"
     },
     {
       "org": "The Muthoot Group",
@@ -10883,7 +11025,7 @@
       "summary": "This job is provided by apna.co Key responsibilitiesDrive gold loan business acquisition and achieve assigned business targets. Support customer sourcing, lead generation, field activities, and business development. Manage customer relationships and ensure quality customer service. Drive collection follow-ups, overdue",
       "id": "portal-4be3f151b5cd",
       "firstSeen": "2026-11-26T16:56:39+05:30",
-      "lastSeen": "2026-11-28T16:19:59+05:30"
+      "lastSeen": "2026-11-30T17:42:03+05:30"
     },
     {
       "org": "Marriott International",
@@ -11031,7 +11173,7 @@
       "summary": null,
       "id": "portal-ff31c8e8a5e7",
       "firstSeen": "2026-11-20T15:54:37+05:30",
-      "lastSeen": "2026-11-29T16:26:08+05:30"
+      "lastSeen": "2026-11-30T17:42:03+05:30"
     },
     {
       "org": "ReBIT | Reserve Bank Information Technology Pvt. Ltd.",
@@ -11227,7 +11369,7 @@
       "summary": null,
       "id": "portal-7e29a8f427a8",
       "firstSeen": "2026-11-15T15:20:32+05:30",
-      "lastSeen": "2026-11-29T16:26:08+05:30"
+      "lastSeen": "2026-11-30T17:42:03+05:30"
     },
     {
       "org": "Wipro Limited",
@@ -11374,7 +11516,7 @@
       "lastSeen": "2026-11-15T15:20:32+05:30"
     }
   ],
-  "portalAt": "2026-11-29T16:26:08+05:30",
+  "portalAt": "2026-11-30T17:42:03+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -11401,7 +11543,7 @@
       "name": "Naukri",
       "ok": false,
       "fetched": 0,
-      "errors": 8,
+      "errors": 6,
       "error": "blocked (recaptcha) — 406 Client Error: Not Acceptable for url: https://www.naukri",
       "state": "blocked",
       "reason": "recaptcha",
@@ -11410,32 +11552,32 @@
     {
       "name": "Foundit",
       "ok": true,
-      "fetched": 320,
+      "fetched": 318,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 320
+      "scanned": 318
     },
     {
       "name": "Unstop",
       "ok": true,
-      "fetched": 355,
+      "fetched": 356,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 355
+      "scanned": 356
     },
     {
       "name": "LinkedIn",
       "ok": true,
-      "fetched": 40,
-      "errors": 6,
+      "fetched": 80,
+      "errors": 2,
       "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
       "state": "partial",
       "reason": "some queries failed",
-      "scanned": 40
+      "scanned": 80
     },
     {
       "name": "Internshala",
@@ -11461,7 +11603,7 @@
       "name": "TimesJobs",
       "ok": false,
       "fetched": 0,
-      "errors": 4,
+      "errors": 7,
       "error": "blocked (listing loads client-side)",
       "state": "blocked",
       "reason": "listing loads client-sid",
@@ -11479,13 +11621,13 @@
     },
     {
       "name": "Freshersworld",
-      "ok": true,
-      "fetched": 120,
-      "errors": 0,
-      "error": null,
-      "state": "ok",
-      "reason": null,
-      "scanned": 120
+      "ok": false,
+      "fetched": 0,
+      "errors": 6,
+      "error": "blocked (http 403)",
+      "state": "blocked",
+      "reason": "http 403",
+      "scanned": 0
     },
     {
       "name": "Adzuna",
