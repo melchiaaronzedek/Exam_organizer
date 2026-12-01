@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-11-30T17:41:40+05:30",
+  "discoveredAt": "2026-12-02T01:21:12+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,296 @@
     }
   ],
   "discovered": [
+    {
+      "id": "06ad167ec8254779",
+      "org": "RBI Grade A",
+      "post": "RBI Grade A General Officer ; Check Eligibility & Other Details Here - Jagran Josh",
+      "title": "RBI Grade A Notification 2026 OUT for General Officer Posts; Check Eligibility & Other Details Here - Jagran Josh",
+      "track": "general",
+      "sector": "regulator",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLVlvZ2MyZGZxcUlwS1RRZEV6dHBsNEh1WTVwdVN2NkxPOW9naUJTcE42aEtvVU5VWko2b09MUlJVX3AtSlAyek1XSDFZcFRzOVBfVGdrOHN3RmhTZGpxb2hrczlhVV9Mc2I2c0RkU3hLdDlxTmdzRHJtY2xhNmVIZi15akhhRmNtWHRVZXZYdVVrQ1JkNzRvUHg5TGptOUVDaV84S29KblJqeVZ1MWZSNTVkZmxhc2ozeXVGZU1CYVhreUN3bjd2Qm5pSE9kcThvVmY3U21XeWxBczFBY1JPcNIB5wFBVV95cUxNTlVDQ0R4dFBwZnFEOTQ0Q0tUMTFnR0FqdkI2Y0wtM2hFSy1JanhLeDFuMjFCS1FPQzh2T1Juckw0OVZoTUpZY3laaWpabXZoU2hnd1NaUjFLb1VQd3JuZjZIVmd5cWtHR0tEUFViR1FYcXA3NnVlTXRfTEFqVTZTTkEyT0JHV3FZbWJBdmNYSG56eTBPTjZfS0taSFppUTJJQUR6YXB5ckRHbW5DbGs3UjA3OGM3Nkx4MjN5WXg0UWVmcXJQMFNoWHFkbi1Ob1FVTHdMQUJnRlotdFBrSEdPc201Mk8wOHM?oc=5",
+      "source": "News · grade A regulator",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: grade a",
+        "regulator"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-01",
+      "firstSeen": "2026-12-02T01:21:12+05:30",
+      "curated": false
+    },
+    {
+      "id": "23fa5cabfbf417c8",
+      "org": "Balmer Lawrie",
+      "post": "Balmer Lawrie – 13 Deputy Manager, Assistant Manager and More",
+      "title": "Balmer Lawrie Recruitment 2026 – Apply Online for 13 Deputy Manager, Assistant Manager and More Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/balmer-lawrie-recruitment-2026-deputy-manager-3086546",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: assistant manager"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-01",
+      "firstSeen": "2026-12-02T01:21:12+05:30",
+      "curated": false
+    },
+    {
+      "id": "eb79afbfb0cb0cb3",
+      "org": "DSHM",
+      "post": "DSHM – 800 Pharmacist, Medical Officer and More",
+      "title": "DSHM Recruitment 2026 – Apply Online for 800 Pharmacist, Medical Officer and More Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/dshm-recruitment-2026-pharmacist-medical-officer-3086540",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-01",
+      "firstSeen": "2026-12-02T01:21:12+05:30",
+      "curated": false
+    },
+    {
+      "id": "7795ec27e49ae875",
+      "org": "GIPE Chief Academic Officer",
+      "post": "GIPE Chief Academic Officer",
+      "title": "GIPE Chief Academic Officer Recruitment 2026 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/gipe-chief-academic-officer-cao-recruitment-2026-3086538",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-01",
+      "firstSeen": "2026-12-02T01:21:12+05:30",
+      "curated": false
+    },
+    {
+      "id": "e43fdc955625964b",
+      "org": "GIPE",
+      "post": "GIPE Alumni Relations & Development Officer",
+      "title": "GIPE Alumni Relations & Development Officer Recruitment 2026 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/gipe-alumni-relations-development-officer-recruitment-2026-3086534",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-01",
+      "firstSeen": "2026-12-02T01:21:12+05:30",
+      "curated": false
+    },
+    {
+      "id": "06d1296f0198e205",
+      "org": "A-1",
+      "post": "A-1 Facility and Property Managers Scientific Officer",
+      "title": "A-1 Facility and Property Managers Scientific Officer Recruitment 2026 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/a-1-facility-and-property-managers-scientific-officer-recruitment-2026-3086526",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-01",
+      "firstSeen": "2026-12-02T01:21:12+05:30",
+      "curated": false
+    },
+    {
+      "id": "9d0158e4b4887e30",
+      "org": "NITW Visiting Consultant",
+      "post": "NITW Visiting Consultant",
+      "title": "NITW Visiting Consultant Recruitment 2026 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/nitw-visiting-consultant-architect-recruitment-2026-3086518",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: consultant"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-01",
+      "firstSeen": "2026-12-02T01:21:12+05:30",
+      "curated": false
+    },
+    {
+      "id": "351111fef02b3280",
+      "org": "OCAC",
+      "post": "OCAC – 9 Software Engineer, Assistant Manager",
+      "title": "OCAC Recruitment 2026 – Apply Online for 9 Software Engineer, Assistant Manager Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/ocac-recruitment-2026-software-engineer-and-assistant-manager-3086510",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: assistant manager"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-01",
+      "firstSeen": "2026-12-02T01:21:12+05:30",
+      "curated": false
+    },
+    {
+      "id": "e6acd61857a58986",
+      "org": "District",
+      "post": "District Basic Education Officer, Bahraich – Apply Offline 26 Academic Resource Person",
+      "title": "District Basic Education Officer, Bahraich Recruitment 2026 – Apply Offline for 26 Academic Resource Person Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/district-basic-education-officer-bahraich-recruitment-2026-academic-3086500",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-01",
+      "firstSeen": "2026-12-02T01:21:12+05:30",
+      "curated": false
+    },
+    {
+      "id": "b4d497b2746e6761",
+      "org": "NGT Consultant",
+      "post": "NGT Consultant – Apply Offline",
+      "title": "NGT Consultant Recruitment 2026 – Apply Offline",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/ngt-consultant-recruitment-2026-3086492",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: consultant"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-01",
+      "firstSeen": "2026-12-02T01:21:12+05:30",
+      "curated": false
+    },
+    {
+      "id": "b416d8d1b496f3ae",
+      "org": "OPSC Insurance Medical Officer",
+      "post": "OPSC Insurance Medical Officer – 58",
+      "title": "OPSC Insurance Medical Officer Recruitment 2026 – Apply Online for 58 Posts",
+      "track": "general",
+      "sector": "insurance",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/opsc-insurance-medical-officer-recruitment-2026-3086482",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 55,
+      "fitWhy": [
+        "role: officer",
+        "insurance"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-01",
+      "firstSeen": "2026-12-02T01:21:12+05:30",
+      "curated": false
+    },
+    {
+      "id": "eef49d48114b7f09",
+      "org": "NIMS Liaison Officer",
+      "post": "NIMS Liaison Officer – Apply Offline",
+      "title": "NIMS Liaison Officer Recruitment 2026 – Apply Offline",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/nims-liaison-officer-recruitment-2026-3086478",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-01",
+      "firstSeen": "2026-12-02T01:21:12+05:30",
+      "curated": false
+    },
     {
       "id": "07d236138dd74bcd",
       "org": "WBPSC",
@@ -10588,7 +10878,7 @@
       "summary": null,
       "id": "portal-86508bc8f443",
       "firstSeen": "2026-11-28T16:19:59+05:30",
-      "lastSeen": "2026-11-30T17:42:03+05:30"
+      "lastSeen": "2026-12-02T01:21:14+05:30"
     },
     {
       "org": "Shree Balaji Employment Services Pvt. Ltd",
@@ -10780,7 +11070,7 @@
       "summary": null,
       "id": "portal-69c99a0a7d81",
       "firstSeen": "2026-11-30T17:42:03+05:30",
-      "lastSeen": "2026-11-30T17:42:03+05:30"
+      "lastSeen": "2026-12-02T01:21:14+05:30"
     },
     {
       "org": "nuvama group",
@@ -10829,7 +11119,7 @@
       "summary": null,
       "id": "portal-8e0e80cff24d",
       "firstSeen": "2026-11-29T16:26:08+05:30",
-      "lastSeen": "2026-11-30T17:42:03+05:30"
+      "lastSeen": "2026-12-02T01:21:14+05:30"
     },
     {
       "org": "nuvama group",
@@ -10878,7 +11168,7 @@
       "summary": null,
       "id": "portal-faea68c5f7a2",
       "firstSeen": "2026-11-29T16:26:08+05:30",
-      "lastSeen": "2026-11-30T17:42:03+05:30"
+      "lastSeen": "2026-12-02T01:21:14+05:30"
     },
     {
       "org": "Aditya Birla Group",
@@ -10924,7 +11214,7 @@
       "summary": null,
       "id": "portal-ae94c68590cf",
       "firstSeen": "2026-11-28T16:19:59+05:30",
-      "lastSeen": "2026-11-30T17:42:03+05:30"
+      "lastSeen": "2026-12-02T01:21:14+05:30"
     },
     {
       "org": "DP World",
@@ -10973,7 +11263,7 @@
       "summary": null,
       "id": "portal-084617f13573",
       "firstSeen": "2026-11-26T16:56:39+05:30",
-      "lastSeen": "2026-11-30T17:42:03+05:30"
+      "lastSeen": "2026-12-02T01:21:14+05:30"
     },
     {
       "org": "The Muthoot Group",
@@ -11025,7 +11315,7 @@
       "summary": "This job is provided by apna.co Key responsibilitiesDrive gold loan business acquisition and achieve assigned business targets. Support customer sourcing, lead generation, field activities, and business development. Manage customer relationships and ensure quality customer service. Drive collection follow-ups, overdue",
       "id": "portal-4be3f151b5cd",
       "firstSeen": "2026-11-26T16:56:39+05:30",
-      "lastSeen": "2026-11-30T17:42:03+05:30"
+      "lastSeen": "2026-12-02T01:21:14+05:30"
     },
     {
       "org": "Marriott International",
@@ -11173,7 +11463,7 @@
       "summary": null,
       "id": "portal-ff31c8e8a5e7",
       "firstSeen": "2026-11-20T15:54:37+05:30",
-      "lastSeen": "2026-11-30T17:42:03+05:30"
+      "lastSeen": "2026-12-02T01:21:14+05:30"
     },
     {
       "org": "ReBIT | Reserve Bank Information Technology Pvt. Ltd.",
@@ -11369,7 +11659,7 @@
       "summary": null,
       "id": "portal-7e29a8f427a8",
       "firstSeen": "2026-11-15T15:20:32+05:30",
-      "lastSeen": "2026-11-30T17:42:03+05:30"
+      "lastSeen": "2026-12-02T01:21:14+05:30"
     },
     {
       "org": "Wipro Limited",
@@ -11516,7 +11806,7 @@
       "lastSeen": "2026-11-15T15:20:32+05:30"
     }
   ],
-  "portalAt": "2026-11-30T17:42:03+05:30",
+  "portalAt": "2026-12-02T01:21:14+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -11524,9 +11814,9 @@
       "ok": false,
       "fetched": 0,
       "errors": 3,
-      "error": "blocked (cloudflare: just a moment)",
+      "error": "blocked (reader http 401)",
       "state": "blocked",
-      "reason": "cloudflare: just a momen",
+      "reason": "reader http 401",
       "scanned": 0
     },
     {
@@ -11534,16 +11824,16 @@
       "ok": false,
       "fetched": 0,
       "errors": 2,
-      "error": "blocked (reader: no job links)",
+      "error": "blocked (reader http 401)",
       "state": "blocked",
-      "reason": "reader: no job links",
+      "reason": "reader http 401",
       "scanned": 0
     },
     {
       "name": "Naukri",
       "ok": false,
       "fetched": 0,
-      "errors": 6,
+      "errors": 8,
       "error": "blocked (recaptcha) — 406 Client Error: Not Acceptable for url: https://www.naukri",
       "state": "blocked",
       "reason": "recaptcha",
@@ -11552,32 +11842,32 @@
     {
       "name": "Foundit",
       "ok": true,
-      "fetched": 318,
+      "fetched": 315,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 318
+      "scanned": 315
     },
     {
       "name": "Unstop",
       "ok": true,
-      "fetched": 356,
+      "fetched": 353,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 356
+      "scanned": 353
     },
     {
       "name": "LinkedIn",
       "ok": true,
-      "fetched": 80,
-      "errors": 2,
-      "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
-      "state": "partial",
-      "reason": "some queries failed",
-      "scanned": 80
+      "fetched": 100,
+      "errors": 0,
+      "error": null,
+      "state": "ok",
+      "reason": null,
+      "scanned": 100
     },
     {
       "name": "Internshala",
@@ -11603,10 +11893,10 @@
       "name": "TimesJobs",
       "ok": false,
       "fetched": 0,
-      "errors": 7,
-      "error": "blocked (listing loads client-side)",
+      "errors": 2,
+      "error": "blocked (reader http 401)",
       "state": "blocked",
-      "reason": "listing loads client-sid",
+      "reason": "reader http 401",
       "scanned": 0
     },
     {
@@ -11621,13 +11911,13 @@
     },
     {
       "name": "Freshersworld",
-      "ok": false,
-      "fetched": 0,
-      "errors": 6,
-      "error": "blocked (http 403)",
-      "state": "blocked",
-      "reason": "http 403",
-      "scanned": 0
+      "ok": true,
+      "fetched": 120,
+      "errors": 0,
+      "error": null,
+      "state": "ok",
+      "reason": null,
+      "scanned": 120
     },
     {
       "name": "Adzuna",
