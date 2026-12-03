@@ -1,15 +1,15 @@
 {
-  "lastRun": "2026-12-02T01:19:42+05:30",
+  "lastRun": "2026-12-03T06:28:45+05:30",
   "sources": [
     {
       "name": "SSC notice board",
       "examId": "ssc-cgl-2026",
       "url": "https://ssc.gov.in/home/notice-board",
-      "ok": false,
-      "error": "reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://ssc.gov.in/home/notice-board",
-      "items": 0,
-      "via": "direct",
-      "checkedAt": "2026-12-02T01:19:42+05:30"
+      "ok": true,
+      "error": null,
+      "items": 1,
+      "via": "reader",
+      "checkedAt": "2026-12-03T06:28:45+05:30"
     },
     {
       "name": "SSC news (Google News)",
@@ -17,19 +17,19 @@
       "url": "https://news.google.com/rss/search?q=%22SSC+CGL%22+2026&hl=en-IN&gl=IN&ceid=IN:en",
       "ok": true,
       "error": null,
-      "items": 39,
+      "items": 37,
       "via": "rss",
-      "checkedAt": "2026-12-02T01:19:42+05:30"
+      "checkedAt": "2026-12-03T06:28:45+05:30"
     },
     {
       "name": "IOCL latest job openings",
       "examId": "iocl-marketing-officer-2026",
       "url": "https://iocl.com/latest-job-opening",
-      "ok": false,
-      "error": "reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://iocl.com/latest-job-opening",
+      "ok": true,
+      "error": null,
       "items": 0,
-      "via": "direct",
-      "checkedAt": "2026-12-02T01:19:42+05:30"
+      "via": "reader",
+      "checkedAt": "2026-12-03T06:28:45+05:30"
     },
     {
       "name": "IOCL news (Google News)",
@@ -37,19 +37,19 @@
       "url": "https://news.google.com/rss/search?q=IOCL+recruitment+executives+2026+result&hl=en-IN&gl=IN&ceid=IN:en",
       "ok": true,
       "error": null,
-      "items": 15,
+      "items": 30,
       "via": "rss",
-      "checkedAt": "2026-12-02T01:19:42+05:30"
+      "checkedAt": "2026-12-03T06:28:45+05:30"
     },
     {
       "name": "CONCOR careers",
       "examId": "concor-mt-2026",
       "url": "https://concorindia.co.in/careers.asp",
       "ok": false,
-      "error": "direct: HTTPSConnectionPool(host='concorindia.co.in', port=443): Max retries exceeded with url: /careers.asp | reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://concorindia.co.",
+      "error": "direct: HTTPSConnectionPool(host='concorindia.co.in', port=443): Max retries exceeded with url: /careers.asp",
       "items": 0,
-      "via": null,
-      "checkedAt": "2026-12-02T01:19:42+05:30"
+      "via": "reader",
+      "checkedAt": "2026-12-03T06:28:45+05:30"
     },
     {
       "name": "CONCOR news (Google News)",
@@ -57,19 +57,19 @@
       "url": "https://news.google.com/rss/search?q=CONCOR+management+trainee+2026&hl=en-IN&gl=IN&ceid=IN:en",
       "ok": true,
       "error": null,
-      "items": 12,
+      "items": 11,
       "via": "rss",
-      "checkedAt": "2026-12-02T01:19:42+05:30"
+      "checkedAt": "2026-12-03T06:28:45+05:30"
     },
     {
       "name": "UIIC recruitment",
       "examId": "uiic-ao-2026",
       "url": "https://uiic.co.in/en/recruitment",
       "ok": false,
-      "error": "direct: 403 Client Error: Forbidden for url: https://uiic.co.in/en/recruitment | reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://uiic.co.in/en/recruitment",
+      "error": "direct: 403 Client Error: Forbidden for url: https://uiic.co.in/en/recruitment | reader: 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://uiic.co.in/en/recruitment",
       "items": 0,
       "via": null,
-      "checkedAt": "2026-12-02T01:19:42+05:30"
+      "checkedAt": "2026-12-03T06:28:45+05:30"
     },
     {
       "name": "UIIC news (Google News)",
@@ -77,19 +77,19 @@
       "url": "https://news.google.com/rss/search?q=UIIC+AO+2026&hl=en-IN&gl=IN&ceid=IN:en",
       "ok": true,
       "error": null,
-      "items": 40,
+      "items": 39,
       "via": "rss",
-      "checkedAt": "2026-12-02T01:19:42+05:30"
+      "checkedAt": "2026-12-03T06:28:45+05:30"
     },
     {
       "name": "PFRDA careers",
       "examId": "pfrda-grade-a-2026",
       "url": "https://www.pfrda.org.in/index1.cshtml?lsid=1255",
-      "ok": false,
-      "error": "direct: 404 Client Error: Not Found for url: https://www.pfrda.org.in/index1.cshtml?lsid=1255 | reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.pfrda.org.in/index1.cshtml",
-      "items": 0,
-      "via": null,
-      "checkedAt": "2026-12-02T01:19:42+05:30"
+      "ok": true,
+      "error": null,
+      "items": 4,
+      "via": "reader",
+      "checkedAt": "2026-12-03T06:28:46+05:30"
     },
     {
       "name": "PFRDA news (Google News)",
@@ -97,9 +97,9 @@
       "url": "https://news.google.com/rss/search?q=PFRDA+grade+A+2026&hl=en-IN&gl=IN&ceid=IN:en",
       "ok": true,
       "error": null,
-      "items": 36,
+      "items": 28,
       "via": "rss",
-      "checkedAt": "2026-12-02T01:19:42+05:30"
+      "checkedAt": "2026-12-03T06:28:46+05:30"
     },
     {
       "name": "AAI recruitment",
@@ -109,7 +109,7 @@
       "error": null,
       "items": 1,
       "via": "direct",
-      "checkedAt": "2026-12-02T01:19:43+05:30"
+      "checkedAt": "2026-12-03T06:28:46+05:30"
     },
     {
       "name": "AAI news (Google News)",
@@ -117,9 +117,9 @@
       "url": "https://news.google.com/rss/search?q=AAI+junior+executive+2026+admit+card&hl=en-IN&gl=IN&ceid=IN:en",
       "ok": true,
       "error": null,
-      "items": 36,
+      "items": 37,
       "via": "rss",
-      "checkedAt": "2026-12-02T01:19:43+05:30"
+      "checkedAt": "2026-12-03T06:28:46+05:30"
     },
     {
       "name": "UPSC what's new",
@@ -129,7 +129,7 @@
       "error": null,
       "items": 1,
       "via": "direct",
-      "checkedAt": "2026-12-02T01:19:43+05:30"
+      "checkedAt": "2026-12-03T06:28:46+05:30"
     },
     {
       "name": "UPSC EPFO news (Google News)",
@@ -137,19 +137,19 @@
       "url": "https://news.google.com/rss/search?q=UPSC+EPFO+APFC+2026&hl=en-IN&gl=IN&ceid=IN:en",
       "ok": true,
       "error": null,
-      "items": 40,
+      "items": 38,
       "via": "rss",
-      "checkedAt": "2026-12-02T01:19:43+05:30"
+      "checkedAt": "2026-12-03T06:28:46+05:30"
     },
     {
       "name": "NICL recruitment",
       "examId": "nicl-ao-2026",
       "url": "https://nationalinsurance.nic.co.in/en/recruitment",
       "ok": false,
-      "error": "direct: HTTPSConnectionPool(host='nationalinsurance.nic.co.in', port=443): Max retries exceeded with url: /e | reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://nationalinsuran",
+      "error": "direct: HTTPSConnectionPool(host='nationalinsurance.nic.co.in', port=443): Max retries exceeded with url: /e | reader: 503 Server Error: Service Unavailable for url: https://r.jina.ai/https://national",
       "items": 0,
       "via": null,
-      "checkedAt": "2026-12-02T01:19:43+05:30"
+      "checkedAt": "2026-12-03T06:28:46+05:30"
     },
     {
       "name": "NICL news (Google News)",
@@ -159,17 +159,17 @@
       "error": null,
       "items": 38,
       "via": "rss",
-      "checkedAt": "2026-12-02T01:19:43+05:30"
+      "checkedAt": "2026-12-03T06:28:46+05:30"
     },
     {
       "name": "Press Council openings",
       "examId": "pci-aso-2026",
       "url": "https://presscouncil.nic.in/Content/Openings.aspx",
       "ok": false,
-      "error": "direct: HTTPSConnectionPool(host='presscouncil.nic.in', port=443): Max retries exceeded with url: /Content/O | reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://presscouncil.ni",
+      "error": "direct: HTTPSConnectionPool(host='presscouncil.nic.in', port=443): Max retries exceeded with url: /Content/O | reader: 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://pressco",
       "items": 0,
       "via": null,
-      "checkedAt": "2026-12-02T01:19:43+05:30"
+      "checkedAt": "2026-12-03T06:28:47+05:30"
     },
     {
       "name": "PCI news (Google News)",
@@ -177,19 +177,19 @@
       "url": "https://news.google.com/rss/search?q=%22Press+Council+of+India%22+recruitment+2026&hl=en-IN&gl=IN&ceid=IN:en",
       "ok": true,
       "error": null,
-      "items": 5,
+      "items": 6,
       "via": "rss",
-      "checkedAt": "2026-12-02T01:19:44+05:30"
+      "checkedAt": "2026-12-03T06:28:50+05:30"
     },
     {
       "name": "APPSC notifications",
       "examId": "appsc-group1-2026",
       "url": "https://psc.ap.gov.in/Notifications",
       "ok": false,
-      "error": "direct: HTTPSConnectionPool(host='psc.ap.gov.in', port=443): Max retries exceeded with url: /Notifications ( | reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://psc.ap.gov.in/N",
+      "error": "direct: HTTPSConnectionPool(host='psc.ap.gov.in', port=443): Max retries exceeded with url: /Notifications ( | reader: 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://psc.ap.",
       "items": 0,
       "via": null,
-      "checkedAt": "2026-12-02T01:19:44+05:30"
+      "checkedAt": "2026-12-03T06:28:51+05:30"
     },
     {
       "name": "APPSC news (Google News)",
@@ -199,17 +199,17 @@
       "error": null,
       "items": 38,
       "via": "rss",
-      "checkedAt": "2026-12-02T01:19:46+05:30"
+      "checkedAt": "2026-12-03T06:28:51+05:30"
     },
     {
       "name": "SSC home",
       "examId": "ssc-cgl-2026",
       "url": "https://ssc.gov.in/",
-      "ok": false,
-      "error": "reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://ssc.gov.in/",
-      "items": 0,
-      "via": "direct",
-      "checkedAt": "2026-12-02T01:19:46+05:30"
+      "ok": true,
+      "error": null,
+      "items": 1,
+      "via": "reader",
+      "checkedAt": "2026-12-03T06:28:51+05:30"
     },
     {
       "name": "SSC Southern Region",
@@ -219,27 +219,27 @@
       "error": null,
       "items": 3,
       "via": "direct",
-      "checkedAt": "2026-12-02T01:19:46+05:30"
+      "checkedAt": "2026-12-03T06:28:51+05:30"
     },
     {
       "name": "IOCL careers",
       "examId": "iocl-marketing-officer-2026",
       "url": "https://iocl.com/careers",
-      "ok": false,
-      "error": "reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://iocl.com/careers",
+      "ok": true,
+      "error": null,
       "items": 0,
-      "via": "direct",
-      "checkedAt": "2026-12-02T01:19:47+05:30"
+      "via": "reader",
+      "checkedAt": "2026-12-03T06:28:53+05:30"
     },
     {
       "name": "UIIC careers",
       "examId": "uiic-ao-2026",
       "url": "https://uiic.co.in/en/career",
       "ok": false,
-      "error": "direct: 403 Client Error: Forbidden for url: https://uiic.co.in/en/career | reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://uiic.co.in/en/career",
+      "error": "direct: 403 Client Error: Forbidden for url: https://uiic.co.in/en/career | reader: 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://uiic.co.in/en/career",
       "items": 0,
       "via": null,
-      "checkedAt": "2026-12-02T01:19:47+05:30"
+      "checkedAt": "2026-12-03T06:28:54+05:30"
     },
     {
       "name": "PFRDA home",
@@ -247,9 +247,9 @@
       "url": "https://www.pfrda.org.in/",
       "ok": true,
       "error": null,
-      "items": 5,
+      "items": 4,
       "via": "direct",
-      "checkedAt": "2026-12-02T01:19:47+05:30"
+      "checkedAt": "2026-12-03T06:28:54+05:30"
     },
     {
       "name": "AAI CBT notices",
@@ -259,47 +259,47 @@
       "error": null,
       "items": 1,
       "via": "direct",
-      "checkedAt": "2026-12-02T01:19:49+05:30"
+      "checkedAt": "2026-12-03T06:28:56+05:30"
     },
     {
       "name": "UPSC active exams",
       "examId": "upsc-epfo-apfc-2026",
       "url": "https://upsc.gov.in/examinations/active-examinations",
       "ok": false,
-      "error": "direct: 404 Client Error: Not Found for url: https://www.upsc.gov.in/examinations/active-examinations/ | reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://upsc.gov.in/examinati",
+      "error": "direct: 404 Client Error: Not Found for url: https://www.upsc.gov.in/examinations/active-examinations/",
       "items": 0,
-      "via": null,
-      "checkedAt": "2026-12-02T01:19:49+05:30"
+      "via": "reader",
+      "checkedAt": "2026-12-03T06:28:56+05:30"
     },
     {
       "name": "NICL home",
       "examId": "nicl-ao-2026",
       "url": "https://nationalinsurance.nic.co.in/",
-      "ok": false,
-      "error": "direct: HTTPSConnectionPool(host='nationalinsurance.nic.co.in', port=443): Max retries exceeded with url: /  | reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://nationalinsuran",
-      "items": 0,
-      "via": null,
-      "checkedAt": "2026-12-02T01:19:49+05:30"
+      "ok": true,
+      "error": null,
+      "items": 1,
+      "via": "reader",
+      "checkedAt": "2026-12-03T06:28:57+05:30"
     },
     {
       "name": "Press Council home",
       "examId": "pci-aso-2026",
       "url": "https://presscouncil.nic.in/",
-      "ok": false,
-      "error": "direct: HTTPSConnectionPool(host='presscouncil.nic.in', port=443): Max retries exceeded with url: / (Caused  | reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://presscouncil.ni",
-      "items": 0,
-      "via": null,
-      "checkedAt": "2026-12-02T01:19:51+05:30"
+      "ok": true,
+      "error": null,
+      "items": 3,
+      "via": "reader",
+      "checkedAt": "2026-12-03T06:28:57+05:30"
     },
     {
       "name": "APPSC home",
       "examId": "appsc-group1-2026",
       "url": "https://psc.ap.gov.in/",
       "ok": false,
-      "error": "direct: HTTPSConnectionPool(host='psc.ap.gov.in', port=443): Max retries exceeded with url: / (Caused by Con | reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://psc.ap.gov.in/",
+      "error": "direct: HTTPSConnectionPool(host='psc.ap.gov.in', port=443): Max retries exceeded with url: / (Caused by Con",
       "items": 0,
-      "via": null,
-      "checkedAt": "2026-12-02T01:19:52+05:30"
+      "via": "reader",
+      "checkedAt": "2026-12-03T06:28:59+05:30"
     },
     {
       "name": "APPSC exam news (Google News)",
@@ -307,9 +307,9 @@
       "url": "https://news.google.com/rss/search?q=APPSC+Group-1+prelims+2026+exam+date&hl=en-IN&gl=IN&ceid=IN:en",
       "ok": true,
       "error": null,
-      "items": 40,
+      "items": 38,
       "via": "rss",
-      "checkedAt": "2026-12-02T01:19:52+05:30"
+      "checkedAt": "2026-12-03T06:29:01+05:30"
     },
     {
       "name": "SSC CGL Tier 2 news (Google News)",
@@ -317,9 +317,9 @@
       "url": "https://news.google.com/rss/search?q=SSC+CGL+2026+tier+2+date+OR+result+OR+answer+key&hl=en-IN&gl=IN&ceid=IN:en",
       "ok": true,
       "error": null,
-      "items": 34,
+      "items": 36,
       "via": "rss",
-      "checkedAt": "2026-12-02T01:19:52+05:30"
+      "checkedAt": "2026-12-03T06:29:01+05:30"
     },
     {
       "name": "LIC HFL news (Google News)",
@@ -327,29 +327,29 @@
       "url": "https://news.google.com/rss/search?q=%22LIC+HFL%22+OR+%22LIC+Housing+Finance%22+management+trainee+2026&hl=en-IN&gl=IN&ceid=IN:en",
       "ok": true,
       "error": null,
-      "items": 9,
+      "items": 24,
       "via": "rss",
-      "checkedAt": "2026-12-02T01:19:53+05:30"
+      "checkedAt": "2026-12-03T06:29:02+05:30"
     },
     {
       "name": "LIC HFL careers",
       "examId": "lic-hfl-mt-2026",
       "url": "https://www.lichousing.com/careers",
-      "ok": false,
-      "error": "reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.lichousing.com/careers",
+      "ok": true,
+      "error": null,
       "items": 0,
-      "via": "direct",
-      "checkedAt": "2026-12-02T01:19:53+05:30"
+      "via": "reader",
+      "checkedAt": "2026-12-03T06:29:02+05:30"
     },
     {
       "name": "CWC careers",
       "examId": "cwc-am-general-2026",
       "url": "https://cewacor.nic.in/index.php?page=career",
       "ok": false,
-      "error": "direct: HTTPSConnectionPool(host='cewacor.nic.in', port=443): Max retries exceeded with url: /index.php?page | reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://cewacor.nic.in/",
+      "error": "direct: HTTPSConnectionPool(host='cewacor.nic.in', port=443): Max retries exceeded with url: /index.php?page",
       "items": 0,
-      "via": null,
-      "checkedAt": "2026-12-02T01:19:55+05:30"
+      "via": "reader",
+      "checkedAt": "2026-12-03T06:29:11+05:30"
     },
     {
       "name": "CWC news (Google News)",
@@ -357,9 +357,9 @@
       "url": "https://news.google.com/rss/search?q=%22Central+Warehousing+Corporation%22+OR+%22CWC%22+assistant+manager+2026&hl=en-IN&gl=IN&ceid=IN:en",
       "ok": true,
       "error": null,
-      "items": 25,
+      "items": 22,
       "via": "rss",
-      "checkedAt": "2026-12-02T01:19:55+05:30"
+      "checkedAt": "2026-12-03T06:29:13+05:30"
     }
   ]
 }
