@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-12-04T09:03:03+05:30",
+  "discoveredAt": "2026-12-05T16:37:29+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,127 @@
     }
   ],
   "discovered": [
+    {
+      "id": "fee07a22e2d758b8",
+      "org": "National Seeds Corporation",
+      "post": "National Seeds Corporation , 177 - Adda247",
+      "title": "National Seeds Corporation Recruitment 2026, Apply Online for 177 Posts - Adda247",
+      "track": "marketing",
+      "sector": "psu",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcmRQSERMYTRKTGlSRi0zOWxZU0FZWkYtSm53UTlEV0xsVUxROGNqM3FlcUxERk1IOVlLTTZsN2JUc19aOGZRZTBwOGk2TlU3NUVSSHYyVFozNDJ2c1BQb1plQXVqUDJCbFhDcTdSNm50TDBPX3BLSndJTlRBMkNadHVrQU9qd0F5?oc=5",
+      "source": "News · management trainee MBA",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: marketing",
+        "psu"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-05",
+      "firstSeen": "2026-12-05T16:37:29+05:30",
+      "curated": false
+    },
+    {
+      "id": "0af5691e382ddab8",
+      "org": "NRIDA",
+      "post": "NRIDA Experts/Consultants",
+      "title": "NRIDA Experts/Consultants Recruitment 2026 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/nrida-experts-consultants-recruitment-2026-3088056",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: consultant"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-05",
+      "firstSeen": "2026-12-05T16:37:29+05:30",
+      "curated": false
+    },
+    {
+      "id": "1fb509ebb7cc14d0",
+      "org": "Surajpur",
+      "post": "Surajpur VB-G RAM G Selection List - Programme Officer, Assistant Programmer & Accountant PDF",
+      "title": "Surajpur VB-G RAM G Selection List 2026 Out - Programme Officer, Assistant Programmer & Accountant PDF",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/surajpur-vb-g-ram-g-programme-officer-assistant-programmer-selection-list-2026-3088054",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-05",
+      "firstSeen": "2026-12-05T16:37:29+05:30",
+      "curated": false
+    },
+    {
+      "id": "203cda70cbaa59d5",
+      "org": "UHF Young Professional I",
+      "post": "UHF Young Professional I – Apply Offline",
+      "title": "UHF Young Professional I Recruitment 2026 – Apply Offline",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/uhf-young-professional-i-yp-i-recruitment-2026-3088041",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: young professional"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-05",
+      "firstSeen": "2026-12-05T16:37:29+05:30",
+      "curated": false
+    },
+    {
+      "id": "7257e3427a673969",
+      "org": "RGUKT Residential Medical Officer",
+      "post": "RGUKT Residential Medical Officer – Apply Offline",
+      "title": "RGUKT Residential Medical Officer Recruitment 2026 – Apply Offline",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/rgukt-residential-medical-officer-recruitment-2026-3088033",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-05",
+      "firstSeen": "2026-12-05T16:37:29+05:30",
+      "curated": false
+    },
     {
       "id": "c4697e13fcd9eaf5",
       "org": "Satara DCCB Data Protection Officer",
@@ -10950,7 +11071,7 @@
       "summary": "Truva - Valuation Analyst 0 - 3 yrs 16-18 LPA Mumbai/Bangalore Posted 1 day ago Valuation Data Analytics Market Research + 1 Posted 1 day ago",
       "id": "portal-bff8fde38b29",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-04T09:03:22+05:30"
+      "lastSeen": "2026-12-05T16:37:49+05:30"
     },
     {
       "org": "2070 Health",
@@ -11051,54 +11172,6 @@
       "lastSeen": "2026-11-18T16:10:03+05:30"
     },
     {
-      "org": "SKILLVENTORY",
-      "post": "Business Analyst",
-      "title": "Business Analyst",
-      "sector": "private",
-      "track": "private",
-      "eligibility": "Fresher OK — the listing says 0 Yrs",
-      "experienceText": "0 Yrs",
-      "experienceMinYears": 0.0,
-      "experienceSource": "listing",
-      "experienceNote": "Fresher OK — the listing says 0 Yrs",
-      "checkedVia": null,
-      "pay": "₹10–16 LPA",
-      "payLakh": 10.0,
-      "payMinLakh": 10.0,
-      "payMaxLakh": 16.0,
-      "payStated": true,
-      "trust": "unverified",
-      "trustWhy": null,
-      "website": null,
-      "checked": false,
-      "locations": [
-        "Bangalore"
-      ],
-      "link": "https://www.shine.com/jobs/business-analyst/skillventory/20001654",
-      "source": "Shine",
-      "sourceType": "portal",
-      "fit": 85,
-      "fitWhy": [
-        "role: business analyst",
-        "private",
-        "South / all-India",
-        "pay ₹10–16 LPA",
-        "employer not in the known list",
-        "fresher OK"
-      ],
-      "status": "open",
-      "postedAt": null,
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "curated": false,
-      "kind": "portal",
-      "summary": null,
-      "id": "portal-8d0b9a30e30a",
-      "firstSeen": "2026-11-04T15:17:38+05:30",
-      "lastSeen": "2026-11-18T16:10:03+05:30"
-    },
-    {
       "org": "Intrepo",
       "post": "Associate Product Manager",
       "title": "Associate Product Manager",
@@ -11142,7 +11215,7 @@
       "summary": "Associate Product Manager (APM) | Remote | Freshers Welcome No resume shortlisting here. Every applicant takes the same 10-minute video assessment, so your skills speak first, not your college name. ABOUT US We're an early-stage, founder-led tech startup based in Delhi NCR, building a consumer internet product for",
       "id": "portal-1546c181f5c6",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-04T09:03:22+05:30"
+      "lastSeen": "2026-12-05T16:37:49+05:30"
     },
     {
       "org": "Staunch Jobs",
@@ -11191,7 +11264,7 @@
       "summary": null,
       "id": "portal-86508bc8f443",
       "firstSeen": "2026-11-28T16:19:59+05:30",
-      "lastSeen": "2026-12-04T09:03:22+05:30"
+      "lastSeen": "2026-12-05T16:37:49+05:30"
     },
     {
       "org": "Shree Balaji Employment Services Pvt. Ltd",
@@ -11292,6 +11365,203 @@
       "lastSeen": "2026-11-23T16:39:57+05:30"
     },
     {
+      "org": "Malabar Gold",
+      "post": "Management Trainee",
+      "title": "Management Trainee",
+      "sector": "private",
+      "track": "private",
+      "eligibility": "Fresher programme by its title — years of experience not stated in the listing",
+      "experienceText": "not stated",
+      "experienceMinYears": 0.0,
+      "experienceSource": "title",
+      "experienceNote": "Fresher programme by its title — years of experience not stated in the listing",
+      "checkedVia": null,
+      "pay": null,
+      "payLakh": null,
+      "payMinLakh": null,
+      "payMaxLakh": null,
+      "payStated": false,
+      "trust": "verified",
+      "trustWhy": "malabar gold",
+      "website": null,
+      "checked": false,
+      "locations": [
+        "India"
+      ],
+      "link": "https://www.foundit.in/job/management-trainee-malabar-gold-india-70121406",
+      "source": "Foundit",
+      "sourceType": "portal",
+      "fit": 60,
+      "fitWhy": [
+        "role: management trainee",
+        "MBA eligible",
+        "private",
+        "pay not listed",
+        "verified employer",
+        "fresher programme by title"
+      ],
+      "status": "open",
+      "postedAt": "2026-12-04",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "curated": false,
+      "kind": "portal",
+      "summary": null,
+      "id": "portal-bc5259268532",
+      "firstSeen": "2026-12-05T16:37:49+05:30",
+      "lastSeen": "2026-12-05T16:37:49+05:30"
+    },
+    {
+      "org": "Bajaj Finserv Atom",
+      "post": "Management Trainee",
+      "title": "Management Trainee",
+      "sector": "private",
+      "track": "private",
+      "eligibility": "Fresher OK — the listing says entry level",
+      "experienceText": "entry level",
+      "experienceMinYears": 0.0,
+      "experienceSource": "listing",
+      "experienceNote": "Fresher OK — the listing says entry level",
+      "checkedVia": "page",
+      "pay": null,
+      "payLakh": null,
+      "payMinLakh": null,
+      "payMaxLakh": null,
+      "payStated": false,
+      "trust": "verified",
+      "trustWhy": "bajaj",
+      "website": null,
+      "checked": true,
+      "locations": [
+        "Pune Division",
+        "Maharashtra",
+        "India"
+      ],
+      "link": "https://in.linkedin.com/jobs/view/management-trainee-at-bajaj-finserv-atom-4497736354",
+      "source": "LinkedIn",
+      "sourceType": "portal",
+      "fit": 70,
+      "fitWhy": [
+        "role: management trainee",
+        "MBA eligible",
+        "private",
+        "pay not listed",
+        "verified employer",
+        "fresher OK",
+        "listing opened and checked"
+      ],
+      "status": "open",
+      "postedAt": "2026-12-05",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "curated": false,
+      "kind": "portal",
+      "summary": "Location Name: Pune Corporate Office - Fountainhead Job Purpose “This position is open with Bajaj Finance ltd.” Show more Show less",
+      "id": "portal-70cf53fdf471",
+      "firstSeen": "2026-12-05T16:37:49+05:30",
+      "lastSeen": "2026-12-05T16:37:49+05:30"
+    },
+    {
+      "org": "Bajaj finserv (mahagaon)",
+      "post": "Management Trainee",
+      "title": "Management Trainee",
+      "sector": "private",
+      "track": "private",
+      "eligibility": "Fresher OK — the listing says entry level",
+      "experienceText": "entry level",
+      "experienceMinYears": 0.0,
+      "experienceSource": "listing",
+      "experienceNote": "Fresher OK — the listing says entry level",
+      "checkedVia": "page",
+      "pay": null,
+      "payLakh": null,
+      "payMinLakh": null,
+      "payMaxLakh": null,
+      "payStated": false,
+      "trust": "verified",
+      "trustWhy": "bajaj",
+      "website": null,
+      "checked": true,
+      "locations": [
+        "Bulandshahr",
+        "Uttar Pradesh",
+        "India"
+      ],
+      "link": "https://in.linkedin.com/jobs/view/management-trainee-at-bajaj-finserv-mahagaon-4497735393",
+      "source": "LinkedIn",
+      "sourceType": "portal",
+      "fit": 70,
+      "fitWhy": [
+        "role: management trainee",
+        "MBA eligible",
+        "private",
+        "pay not listed",
+        "verified employer",
+        "fresher OK",
+        "listing opened and checked"
+      ],
+      "status": "open",
+      "postedAt": "2026-12-05",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "curated": false,
+      "kind": "portal",
+      "summary": "Location Name: Jahangirabad Job Purpose “This position is open with Bajaj Finance ltd.” Duties And Responsibilities NA Show more Show less",
+      "id": "portal-5e7b763dacdc",
+      "firstSeen": "2026-12-05T16:37:49+05:30",
+      "lastSeen": "2026-12-05T16:37:49+05:30"
+    },
+    {
+      "org": "Aditya Birla Capital",
+      "post": "Sales Trainee - Bangalore",
+      "title": "Sales Trainee - Bangalore",
+      "sector": "private",
+      "track": "private",
+      "eligibility": "Fresher OK — the listing says 0 to 4 Yrs",
+      "experienceText": "0 to 4 Yrs",
+      "experienceMinYears": 0.0,
+      "experienceSource": "listing",
+      "experienceNote": "Fresher OK — the listing says 0 to 4 Yrs",
+      "checkedVia": null,
+      "pay": null,
+      "payLakh": null,
+      "payMinLakh": null,
+      "payMaxLakh": null,
+      "payStated": false,
+      "trust": "verified",
+      "trustWhy": "aditya birla",
+      "website": null,
+      "checked": false,
+      "locations": [
+        "All India"
+      ],
+      "link": "https://www.shine.com/jobs/sales-trainee-bangalore/aditya-birla-capital/20183527",
+      "source": "Shine",
+      "sourceType": "portal",
+      "fit": 20,
+      "fitWhy": [
+        "private",
+        "South / all-India",
+        "pay not listed",
+        "verified employer",
+        "fresher OK"
+      ],
+      "status": "open",
+      "postedAt": null,
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "curated": false,
+      "kind": "portal",
+      "summary": null,
+      "id": "portal-00663d6a5184",
+      "firstSeen": "2026-12-05T16:37:49+05:30",
+      "lastSeen": "2026-12-05T16:37:49+05:30"
+    },
+    {
       "org": "Cushman & Wakefield",
       "post": "Management Trainee",
       "title": "Management Trainee",
@@ -11339,7 +11609,7 @@
       "summary": null,
       "id": "portal-ec7a817dd7ae",
       "firstSeen": "2026-12-04T09:03:22+05:30",
-      "lastSeen": "2026-12-04T09:03:22+05:30"
+      "lastSeen": "2026-12-05T16:37:49+05:30"
     },
     {
       "org": "Genpact",
@@ -11390,7 +11660,7 @@
       "summary": "Ready to shape the future of work? At Genpact, we don’t just adapt to change—we drive it. AI and digital innovation are redefining industries, and we’re leading the charge. Genpact’s AI Gigafactory, our industry-first accelerator, is an example of how we’re scaling advanced technology solutions to help global",
       "id": "portal-c2dca6e2fe4c",
       "firstSeen": "2026-12-04T09:03:22+05:30",
-      "lastSeen": "2026-12-04T09:03:22+05:30"
+      "lastSeen": "2026-12-05T16:37:49+05:30"
     },
     {
       "org": "NLC India Limited",
@@ -11484,7 +11754,7 @@
       "summary": null,
       "id": "portal-69c99a0a7d81",
       "firstSeen": "2026-11-30T17:42:03+05:30",
-      "lastSeen": "2026-12-03T06:30:59+05:30"
+      "lastSeen": "2026-12-05T16:37:49+05:30"
     },
     {
       "org": "nuvama group",
@@ -11533,7 +11803,7 @@
       "summary": null,
       "id": "portal-8e0e80cff24d",
       "firstSeen": "2026-11-29T16:26:08+05:30",
-      "lastSeen": "2026-12-04T09:03:22+05:30"
+      "lastSeen": "2026-12-05T16:37:49+05:30"
     },
     {
       "org": "nuvama group",
@@ -11628,7 +11898,7 @@
       "summary": null,
       "id": "portal-ae94c68590cf",
       "firstSeen": "2026-11-28T16:19:59+05:30",
-      "lastSeen": "2026-12-03T06:30:59+05:30"
+      "lastSeen": "2026-12-05T16:37:49+05:30"
     },
     {
       "org": "DP World",
@@ -11677,7 +11947,7 @@
       "summary": null,
       "id": "portal-084617f13573",
       "firstSeen": "2026-11-26T16:56:39+05:30",
-      "lastSeen": "2026-12-04T09:03:22+05:30"
+      "lastSeen": "2026-12-05T16:37:49+05:30"
     },
     {
       "org": "The Muthoot Group",
@@ -11877,7 +12147,7 @@
       "summary": null,
       "id": "portal-ff31c8e8a5e7",
       "firstSeen": "2026-11-20T15:54:37+05:30",
-      "lastSeen": "2026-12-04T09:03:22+05:30"
+      "lastSeen": "2026-12-05T16:37:49+05:30"
     },
     {
       "org": "ReBIT | Reserve Bank Information Technology Pvt. Ltd.",
@@ -12073,7 +12343,7 @@
       "summary": null,
       "id": "portal-7e29a8f427a8",
       "firstSeen": "2026-11-15T15:20:32+05:30",
-      "lastSeen": "2026-12-04T09:03:22+05:30"
+      "lastSeen": "2026-12-05T16:37:49+05:30"
     },
     {
       "org": "Wipro Limited",
@@ -12172,55 +12442,9 @@
       "id": "portal-048892f30251",
       "firstSeen": "2026-11-14T14:50:51+05:30",
       "lastSeen": "2026-11-18T16:10:03+05:30"
-    },
-    {
-      "org": "Adidas",
-      "post": "Sourcing Associate (Management Trainee Program)",
-      "title": "Sourcing Associate (Management Trainee Program)",
-      "sector": "private",
-      "track": "private",
-      "eligibility": "Fresher programme by its title — years of experience not stated in the listing",
-      "experienceText": "not stated",
-      "experienceMinYears": 0.0,
-      "experienceSource": "title",
-      "experienceNote": "Fresher programme by its title — years of experience not stated in the listing",
-      "checkedVia": null,
-      "pay": null,
-      "payLakh": null,
-      "payMinLakh": null,
-      "payMaxLakh": null,
-      "payStated": false,
-      "trust": "verified",
-      "trustWhy": "adidas",
-      "website": null,
-      "checked": false,
-      "locations": [],
-      "link": "https://unstop.com/jobs/sourcing-associate-management-trainee-program-adidas-1792076",
-      "source": "Unstop",
-      "sourceType": "portal",
-      "fit": 60,
-      "fitWhy": [
-        "role: management trainee",
-        "MBA eligible",
-        "private",
-        "pay not listed",
-        "verified employer",
-        "fresher programme by title"
-      ],
-      "status": "closed",
-      "postedAt": null,
-      "applyCloses": "2026-11-16",
-      "examDate": null,
-      "examDateType": "tba",
-      "curated": false,
-      "kind": "portal",
-      "summary": "Adidas is hiring for the role of Sourcing Associate (Management Trainee Program)! Responsibilities of the Candidate: To learn and actively participate to the basic roles and responsibilities associated with the key Sourcing Operation and Functions, tasks and responsibilities: Product Creation (including Costing,",
-      "id": "portal-4d11cb69b40d",
-      "firstSeen": "2026-11-04T15:17:38+05:30",
-      "lastSeen": "2026-11-15T15:20:32+05:30"
     }
   ],
-  "portalAt": "2026-12-04T09:03:22+05:30",
+  "portalAt": "2026-12-05T16:37:49+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -12238,9 +12462,9 @@
       "ok": false,
       "fetched": 0,
       "errors": 2,
-      "error": "blocked (reader: no job links)",
+      "error": "blocked (cloudflare: just a moment)",
       "state": "blocked",
-      "reason": "reader: no job links",
+      "reason": "cloudflare: just a momen",
       "scanned": 0
     },
     {
@@ -12256,42 +12480,42 @@
     {
       "name": "Foundit",
       "ok": true,
-      "fetched": 327,
+      "fetched": 334,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 327
+      "scanned": 334
     },
     {
       "name": "Unstop",
       "ok": true,
-      "fetched": 356,
+      "fetched": 358,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 356
+      "scanned": 358
     },
     {
       "name": "LinkedIn",
       "ok": true,
-      "fetched": 80,
-      "errors": 2,
+      "fetched": 70,
+      "errors": 3,
       "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
       "state": "partial",
       "reason": "some queries failed",
-      "scanned": 80
+      "scanned": 70
     },
     {
       "name": "Internshala",
-      "ok": true,
-      "fetched": 363,
-      "errors": 0,
-      "error": null,
-      "state": "ok",
-      "reason": null,
-      "scanned": 363
+      "ok": false,
+      "fetched": 0,
+      "errors": 10,
+      "error": "403 Client Error: Forbidden for url: https://internshala.com/jobs/keywords-growth-associate/",
+      "state": "error",
+      "reason": "http 403",
+      "scanned": 0
     },
     {
       "name": "iimjobs",
@@ -12307,7 +12531,7 @@
       "name": "TimesJobs",
       "ok": false,
       "fetched": 0,
-      "errors": 8,
+      "errors": 5,
       "error": "blocked (listing loads client-side)",
       "state": "blocked",
       "reason": "listing loads client-sid",
