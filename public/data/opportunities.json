@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-12-05T16:37:29+05:30",
+  "discoveredAt": "2026-12-06T16:17:57+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,104 @@
     }
   ],
   "discovered": [
+    {
+      "id": "85c2ee22d2676ea3",
+      "org": "RBI Grade A Officer",
+      "post": "RBI Grade A Officer 40 , PDF & Online Form - Career Power",
+      "title": "RBI Grade A Officer Recruitment 2026 Out for 40 Posts, Notification PDF & Online Form - Career Power",
+      "track": "general",
+      "sector": "regulator",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83eEpiV2RxeWxPZlg4WDMwenBtZUR3dEZIWG9KV3VMNklpRlpGbUhySmNNcExwYTFyeHBkc0JWYXNzc3FjUzVVVU9GWE5XVHIzbnNRTnhEa1Y2azFoU3U3NDVWdUF4cWtuQXcyRw?oc=5",
+      "source": "News · grade A regulator",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: grade a",
+        "regulator"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-01",
+      "firstSeen": "2026-12-06T16:17:57+05:30",
+      "curated": false
+    },
+    {
+      "id": "69f300236c2d81a4",
+      "org": "IOCL Visiting Consultant Doctor",
+      "post": "IOCL Visiting Consultant Doctor – Apply Offline",
+      "title": "IOCL Visiting Consultant Doctor Recruitment 2026 – Apply Offline",
+      "track": "general",
+      "sector": "psu",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/iocl-visiting-consultant-doctor-recruitment-2026-3088154",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 55,
+      "fitWhy": [
+        "role: consultant",
+        "psu"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-05",
+      "firstSeen": "2026-12-06T16:17:57+05:30",
+      "curated": false
+    },
+    {
+      "id": "239e08eeea9dea86",
+      "org": "Regional",
+      "post": "Regional Ayurvedic and Unani Officer, Ballia – Apply Offline 26 Yoga Assistant and More",
+      "title": "Regional Ayurvedic and Unani Officer, Ballia Recruitment 2026 – Apply Offline for 26 Yoga Assistant and More Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/regional-ayurvedic-and-unani-officer-ballia-recruitment-2026-yoga-3088144",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-05",
+      "firstSeen": "2026-12-06T16:17:57+05:30",
+      "curated": false
+    },
+    {
+      "id": "d0682b5af2e87774",
+      "org": "AAICLAS Senior Consultant",
+      "post": "AAICLAS Senior Consultant",
+      "title": "AAICLAS Senior Consultant Recruitment 2026 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/aaiclas-senior-consultant-airport-systems-recruitment-2026-3088136",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: consultant"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-05",
+      "firstSeen": "2026-12-06T16:17:57+05:30",
+      "curated": false
+    },
     {
       "id": "fee07a22e2d758b8",
       "org": "National Seeds Corporation",
@@ -11071,7 +11169,7 @@
       "summary": "Truva - Valuation Analyst 0 - 3 yrs 16-18 LPA Mumbai/Bangalore Posted 1 day ago Valuation Data Analytics Market Research + 1 Posted 1 day ago",
       "id": "portal-bff8fde38b29",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-05T16:37:49+05:30"
+      "lastSeen": "2026-12-06T16:18:00+05:30"
     },
     {
       "org": "2070 Health",
@@ -11215,7 +11313,7 @@
       "summary": "Associate Product Manager (APM) | Remote | Freshers Welcome No resume shortlisting here. Every applicant takes the same 10-minute video assessment, so your skills speak first, not your college name. ABOUT US We're an early-stage, founder-led tech startup based in Delhi NCR, building a consumer internet product for",
       "id": "portal-1546c181f5c6",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-05T16:37:49+05:30"
+      "lastSeen": "2026-12-06T16:18:00+05:30"
     },
     {
       "org": "Staunch Jobs",
@@ -11264,7 +11362,7 @@
       "summary": null,
       "id": "portal-86508bc8f443",
       "firstSeen": "2026-11-28T16:19:59+05:30",
-      "lastSeen": "2026-12-05T16:37:49+05:30"
+      "lastSeen": "2026-12-06T16:18:00+05:30"
     },
     {
       "org": "Shree Balaji Employment Services Pvt. Ltd",
@@ -11559,7 +11657,7 @@
       "summary": null,
       "id": "portal-00663d6a5184",
       "firstSeen": "2026-12-05T16:37:49+05:30",
-      "lastSeen": "2026-12-05T16:37:49+05:30"
+      "lastSeen": "2026-12-06T16:18:00+05:30"
     },
     {
       "org": "Cushman & Wakefield",
@@ -11609,7 +11707,7 @@
       "summary": null,
       "id": "portal-ec7a817dd7ae",
       "firstSeen": "2026-12-04T09:03:22+05:30",
-      "lastSeen": "2026-12-05T16:37:49+05:30"
+      "lastSeen": "2026-12-06T16:18:00+05:30"
     },
     {
       "org": "Genpact",
@@ -11754,7 +11852,7 @@
       "summary": null,
       "id": "portal-69c99a0a7d81",
       "firstSeen": "2026-11-30T17:42:03+05:30",
-      "lastSeen": "2026-12-05T16:37:49+05:30"
+      "lastSeen": "2026-12-06T16:18:00+05:30"
     },
     {
       "org": "nuvama group",
@@ -11803,7 +11901,7 @@
       "summary": null,
       "id": "portal-8e0e80cff24d",
       "firstSeen": "2026-11-29T16:26:08+05:30",
-      "lastSeen": "2026-12-05T16:37:49+05:30"
+      "lastSeen": "2026-12-06T16:18:00+05:30"
     },
     {
       "org": "nuvama group",
@@ -11898,7 +11996,7 @@
       "summary": null,
       "id": "portal-ae94c68590cf",
       "firstSeen": "2026-11-28T16:19:59+05:30",
-      "lastSeen": "2026-12-05T16:37:49+05:30"
+      "lastSeen": "2026-12-06T16:18:00+05:30"
     },
     {
       "org": "DP World",
@@ -11947,7 +12045,7 @@
       "summary": null,
       "id": "portal-084617f13573",
       "firstSeen": "2026-11-26T16:56:39+05:30",
-      "lastSeen": "2026-12-05T16:37:49+05:30"
+      "lastSeen": "2026-12-06T16:18:00+05:30"
     },
     {
       "org": "The Muthoot Group",
@@ -12147,7 +12245,7 @@
       "summary": null,
       "id": "portal-ff31c8e8a5e7",
       "firstSeen": "2026-11-20T15:54:37+05:30",
-      "lastSeen": "2026-12-05T16:37:49+05:30"
+      "lastSeen": "2026-12-06T16:18:00+05:30"
     },
     {
       "org": "ReBIT | Reserve Bank Information Technology Pvt. Ltd.",
@@ -12343,7 +12441,7 @@
       "summary": null,
       "id": "portal-7e29a8f427a8",
       "firstSeen": "2026-11-15T15:20:32+05:30",
-      "lastSeen": "2026-12-05T16:37:49+05:30"
+      "lastSeen": "2026-12-06T16:18:00+05:30"
     },
     {
       "org": "Wipro Limited",
@@ -12444,7 +12542,7 @@
       "lastSeen": "2026-11-18T16:10:03+05:30"
     }
   ],
-  "portalAt": "2026-12-05T16:37:49+05:30",
+  "portalAt": "2026-12-06T16:18:00+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -12459,13 +12557,13 @@
     },
     {
       "name": "Glassdoor",
-      "ok": false,
-      "fetched": 0,
-      "errors": 2,
+      "ok": true,
+      "fetched": 30,
+      "errors": 1,
       "error": "blocked (cloudflare: just a moment)",
-      "state": "blocked",
-      "reason": "cloudflare: just a momen",
-      "scanned": 0
+      "state": "partial",
+      "reason": "some queries failed",
+      "scanned": 30
     },
     {
       "name": "Naukri",
@@ -12500,22 +12598,22 @@
     {
       "name": "LinkedIn",
       "ok": true,
-      "fetched": 70,
-      "errors": 3,
+      "fetched": 60,
+      "errors": 4,
       "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
       "state": "partial",
       "reason": "some queries failed",
-      "scanned": 70
+      "scanned": 60
     },
     {
       "name": "Internshala",
-      "ok": false,
-      "fetched": 0,
-      "errors": 10,
-      "error": "403 Client Error: Forbidden for url: https://internshala.com/jobs/keywords-growth-associate/",
-      "state": "error",
-      "reason": "http 403",
-      "scanned": 0
+      "ok": true,
+      "fetched": 360,
+      "errors": 0,
+      "error": null,
+      "state": "ok",
+      "reason": null,
+      "scanned": 360
     },
     {
       "name": "iimjobs",

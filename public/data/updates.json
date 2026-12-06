@@ -1,17 +1,28 @@
 {
-  "updatedAt": "2026-12-05T16:35:34+05:30",
+  "updatedAt": "2026-12-06T16:16:02+05:30",
   "baseline": false,
   "updates": [
     {
-      "id": "0c049c5288a83106",
+      "id": "47b93a3159a70187",
       "examId": "pfrda-grade-a-2026",
       "title": "Recruitment of Grade A (Assistant...",
-      "url": "http://ibpsreg.ibps.in/pfrdajul26/oecla_nov26/login.php?appid=4e5b9d7c7360448fd110dbb610d4b684",
+      "url": "https://www.pfrda.org.in/en/web/pfrda/w/recruitment-of-grade-a-assistant-manager-2026-information-handout-for-phase-ii",
       "source": "PFRDA careers",
       "publishedAt": null,
-      "firstSeen": "2026-12-05T16:35:34+05:30",
+      "firstSeen": "2026-12-06T16:16:02+05:30",
       "kind": "other",
       "alsoIn": 3
+    },
+    {
+      "id": "9a9a28a9f2a6b35d",
+      "examId": "pfrda-grade-a-2026",
+      "title": "RESULT OF PHASE–I (ONLINE EXAMINATION)...",
+      "url": "https://www.pfrda.org.in/en/web/pfrda/w/result-of-phase-i-online-examination-recruitment-of-officer-grade-a-assistant-manager-2026",
+      "source": "PFRDA careers",
+      "publishedAt": null,
+      "firstSeen": "2026-12-06T16:16:02+05:30",
+      "kind": "result",
+      "alsoIn": 1
     },
     {
       "id": "3c381a17820d9b5d",
@@ -56,7 +67,7 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "PW",
       "kind": "result",
-      "alsoIn": 2
+      "alsoIn": 3
     },
     {
       "id": "41a8983a93c4eccf",
@@ -187,6 +198,18 @@
       "firstSeen": "2026-11-26T16:54:23+05:30",
       "publisher": "FreeJobAlert.Com",
       "kind": "result",
+      "alsoIn": 1
+    },
+    {
+      "id": "e01ab533b9cb287e",
+      "examId": "nicl-ao-2026",
+      "title": "NICL Assistant Cut Off 2026, Check Previous Year Qualifying Marks",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEckdTRVlEenh0cEJ0R29veFp0dl8wUDJyRUtybGFBOGFfX1RTWTRXbXFIa3ZCTWNqQU1td2NBalhFY24xZV90NFE2VE9lNzEyeDdLOWRKQk1OODloQ2tfUw?oc=5",
+      "source": "NICL news (Google News)",
+      "publishedAt": "2026-11-24",
+      "firstSeen": "2026-12-06T16:16:02+05:30",
+      "publisher": "Bankersadda",
+      "kind": "cut-off",
       "alsoIn": 1
     },
     {
@@ -704,7 +727,7 @@
       "firstSeen": "2026-11-16T15:35:46+05:30",
       "publisher": "Adda247",
       "kind": "cut-off",
-      "alsoIn": 20
+      "alsoIn": 21
     },
     {
       "id": "79d3780612ffde62",
@@ -853,14 +876,14 @@
     {
       "id": "cb8e378cd75e2135",
       "examId": "uiic-ao-2026",
-      "title": "UIIC AO Prelims Result 2026 declared at uiic.co.in, direct link to check roll numbers here | Hindustan Times",
+      "title": "UIIC AO Prelims Result 2026 declared at uiic.co.in, direct link to check roll numbers here",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZVZoeDZ2VTR0cGdrcF9NVk5KRGZKcnR6dWlNTVJfX3JmMTB2QTZRRFUtOC03QkxWbk9zZ2JsczRzdkpScWxYVG1pTzNETkFTTllRWG9VX2FaUkFBYzZsUmlqSDdqSXdLejluWWtOSXJHdVBmRmlxVURhV1ZBeGFyR1hoaWJqTFRBNzdzWndJeWtPSFJvcW9PY3FUdTdWanhsMXpBdmVzdEVmNnNsTVRtcGxtMUdVR25fSzVjVXFTN0pycmRpUzRSWGxieEJwbzJEcXRMekxSeXVLampwT1BNY0RJOXpCZDIyQ3Z2ZkFQYUgyaTk0Qzhv0gH8AUFVX3lxTE1Pc0JkaHR1cXZWS1o2cVpYSms3ME1mdHZubDlMOXRrMVJlRXF6aENBaHFZV0l2eUhGUkVNOWtHVkNNRk41ckowVjZYaWRFaUhoaXB2UzU0UmE4RVY4YVFkZW5ZSE5IYlBuZngwV011T0Y2T2l5ZDIySnJCZkRxbDFaWFpqSDhMd01fcW1vUUtxdzBxelNKU3JEdzNORDVSRzlRTWZ1YWFtWWRFZHpQek8yM3hrcUlMSTFlNTBZMGU4dDRxUi05eVhYREx2dmZkMzNIN1AtX3paMDVkdnhlNXJKaWJURUpfd1p6Z3NiUC1OWWtmYlVhcklDZ2VJXw?oc=5",
       "source": "UIIC news (Google News)",
       "publishedAt": "2026-11-12",
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "Hindustan Times",
       "kind": "result",
-      "alsoIn": 2
+      "alsoIn": 3
     },
     {
       "id": "77c410fd88914dc6",
@@ -884,7 +907,7 @@
       "firstSeen": "2026-11-11T15:17:10+05:30",
       "publisher": "Career Power",
       "kind": "notification",
-      "alsoIn": 22
+      "alsoIn": 23
     },
     {
       "id": "e59cba7045e0a07c",
@@ -920,7 +943,7 @@
       "firstSeen": "2026-11-12T15:40:06+05:30",
       "publisher": "India Today",
       "kind": "result",
-      "alsoIn": 23
+      "alsoIn": 24
     },
     {
       "id": "adda70bc9162a4c8",
@@ -944,7 +967,7 @@
       "firstSeen": "2026-11-10T15:47:33+05:30",
       "publisher": "Education Times",
       "kind": "admit-card",
-      "alsoIn": 91
+      "alsoIn": 95
     },
     {
       "id": "ebc9090c35be358f",
@@ -1100,7 +1123,7 @@
       "firstSeen": "2026-11-16T15:35:46+05:30",
       "publisher": "Adda247",
       "kind": "admit-card",
-      "alsoIn": 3
+      "alsoIn": 4
     },
     {
       "id": "234fea431ac5ce87",
@@ -1279,17 +1302,6 @@
       "alsoIn": 1
     },
     {
-      "id": "9a9a28a9f2a6b35d",
-      "examId": "pfrda-grade-a-2026",
-      "title": "RESULT OF PHASE–I (ONLINE EXAMINATION)...",
-      "url": "https://www.pfrda.org.in/en/web/pfrda/w/result-of-phase-i-online-examination-recruitment-of-officer-grade-a-assistant-manager-2026",
-      "source": "PFRDA careers",
-      "publishedAt": null,
-      "firstSeen": "2026-11-05T15:17:19+05:30",
-      "kind": "result",
-      "alsoIn": 1
-    },
-    {
       "id": "0cb967ac132b5f35",
       "examId": "ssc-cgl-2026",
       "title": "SSC CGL 2026 Tier 1 answer key released at ssc.gov.in; objection window closes on November 7",
@@ -1299,7 +1311,7 @@
       "firstSeen": "2026-11-05T15:17:19+05:30",
       "publisher": "The Times of India",
       "kind": "answer-key",
-      "alsoIn": 33
+      "alsoIn": 34
     },
     {
       "id": "937f4a42e9d47e46",
@@ -1347,7 +1359,7 @@
       "firstSeen": "2026-11-05T15:17:19+05:30",
       "publisher": "Education Times",
       "kind": "answer-key",
-      "alsoIn": 18
+      "alsoIn": 19
     },
     {
       "id": "1167ab9a721d953e",
@@ -1371,7 +1383,7 @@
       "firstSeen": "2026-11-15T15:18:27+05:30",
       "publisher": "Jagran Josh",
       "kind": "answer-key",
-      "alsoIn": 10
+      "alsoIn": 11
     },
     {
       "id": "f36e2628e88e958e",
@@ -1719,7 +1731,7 @@
       "firstSeen": "2026-11-03T15:26:47+05:30",
       "publisher": "Jagran Josh",
       "kind": "exam-date",
-      "alsoIn": 23
+      "alsoIn": 25
     },
     {
       "id": "8632c69031c36bde",
@@ -1791,7 +1803,7 @@
       "firstSeen": "2026-10-31T14:15:56+05:30",
       "publisher": "Jagran Josh",
       "kind": "notification",
-      "alsoIn": 12
+      "alsoIn": 13
     },
     {
       "id": "cd131c7f3cbf09be",
@@ -1995,7 +2007,7 @@
       "firstSeen": "2026-10-26T13:33:59+05:30",
       "publisher": "EdexLive",
       "kind": "notification",
-      "alsoIn": 22
+      "alsoIn": 23
     },
     {
       "id": "35c8768885fda087",
@@ -2607,7 +2619,7 @@
       "firstSeen": "2026-11-06T15:15:28+05:30",
       "publisher": "Jagran Josh",
       "kind": "admit-card",
-      "alsoIn": 22
+      "alsoIn": 23
     },
     {
       "id": "a12c8c03d6e37cfd",
@@ -2715,7 +2727,7 @@
       "firstSeen": "2026-10-15T12:00:19+05:30",
       "publisher": "India Today",
       "kind": "admit-card",
-      "alsoIn": 67
+      "alsoIn": 68
     },
     {
       "id": "ad5c82470d7b07a0",
@@ -3183,7 +3195,7 @@
       "firstSeen": "2026-11-20T15:52:38+05:30",
       "publisher": "Jagran Josh",
       "kind": "admit-card",
-      "alsoIn": 16
+      "alsoIn": 17
     },
     {
       "id": "03d8a245c14a9b55",
@@ -3577,114 +3589,6 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "Adda247",
       "kind": "exam-date",
-      "alsoIn": 1
-    },
-    {
-      "id": "0c66271f1ef331b7",
-      "examId": "upsc-epfo-apfc-2026",
-      "title": "UPSC EPFO APFC Exam Date 2026 Out, Check Exam Schedule",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRY2QwOWM5blg2VXpRUlItUk9TT3FyamhGUm5rU05FUFE0ajVFd3JLSWU3ZlE2OW91SVJiRmR4ZFlxa3loa1NSSGtmVUcwY2xnU2Nld0V6ZDRMQU90RXE0SFJWbU5hRlZIUU5hU3BfcGcxQ2JRenVZ?oc=5",
-      "source": "UPSC EPFO news (Google News)",
-      "publishedAt": "2026-10-06",
-      "firstSeen": "2026-10-15T08:13:17+05:30",
-      "publisher": "Adda247",
-      "kind": "exam-date",
-      "alsoIn": 1
-    },
-    {
-      "id": "42cbaa659c0d151d",
-      "examId": "upsc-epfo-apfc-2026",
-      "title": "UPSC ESE Notification 2027 Out, Apply Online Last Date Today for 480 Posts",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94cVRvT0ZBLTRvbXNiMzJRWG9TT2NtT1hFaWlIRXl4dExneHlwZ19pU3dzNTI5SzY1S2NZWHdBQ1hveExhckZXbkp0Q3VvU0xkbmlLTjhjUUQta2NMaVNvZ1JSLWdBN3NPYlltV1daRW1FSmVMeXpZ?oc=5",
-      "source": "UPSC EPFO news (Google News)",
-      "publishedAt": "2026-10-06",
-      "firstSeen": "2026-10-15T08:13:17+05:30",
-      "publisher": "Adda247",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "7bef6ad5623370d2",
-      "examId": "pci-aso-2026",
-      "title": "AP LAWCET 2026 Phase 1 seat allotment result today: Check result and reporting details",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaGx4S2ZMWENtUGlTWlNXRkRNQjRwNFBLVHBDS3lrZ0xZNWNEOThmYkZVU1NZdDdwOGphd2FmTTVPSWRfdlFpVmxVOFd1Q19Ob2dVb21WRFdJbWgzUkJobHlaWVhVTENCcC1NbFZqbTIxOEVBSGFLeHl1dDk2N19yQ21sbS1LSi00TmFXRVhUTWg0bDZKc3ZrRlh0ZUJVRjM2SjI3S2dQenJ2dXZzRmVEdzRUdmdiajYwaThwSUx2b1BGVnlhNzNFXzFkaV84VDV4QndOZ2lxLWdxNlVBTmtZaDRnY296SHNpTnBoTHUxYmpXZlRE0gH6AUFVX3lxTE5zcERDaW0xMzFLa1hlUzYwZXRvMTNOZXpKVzBoekF3OEZiUHRfYl9VbXN4WGZwNUNPNlROMEtpWnB1cVM5YTVuRm1Fd3pBZWthbU1Wek9ZWmk1R0pMWHdaY1hLalhQV3RqbkV2TFI3Ym5QOUpGWkdFakRWaE82UTNqdzlxS2xxN3dNaVBjc0V5THBJbVBQNmRybkJtSnkyY3FMbnJlaWxPVFhwSWo5ampIal8wckpKYVc3amdUcXQyOXYwQ2l2TmI3b0FUZmpFTUxGczJQQVdudTkzT2VZLU91ZkRqWC1YV2tidS0zbEZoaEFpTTBvTVFPbkE?oc=5",
-      "source": "PCI news (Google News)",
-      "publishedAt": "2026-10-06",
-      "firstSeen": "2026-10-15T04:05:56+05:30",
-      "publisher": "The Times of India",
-      "kind": "result",
-      "alsoIn": 1
-    },
-    {
-      "id": "ba39bb93b366afbe",
-      "examId": "appsc-group1-2026",
-      "title": "APPSC Group 1 2026: Application form out for 166 Vacancies; apply by October 27",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYjhvdnZ4TWdGNXB6T2VKQWRLVGp0Qkc2Tld6a1laVEN5cjd2Zi1CaEtaRjhfdXR3b1gwYjhVTng5RlpVRk56cDZiMF9rVkdvejk4VFA2OGxEbVNBTzdYNDFRdFhoSlJsRlhpYnpmVnd3eVhmamJDM1IzX1pwTU9lUUxJeGN6UVA3MlVqaW1YZ3J0bGYydm5sQWdfQWVEeEZNS3R6SjZMWTlsT2pN0gG6AUFVX3lxTE03a09tT2k1TmM0OUZjUUVwR3dsSV9sVEVtZkRUV1hYNXZXdVNkQ21BRFh0UVNrUEp5QlpNMG9hZm91X2h2VDE5LTJkaXE2dTItNXcwMFNiM2ZkQTdEOERzR3hVd1VJamZUNnBtY1pRMk9JZjJ2djJ5Mmxlc0tacTBsSDBlT1BlYVJfOEJ4SjV4d0JOeFZmbnR6TDhsSGVQTTNUdVB3REFQeDA0Vi1nOG9PSHQydzh1bHVUZw?oc=5",
-      "source": "APPSC news (Google News)",
-      "publishedAt": "2026-10-06",
-      "firstSeen": "2026-10-15T03:59:13+05:30",
-      "publisher": "EdexLive",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "ac797553593946a8",
-      "examId": "appsc-group1-2026",
-      "title": "APPSC Group 1 Applications Begin Today: Apply Online for 163 Posts Till October 27",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa01GWmtUMnhOMUkyRUlYdnpXd1VjMXNKNl9CcGFqb0ZVeXFaVThhUmhsbndjMnNhNnNjMXFhN2lvRkdsN19ldHRCT29JVUtUWUpjY0l0TkVDRFpXWml6REJna29ZdVVDb0tsa0xQQVFpaGdWRWh4NUpKNlNUMFhWSlIzMXBwcG9pWVg3UWlwT1ZfdHhUOVZIQndIQUk2ZnBlc1o3OHhyLTBtUHl0NnBfbUlRdkVBNWVQeDAtMWFsRzdPMHhobDFyQXMxWktvWVR6RzZyTkJ3?oc=5",
-      "source": "APPSC news (Google News)",
-      "publishedAt": "2026-10-06",
-      "firstSeen": "2026-10-15T03:59:13+05:30",
-      "publisher": "Sakshi Education",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "b97921a073bc01a9",
-      "examId": "appsc-group1-2026",
-      "title": "APPSC Assistant Professor Recruitment 2026: Subject-Wise Exam Dates Announced, Tests from December 1",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQREtMR0xKVDNsRkNLcURmVXBwQ1ZyVk9aUWt2czgtbExMUTNwTENWbUlraUZLTGZVSmdqbUkxVS1yTUNSY3lXc2loNTh5MFJSNGtjbnZXeGJQLWVyMXhBaGJPWXNPWnhNTGRfaU8tXzUyYVlCQ0oxaEVydDNVVFRpel91bEhPSE9nOS1Id1RlNF9QdFUwUnlkaTRvNUtsMVBIZkFja2s0YTZiQUprbUpITkdtdHBYLXV1Xzlzb3NTMy1ZOC00NGE3YUFQdUk5ZkFjTW9oSEdURnB1SjhqQm9BRmVjWHQ2Yldm?oc=5",
-      "source": "APPSC news (Google News)",
-      "publishedAt": "2026-10-06",
-      "firstSeen": "2026-10-15T03:59:13+05:30",
-      "publisher": "Sakshi Education",
-      "kind": "exam-date",
-      "alsoIn": 1
-    },
-    {
-      "id": "9fb39c96f35043b1",
-      "examId": "ssc-cgl-2026",
-      "title": "SSC CGL Exam Date 2026 Out: Tier 1 from Sept 30 to Oct 30, check notice",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQS1lQSU45cWpBdzM0aTFyckFuLXEtTFBNV3dQdV9vOGFCQmRBd3BNYmRYUjZhcFNEWjB0b2ZzNko1UVFSS1B6VGRsVFBpQklXRDcxSVE4WHFkNjAtWkRJT0VzenZBc0dydlBWRXhScS1QNDJiUXVLNS1qdnR5NW9qaXM3akMzYTV0SURXWkNiZW11WnMwdmVkVGxESW9zVmhPZXFkbFIzajVxM3dPNWdQQ0oxd0tFRnU4RnZqaktXdDdzXzRHT1R5TGltMkJKaFZYdjRzbGdvTkPSAd4BQVVfeXFMUEdSdVZLMjl6T01pMFVOZU9vZE1hTm5NSDlmdE1HSExXMG1wc2Q2WGI5cmpEa3NVdWlqMXJXUE92YldlLWVreHdfblI3VTI1S09oaF9vQnZHNFB3N0NSYmEyUGxwVFlFUnVXT2IwZGpYbV9LQ2NRRlF0Q2ZER0lzb29IYUlBRlNxX1B2TlJXd05UaDNvemp0ZU1TTjd1dk5PaW8ydm9UTkswLU02MVBnZlhIWUFrVkI5Ui1pbnRsb1c2YjR6c25sYmVHRDR3Ym9idVUzZ3dGUWNjZEo2dUN3?oc=5",
-      "source": "SSC news (Google News)",
-      "publishedAt": "2026-10-06",
-      "firstSeen": "2026-10-15T03:42:48+05:30",
-      "publisher": "Business Standard",
-      "kind": "exam-date",
-      "alsoIn": 1
-    },
-    {
-      "id": "5d37c53402037c97",
-      "examId": "uiic-ao-2026",
-      "title": "UIIC AO Exam Date 2026 Out - Check Tier I & Tier II Exam Schedule",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCWGdZaFVjbERNUlVEYlVCaTFCU2xWLWZXcy1xV0E3bUtOWW8zUERsZnFXaWNsUkVEOWhJTmZSSVd5NWZ1N2EwT0M1OGNnSHd5MGJNcHEyeE5VM1IyWjVDSE5mNnptWGdHTU1KUDBuNm1MVEl2ZFY0?oc=5",
-      "source": "UIIC news (Google News)",
-      "publishedAt": "2026-10-06",
-      "firstSeen": "2026-10-16T12:58:53+05:30",
-      "publisher": "FreeJobAlert.Com",
-      "kind": "exam-date",
-      "alsoIn": 1
-    },
-    {
-      "id": "c9641a75dfbb8583",
-      "examId": "appsc-group1-2026",
-      "title": "APPSC Group-I Recruitment 2026: Apply Online For 166 Various Posts, Check Eligibility And More Details",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPX0FMT3E5T0JYTFNHVk9fVEZzR215RS1TQWtGTnk1V1FLY2FhUDFQXzhUakNVOXBGcWoycmNiLXhzYWZGRDFaNFMwMlNCd2F5azhzMHRZVEFTM05xOG9ia1lCZm1pcWpXVzhwblJLQWJpZGJocHgzbmFSaTFiZVFGY29Ib0dudjR0Nm1OU2RuQTJfSngzUmF5b3RWWUxBVWJyRDNSczB1bURMclJ5R0tqUlVfaDFHWFQ5M1BqSnoxc2xtV0FoWnlCTG9rRGhnZFpQdWNXUDc2NnE0TG9VQnlPN213TUZmekxMTXJENdIB8wFBVV95cUxOVVJfZ3Y5LXE5bzFTQTZneHBuLTVmYXQ5cHI1R0VpaS1NZDdYRlZ4QldvaXhRQ1FMbnVsWGdDUHRtem1YS2I0bnJCZlRwaEtaV2VMMlJYNHEyOXZla2xaWDRXSkZpZEVCS04wQnpxS2tKc0Y5TmNUWXZlUGUtNWJUNkZCQ2hsNHZQXzY1dTQ0d0VwWkVPb1N5dUR4MFNBSHlQbUR3Z19FZWxFZWs2YmtSUlFzaG9LOElEY1JuRHdvbGZnQkdmMDN3dmhYd0lVZzBNTTdaLXUzdHcySS00Ti1uQjdVSERWdUdZSHFyeHB0d1dteDQ?oc=5",
-      "source": "APPSC news (Google News)",
-      "publishedAt": "2026-10-06",
-      "firstSeen": "2026-10-28T14:25:13+05:30",
-      "publisher": "Jagran Josh",
-      "kind": "notification",
       "alsoIn": 1
     }
   ]
