@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-12-06T16:17:57+05:30",
+  "discoveredAt": "2026-12-07T17:30:44+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,176 @@
     }
   ],
   "discovered": [
+    {
+      "id": "69400b595f30c3df",
+      "org": "NSC",
+      "post": "NSC 177 ; from December 9 - Sakshi Education",
+      "title": "NSC Recruitment 2026 Notification Out for 177 Posts; Apply Online from December 9 - Sakshi Education",
+      "track": "marketing",
+      "sector": "psu",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeS16UVQ4U1hSVkxaMjZuNXJrS1RxYmZLY3VxazlycEVOSFVHRTBFTHVQMUoxMzVZYnBqS2NjaF95YWNfMTBRcXBINDhnRnZOR0Joamo0NjI4UnZzNzVfenRTRWxaSGtOUmdBT2pvLUNZMVA5NDRfQ3p0OGQyWkRGV1hVNHJRY0ZTaGNUMHZxSDZFaTRKZjZxTzFYOGpxdFdmYUhxdXduYzZvUzh1T082TDNCeUVfNVRuTjVfMWhQNlZGb0x0WTNWVnFxQ2J6NE5meWc?oc=5",
+      "source": "News · management trainee MBA",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: marketing",
+        "psu"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-05",
+      "firstSeen": "2026-12-07T17:30:44+05:30",
+      "curated": false
+    },
+    {
+      "id": "34d24abed31de29d",
+      "org": "NIHFW",
+      "post": "NIHFW – Apply Offline 9 Accountant, Accounts Officer and More",
+      "title": "NIHFW Recruitment 2026 – Apply Offline for 9 Accountant, Accounts Officer and More Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/nihfw-recruitment-2026-accountant-accounts-officer-3078058",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-07",
+      "firstSeen": "2026-12-07T17:30:44+05:30",
+      "curated": false
+    },
+    {
+      "id": "4a898dbf3fb475a8",
+      "org": "GPSC",
+      "post": "GPSC Veterinary Officer Interview Eligibility List - Download Class-2 (Advt 128/ -26) PDF",
+      "title": "GPSC Veterinary Officer Interview Eligibility List 2026 Out - Download Class-2 (Advt 128/2025-26) PDF",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/gpsc-veterinary-officer-interview-eligibility-list-2026-3088348",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-07",
+      "firstSeen": "2026-12-07T17:30:44+05:30",
+      "curated": false
+    },
+    {
+      "id": "beb1135887d394cc",
+      "org": "BARC OCES DGFS",
+      "post": "BARC OCES DGFS - Scientific Officer",
+      "title": "BARC OCES DGFS Recruitment 2027 - Apply Online for Scientific Officer Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/barc-oces-dgfs-recruitment-2027-3088340",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-07",
+      "firstSeen": "2026-12-07T17:30:44+05:30",
+      "curated": false
+    },
+    {
+      "id": "8462894dd74c9c40",
+      "org": "IIT Kanpur Project Executive Officer",
+      "post": "IIT Kanpur Project Executive Officer",
+      "title": "IIT Kanpur Project Executive Officer Recruitment 2026 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/iit-kanpur-project-executive-officer-chemical-recruitment-2026-3088289",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-07",
+      "firstSeen": "2026-12-07T17:30:44+05:30",
+      "curated": false
+    },
+    {
+      "id": "c2a02140de7a2ea8",
+      "org": "Netherlands",
+      "post": "Netherlands Embassy New Delhi Policy Officer Education and Science",
+      "title": "Netherlands Embassy New Delhi Policy Officer Education and Science Recruitment 2026 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/netherlands-embassy-new-delhi-policy-officer-recruitment-2026-3088311",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 60,
+      "fitWhy": [
+        "role: officer",
+        "MBA eligible"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-07",
+      "firstSeen": "2026-12-07T17:30:44+05:30",
+      "curated": false
+    },
+    {
+      "id": "9974ae74fc2b975d",
+      "org": "ICAR-IARI",
+      "post": "ICAR-IARI Young Professional II",
+      "title": "ICAR-IARI Young Professional II Recruitment 2027 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/icar-iari-young-professional-ii-ypii-recruitment-2027-3088303",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: young professional"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-07",
+      "firstSeen": "2026-12-07T17:30:44+05:30",
+      "curated": false
+    },
     {
       "id": "85c2ee22d2676ea3",
       "org": "RBI Grade A Officer",
@@ -11169,7 +11339,7 @@
       "summary": "Truva - Valuation Analyst 0 - 3 yrs 16-18 LPA Mumbai/Bangalore Posted 1 day ago Valuation Data Analytics Market Research + 1 Posted 1 day ago",
       "id": "portal-bff8fde38b29",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-06T16:18:00+05:30"
+      "lastSeen": "2026-12-07T17:30:47+05:30"
     },
     {
       "org": "2070 Health",
@@ -11313,7 +11483,7 @@
       "summary": "Associate Product Manager (APM) | Remote | Freshers Welcome No resume shortlisting here. Every applicant takes the same 10-minute video assessment, so your skills speak first, not your college name. ABOUT US We're an early-stage, founder-led tech startup based in Delhi NCR, building a consumer internet product for",
       "id": "portal-1546c181f5c6",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-06T16:18:00+05:30"
+      "lastSeen": "2026-12-07T17:30:47+05:30"
     },
     {
       "org": "Staunch Jobs",
@@ -11362,7 +11532,7 @@
       "summary": null,
       "id": "portal-86508bc8f443",
       "firstSeen": "2026-11-28T16:19:59+05:30",
-      "lastSeen": "2026-12-06T16:18:00+05:30"
+      "lastSeen": "2026-12-07T17:30:47+05:30"
     },
     {
       "org": "Shree Balaji Employment Services Pvt. Ltd",
@@ -11657,7 +11827,7 @@
       "summary": null,
       "id": "portal-00663d6a5184",
       "firstSeen": "2026-12-05T16:37:49+05:30",
-      "lastSeen": "2026-12-06T16:18:00+05:30"
+      "lastSeen": "2026-12-07T17:30:47+05:30"
     },
     {
       "org": "Cushman & Wakefield",
@@ -11707,7 +11877,7 @@
       "summary": null,
       "id": "portal-ec7a817dd7ae",
       "firstSeen": "2026-12-04T09:03:22+05:30",
-      "lastSeen": "2026-12-06T16:18:00+05:30"
+      "lastSeen": "2026-12-07T17:30:47+05:30"
     },
     {
       "org": "Genpact",
@@ -11852,7 +12022,7 @@
       "summary": null,
       "id": "portal-69c99a0a7d81",
       "firstSeen": "2026-11-30T17:42:03+05:30",
-      "lastSeen": "2026-12-06T16:18:00+05:30"
+      "lastSeen": "2026-12-07T17:30:47+05:30"
     },
     {
       "org": "nuvama group",
@@ -11901,7 +12071,7 @@
       "summary": null,
       "id": "portal-8e0e80cff24d",
       "firstSeen": "2026-11-29T16:26:08+05:30",
-      "lastSeen": "2026-12-06T16:18:00+05:30"
+      "lastSeen": "2026-12-07T17:30:47+05:30"
     },
     {
       "org": "nuvama group",
@@ -11996,7 +12166,7 @@
       "summary": null,
       "id": "portal-ae94c68590cf",
       "firstSeen": "2026-11-28T16:19:59+05:30",
-      "lastSeen": "2026-12-06T16:18:00+05:30"
+      "lastSeen": "2026-12-07T17:30:47+05:30"
     },
     {
       "org": "DP World",
@@ -12045,7 +12215,7 @@
       "summary": null,
       "id": "portal-084617f13573",
       "firstSeen": "2026-11-26T16:56:39+05:30",
-      "lastSeen": "2026-12-06T16:18:00+05:30"
+      "lastSeen": "2026-12-07T17:30:47+05:30"
     },
     {
       "org": "The Muthoot Group",
@@ -12343,7 +12513,7 @@
       "summary": null,
       "id": "portal-03de661452ed",
       "firstSeen": "2026-11-18T16:10:03+05:30",
-      "lastSeen": "2026-11-26T16:56:39+05:30"
+      "lastSeen": "2026-12-07T17:30:47+05:30"
     },
     {
       "org": "dentsu",
@@ -12542,7 +12712,7 @@
       "lastSeen": "2026-11-18T16:10:03+05:30"
     }
   ],
-  "portalAt": "2026-12-06T16:18:00+05:30",
+  "portalAt": "2026-12-07T17:30:47+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -12557,13 +12727,13 @@
     },
     {
       "name": "Glassdoor",
-      "ok": true,
-      "fetched": 30,
-      "errors": 1,
-      "error": "blocked (cloudflare: just a moment)",
-      "state": "partial",
-      "reason": "some queries failed",
-      "scanned": 30
+      "ok": false,
+      "fetched": 0,
+      "errors": 2,
+      "error": "blocked (reader: no job links)",
+      "state": "blocked",
+      "reason": "reader: no job links",
+      "scanned": 0
     },
     {
       "name": "Naukri",
@@ -12578,32 +12748,32 @@
     {
       "name": "Foundit",
       "ok": true,
-      "fetched": 334,
+      "fetched": 332,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 334
+      "scanned": 332
     },
     {
       "name": "Unstop",
       "ok": true,
-      "fetched": 358,
+      "fetched": 363,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 358
+      "scanned": 363
     },
     {
       "name": "LinkedIn",
       "ok": true,
-      "fetched": 60,
-      "errors": 4,
+      "fetched": 20,
+      "errors": 8,
       "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
       "state": "partial",
       "reason": "some queries failed",
-      "scanned": 60
+      "scanned": 20
     },
     {
       "name": "Internshala",
@@ -12629,7 +12799,7 @@
       "name": "TimesJobs",
       "ok": false,
       "fetched": 0,
-      "errors": 5,
+      "errors": 6,
       "error": "blocked (listing loads client-side)",
       "state": "blocked",
       "reason": "listing loads client-sid",

@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-06T16:16:02+05:30",
+  "updatedAt": "2026-12-07T17:28:49+05:30",
   "baseline": false,
   "updates": [
     {
-      "id": "47b93a3159a70187",
+      "id": "0c049c5288a83106",
       "examId": "pfrda-grade-a-2026",
       "title": "Recruitment of Grade A (Assistant...",
-      "url": "https://www.pfrda.org.in/en/web/pfrda/w/recruitment-of-grade-a-assistant-manager-2026-information-handout-for-phase-ii",
+      "url": "http://ibpsreg.ibps.in/pfrdajul26/oecla_nov26/login.php?appid=4e5b9d7c7360448fd110dbb610d4b684",
       "source": "PFRDA careers",
       "publishedAt": null,
-      "firstSeen": "2026-12-06T16:16:02+05:30",
+      "firstSeen": "2026-12-07T17:28:49+05:30",
       "kind": "other",
       "alsoIn": 3
     },
@@ -67,7 +67,31 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "PW",
       "kind": "result",
-      "alsoIn": 3
+      "alsoIn": 4
+    },
+    {
+      "id": "5b6a2f3852de0200",
+      "examId": "nicl-ao-2026",
+      "title": "NICL AO Mains Exam Date 2026 Out, Check official Schedule",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Ua2lIUUlQMDM1RFJabXh2RkFUdWx0dWhmOWlVODFRMllQWjBtSzNXOEF6WmZuMTVzZXN0TGU3M0t4SEduNlI2VEJWV0xnbDdMRzJfWVREb2FjR0VnSThJNjZ1NHZNdWpsTkdJYXdLVk53T2cy?oc=5",
+      "source": "NICL news (Google News)",
+      "publishedAt": "2026-12-04",
+      "firstSeen": "2026-12-07T17:28:49+05:30",
+      "publisher": "Adda247",
+      "kind": "exam-date",
+      "alsoIn": 1
+    },
+    {
+      "id": "ddc09021fce03401",
+      "examId": "nicl-ao-2026",
+      "title": "NICL AO Cut Off 2026, Check Post Wise and Category Wise Previous Year Cut Off Marks",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBYUzAzVGhXWERIcEJERWRMNUxFZzhDZUhtSUNNZ05fQWwwWExUbUROMjQzT2ZyMjk0X0h5TXpZRWRWclF3SnRtN09iR25LQnFTY2N1bW5BTQ?oc=5",
+      "source": "NICL news (Google News)",
+      "publishedAt": "2026-12-02",
+      "firstSeen": "2026-12-07T17:28:49+05:30",
+      "publisher": "Bankersadda",
+      "kind": "cut-off",
+      "alsoIn": 1
     },
     {
       "id": "41a8983a93c4eccf",
@@ -115,6 +139,18 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "Career Power",
       "kind": "result",
+      "alsoIn": 1
+    },
+    {
+      "id": "2489adb65ddd49e7",
+      "examId": "ssc-cgl-2026",
+      "title": "SSC CGL Exam Date 2026 Out: Tier 1 From September 30 to October 30, Check Official Notice",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90SHlTeUppS3NkcjNiQVlvbGt5VGVSZkJKOWw2eS1zUjlYSldQdEhFTWdQWXNFcWx4djdZTDdrTEwzUHQ3b0YtSnJVallEN2VrSU43SjNYQ21yVjA0clo3aVpRMElTY3VZWXVTZWIwYWw?oc=5",
+      "source": "SSC news (Google News)",
+      "publishedAt": "2026-11-29",
+      "firstSeen": "2026-12-07T17:28:49+05:30",
+      "publisher": "PW",
+      "kind": "exam-date",
       "alsoIn": 1
     },
     {
@@ -727,7 +763,7 @@
       "firstSeen": "2026-11-16T15:35:46+05:30",
       "publisher": "Adda247",
       "kind": "cut-off",
-      "alsoIn": 21
+      "alsoIn": 22
     },
     {
       "id": "79d3780612ffde62",
@@ -883,7 +919,7 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "Hindustan Times",
       "kind": "result",
-      "alsoIn": 3
+      "alsoIn": 4
     },
     {
       "id": "77c410fd88914dc6",
@@ -898,6 +934,18 @@
       "alsoIn": 1
     },
     {
+      "id": "078ee6800f58215c",
+      "examId": "uiic-ao-2026",
+      "title": "UIIC AO prelims result 2026 out; 5,806 candidates qualify for November 30 Mains exam",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTmZBZzQwR1lJR3Y4ZUZnWlhubW1IUm16SmY0V3k4aXlheGNkU1RFRjdKRG14dkVUQnA1eVdJdkVlRXh6Sk5oUTRkRnhucnZqNGtGTXJnS0ZPV3BPVUcxelJhWE9lNGoyR3ZfQUlJT0RLMVA5R0p0SFR1QU9lRllKU2syRS1wV2NjWGVTRkh5ZlV6TjFiM1NET3dtNWZuRDcydnV5NzlrbzRybkZId2NRSG1zeGV5RFJYR0JmNGJZUm40cnl4SjE2LWtfdzBUTl9G?oc=5",
+      "source": "UIIC news (Google News)",
+      "publishedAt": "2026-11-12",
+      "firstSeen": "2026-12-07T17:28:49+05:30",
+      "publisher": "India Today",
+      "kind": "result",
+      "alsoIn": 2
+    },
+    {
       "id": "972724983e6b1694",
       "examId": "cwc-am-general-2026",
       "title": "CWC Recruitment 2026 (327 Assistant Manager and Junior Executive Posts), Last Date To Apply 15 Nov",
@@ -907,7 +955,7 @@
       "firstSeen": "2026-11-11T15:17:10+05:30",
       "publisher": "Career Power",
       "kind": "notification",
-      "alsoIn": 23
+      "alsoIn": 24
     },
     {
       "id": "e59cba7045e0a07c",
@@ -934,18 +982,6 @@
       "alsoIn": 1
     },
     {
-      "id": "05eeeff07b27ba01",
-      "examId": "uiic-ao-2026",
-      "title": "UIIC AO prelims result 2026 out; 5,806 candidates qualify for November 30 Mains exam",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOM2lCV0dmOVpIRFRtWk9LaWI2SGtpWXZ6ODFfWHZ4S09LMnI2R01YUjM4c1FacEQzeEM0MW51TjJxZi1KWUhfWWhuaW51UklIVFBFVTRCclgtQTBtdkF1Qjl6THpsSkVGMl9DNHV2X1kwN0pPZnRqX2YzTVdtOTF1MjVvQVZMTmdkaDJsM0VGdHBnakVYUS1zTU41TDVzYkoxWW5tOXdzMWJSS05HRUhHX3VwTzhOVDM2MjhUT2pZOW5qSFV5RXlGNjFMZ3c2RnlG?oc=5",
-      "source": "UIIC news (Google News)",
-      "publishedAt": "2026-11-11",
-      "firstSeen": "2026-11-12T15:40:06+05:30",
-      "publisher": "India Today",
-      "kind": "result",
-      "alsoIn": 24
-    },
-    {
       "id": "adda70bc9162a4c8",
       "examId": "uiic-ao-2026",
       "title": "UIIC AO Mains Exam Date 2026 Out for 225 Generalists & Hindi Officers Posts",
@@ -967,7 +1003,7 @@
       "firstSeen": "2026-11-10T15:47:33+05:30",
       "publisher": "Education Times",
       "kind": "admit-card",
-      "alsoIn": 95
+      "alsoIn": 99
     },
     {
       "id": "ebc9090c35be358f",
@@ -1138,6 +1174,18 @@
       "alsoIn": 1
     },
     {
+      "id": "1a3be3f6f954492b",
+      "examId": "nicl-ao-2026",
+      "title": "NICL AO Exam Date 2026 Out, Check Shift Timing and Schedule for 321 Administrative Officer Post",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WR2dZNndHQTQ5LU5ISkJCVkF6cHB5QlVQbGRWcmFXZVBodkZUQUwyeGM1YTliMEVmMEJqazVBSUc0eWUzWEU0X0M4czc5eXNrZW4ydGQ3NVMxdVgtblhDLWVJMA?oc=5",
+      "source": "NICL news (Google News)",
+      "publishedAt": "2026-11-10",
+      "firstSeen": "2026-12-07T17:28:49+05:30",
+      "publisher": "Bankersadda",
+      "kind": "exam-date",
+      "alsoIn": 1
+    },
+    {
       "id": "d26a30c289c13de6",
       "examId": "appsc-group1-2026",
       "title": "APPSC Group 1 Application Form 2026 closes today for 166 Vacancies; no further extension",
@@ -1172,50 +1220,6 @@
       "publisher": "Adda247",
       "kind": "notification",
       "alsoIn": 5
-    },
-    {
-      "id": "926b95d02f4c9297",
-      "examId": "iocl-marketing-officer-2026",
-      "title": "**Recruitment of Quality Control Officers, 2017 - Call-letters for Personal Interview**",
-      "url": "http://180.179.13.165/ioclqcinterlive2018/QCLogin.aspx#no-back-button",
-      "source": "IOCL latest job openings",
-      "publishedAt": null,
-      "firstSeen": "2026-11-06T15:15:28+05:30",
-      "kind": "interview",
-      "alsoIn": 2
-    },
-    {
-      "id": "ef3b46d6ed950e4e",
-      "examId": "iocl-marketing-officer-2026",
-      "title": "Check Your Short-listing Status for Final Interview for Post Code ECH-01",
-      "url": "http://180.179.13.165/IOCLRDECHFI18Live/Home2ECH.aspx",
-      "source": "IOCL latest job openings",
-      "publishedAt": null,
-      "firstSeen": "2026-11-06T15:15:28+05:30",
-      "kind": "interview",
-      "alsoIn": 3
-    },
-    {
-      "id": "7954f964f955a1c5",
-      "examId": "iocl-marketing-officer-2026",
-      "title": "Click here to Check Your Result",
-      "url": "https://www.iocrefrecruit.in/iocrefrecruit/admin_login.aspx#no-back-button",
-      "source": "IOCL latest job openings",
-      "publishedAt": null,
-      "firstSeen": "2026-11-06T15:15:28+05:30",
-      "kind": "result",
-      "alsoIn": 2
-    },
-    {
-      "id": "702e9d1fe74a9ee9",
-      "examId": "iocl-marketing-officer-2026",
-      "title": "Check Your Short-listing Status for Interview for Post Code MCH-01",
-      "url": "http://180.179.13.165/IOCLRDMCHINTCALTR/HomeMCH.aspx",
-      "source": "IOCL latest job openings",
-      "publishedAt": null,
-      "firstSeen": "2026-11-06T15:15:28+05:30",
-      "kind": "interview",
-      "alsoIn": 2
     },
     {
       "id": "63440845c1558ccd",
@@ -1311,7 +1315,7 @@
       "firstSeen": "2026-11-05T15:17:19+05:30",
       "publisher": "The Times of India",
       "kind": "answer-key",
-      "alsoIn": 34
+      "alsoIn": 35
     },
     {
       "id": "937f4a42e9d47e46",
@@ -1383,7 +1387,7 @@
       "firstSeen": "2026-11-15T15:18:27+05:30",
       "publisher": "Jagran Josh",
       "kind": "answer-key",
-      "alsoIn": 11
+      "alsoIn": 12
     },
     {
       "id": "f36e2628e88e958e",
@@ -1731,7 +1735,7 @@
       "firstSeen": "2026-11-03T15:26:47+05:30",
       "publisher": "Jagran Josh",
       "kind": "exam-date",
-      "alsoIn": 25
+      "alsoIn": 27
     },
     {
       "id": "8632c69031c36bde",
@@ -1803,7 +1807,7 @@
       "firstSeen": "2026-10-31T14:15:56+05:30",
       "publisher": "Jagran Josh",
       "kind": "notification",
-      "alsoIn": 13
+      "alsoIn": 14
     },
     {
       "id": "cd131c7f3cbf09be",
@@ -2007,7 +2011,7 @@
       "firstSeen": "2026-10-26T13:33:59+05:30",
       "publisher": "EdexLive",
       "kind": "notification",
-      "alsoIn": 23
+      "alsoIn": 24
     },
     {
       "id": "35c8768885fda087",
@@ -2031,6 +2035,18 @@
       "firstSeen": "2026-10-26T13:33:59+05:30",
       "publisher": "Adda247",
       "kind": "admit-card",
+      "alsoIn": 1
+    },
+    {
+      "id": "9f0667077cae006c",
+      "examId": "nicl-ao-2026",
+      "title": "NICL AO Notification 2026 Out For 321 Posts, Check Eligibility & Apply Online",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81Y09PbWhYNUZ0MGk0NjZJX3p4bkZsZkp1OTZILWN3S0Q0Nlh1dmtwNFR4UUo4dzNMYmJhYnNYYjljNHZadEN0bFBGTjZhQUtiN2g1RkpLNXRpV1lNUElGanZIVko0aW84cmxLTFJFRDE?oc=5",
+      "source": "NICL news (Google News)",
+      "publishedAt": "2026-10-24",
+      "firstSeen": "2026-12-07T17:28:49+05:30",
+      "publisher": "PW",
+      "kind": "notification",
       "alsoIn": 1
     },
     {
@@ -2727,7 +2743,7 @@
       "firstSeen": "2026-10-15T12:00:19+05:30",
       "publisher": "India Today",
       "kind": "admit-card",
-      "alsoIn": 68
+      "alsoIn": 69
     },
     {
       "id": "ad5c82470d7b07a0",
@@ -3195,7 +3211,7 @@
       "firstSeen": "2026-11-20T15:52:38+05:30",
       "publisher": "Jagran Josh",
       "kind": "admit-card",
-      "alsoIn": 17
+      "alsoIn": 18
     },
     {
       "id": "03d8a245c14a9b55",
@@ -3278,318 +3294,6 @@
       "publisher": "Shiksha.com",
       "kind": "notification",
       "alsoIn": 4
-    },
-    {
-      "id": "66b2d418fb6f31a9",
-      "examId": "nicl-ao-2026",
-      "title": "NICL AO Recruitment 2026: 321 vacancies announced, registration begins October 8; salary up to Rs 1.14 lakh",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObzdQWWs0YTNaYy1JbXR1dnRJanZOb3FGaDByZW5rMzlwd2VFUnhwbHhDLUk2Y0pBWVFsaVMyTi14U0JGMXpmZmZ3cGFRclNzcDM1YWpvVWpiakI5aVc5MGI0MThZV3VndS1mbHY3aE8tM3VRbm5fdk1ueXNDZS1BOVd5RENCWV9NTndUWWx3dkhJblVrbk5XMTk2SXZMR3lycE9vUGkyVEp2azJqelI4YjRhal84YXJEeGtjOUpwRnc3VFYtTFVvMW02SVUzVUHSAdwBQVVfeXFMUFhDZTk4d1hsQ09fbFF1VG83bDFnU3JybTJXdmVKbGlMYTREeGk1elIxb2tUbEZNZW96OFJqNHY1YXJBcWwydzB3bnBiOUpvOUFoTzE0UDM2aTU5bENxZHBBY3VRdEJ0N0JhbU9ZS0VzQ0MzbERxLWNDWWUwUVZmTjc5N2NhWC15TXBuUVFnMHhpVW14LWRWbmgtNDBJeWFHVFZ5MkZVNUhhc1dVOWRwM2N6ZklPQ1FMeUpuY0ROWXZKX0F1OTdLTTI4YjlVV2wyRm13WHhPbzFkd1A1eA?oc=5",
-      "source": "NICL news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-10-15T08:13:17+05:30",
-      "publisher": "EdexLive",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "c3d9cb46109e25cc",
-      "examId": "nicl-ao-2026",
-      "title": "NICL AO Recruitment 2026 - 321 Vacant Administrative Officer posts announced online",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85TTdLVHNjNkRFR1czOHd4NHkwT3ZKbEpPUVJnX09WRXdaUVlXWDFfejRkb1ZfaThkMjdZOFlqNWx1V18weDBJZ0ZMZUpSWlg3N1ZHSWZvSkZKcTlsYmRDYTFRY2MxMlB1VXJIdzJoN1E?oc=5",
-      "source": "NICL news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-10-15T08:13:17+05:30",
-      "publisher": "Careers360",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "9f0667077cae006c",
-      "examId": "nicl-ao-2026",
-      "title": "NICL AO Notification 2026 Out For 321 Posts, Check Eligibility & Apply Online",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81Y09PbWhYNUZ0MGk0NjZJX3p4bkZsZkp1OTZILWN3S0Q0Nlh1dmtwNFR4UUo4dzNMYmJhYnNYYjljNHZadEN0bFBGTjZhQUtiN2g1RkpLNXRpV1lNUElGanZIVko0aW84cmxLTFJFRDE?oc=5",
-      "source": "NICL news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-10-15T08:13:17+05:30",
-      "publisher": "PW",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "162dc91d07d91203",
-      "examId": "nicl-ao-2026",
-      "title": "NICL AO Cut Off 2026, Previous Year Category-wise Cut Off Marks",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tM0JIeXdhY2tlX1JyTUFYanNyWWZjZkNER3pHVVV3dGI1ckhEUzN2UENSZW1NR3RuZ0pQeEJLUHQzUHZHU2hpQlhxaUlRV3RmUEdCUkpiVjZyeVRXUGs5T0MwdVhiTGM?oc=5",
-      "source": "NICL news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-10-15T08:13:17+05:30",
-      "publisher": "Adda247",
-      "kind": "cut-off",
-      "alsoIn": 1
-    },
-    {
-      "id": "27cc03309e63e02f",
-      "examId": "nicl-ao-2026",
-      "title": "NICL AO Recruitment 2026 Out! 321 Posts | Salary ₹1.14 Lakhs | 4-Year Bond Rules & Complete Details",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE04anF2VnhIUl9FSkx2WHhfNWJHOUVsUGpUNDlXMFZXaE5BeFZHLV9WVHRzeXBqM3RmX3hXOERkdVlWdw?oc=5",
-      "source": "NICL news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-10-15T08:13:17+05:30",
-      "publisher": "YouTube",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "847db55de34eeb92",
-      "examId": "nicl-ao-2026",
-      "title": "NICL AO Notification 2026 Out for 321 Vacancies, Apply Online Started",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Ua2lIUUlQMDM1RFJabXh2RkFUdWx0dWhmOWlVODFRMllQWjBtSzNXOEF6WmZuMTVzZXN0TGU3M0t4SEduNlI2VEJWV0xnbDdMRzJfWVREb2FjR0VnSThJNjZ1NHZNdWpsTkdJYXdLVk53T2cy?oc=5",
-      "source": "NICL news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-10-15T04:05:56+05:30",
-      "publisher": "Adda247",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "8678eb6dcea9ec0a",
-      "examId": "pci-aso-2026",
-      "title": "CBSE Class 10, 12 board exam date sheet 2027: Check expected schedule, where and how to download",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNM0hsUjl5N0YxYTloMUVyNk1Qd3padTJqTmd1X2c3eTRYeElsSzc3bWFWdkIyTmFqSzZJNHRqa2kwWXIxRXRtSW92TlVZSmdvMEtwNGtLRHNWbl96Y0pna25ZTlZjejRTRzZOUVBsYTZBZG1GRjhLQU1MWkkxOENWYW1jYkdZOU5sNWZxSHM1RDNDNlJYVTdiOG9xd3g5Slg3QjIwbVI4S2V1czNwZU8wdXNDOGdidXJjdUNFODA0eEc3SXNncWc1ckdTN1prZjlDTzI0LWZjamM4RUdlMUpIZ0JhZnppNGJvRjlURzlqV2thd0RLTEJtMGJRMHdwYWvSAYQCQVVfeXFMT1ZqYTU5cEdoUHZJZ2xRLVdjY1IyckRFNHdBSFVjdkhyQkRMMHFWd0dCODV6TFJyT2huaEZnUDhzYmVDMWlJdTRUT0FOWXZWMFQ4RVpaOFo4UGZkTWhnQWJfNm5xbThlVExOVkp0UFFnMVpPR2VRRHBjMFE5cVVQb3ItQkluLXRlSE13TUJuZXZtSjVGMGxYMzk5dkJ3RTEtWW1lUy1YUkVnQmZ4cnc0Qm92YlVMNGlXNnB3a3ZzVFZYV3BKeEpmeXJhZTExaVBxYW00NnNfQ1JIMl9mS1pvdEtPZEhaejZRUVFJSnJMZzFSY0w1Wmx1ZG9sYVYyUGNWUl9NZUY?oc=5",
-      "source": "PCI news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-10-15T04:05:56+05:30",
-      "publisher": "The Times of India",
-      "kind": "exam-date",
-      "alsoIn": 1
-    },
-    {
-      "id": "5f4ae251e636ed61",
-      "examId": "appsc-group1-2026",
-      "title": "APPSC Group 1 Notification 2026 Out For 163 Posts, Exam Date Out & Apply Online Starts",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcVF6OEs1SHdvNG9tdXJ2WElvMGh5ZUV2REo3Z1dRcE40QVpXWWxBTVRxLVJnM2JkVERSMGVwQTJ5am56YUxfcndJNUc4bm83Z1BtYkRfVmFvWWxIMjc2bW5xTEI0NWpUNVZSbW1oNG1UdGRKcGFjcVVTb3BKSHlUSWRRTQ?oc=5",
-      "source": "APPSC news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-10-15T04:05:56+05:30",
-      "publisher": "Adda247",
-      "kind": "exam-date",
-      "alsoIn": 1
-    },
-    {
-      "id": "48e8886b0f48128b",
-      "examId": "ssc-cgl-2026",
-      "title": "SSC CGL Admit Card 2026 Released: Download Hall Ticket",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ2RmVXFtVE5uV25JRnJIQm1kcjZuOUg2MThrYm5CMzR6T0lrRWZjMjNHbE1BSXZ1T19yVzljRkhXMFJkeHNZR2V0TURWbzBsOUN0V3p1cFpRazh5clh2N3lvWG1ZV1NtNmhUd2R1NzRXV3FrLWxWRnBoUDJqb1RTYkV0S1hwaW9faE91b3R0YkNSQXBKc0R3YWFTR3RWSW44VV9kN0E3TjBONVJBLXdjUktkTlF6aXM1WjhVNVM4U21mVFFDb1E?oc=5",
-      "source": "SSC news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-10-15T03:59:13+05:30",
-      "publisher": "Sakshi Education",
-      "kind": "admit-card",
-      "alsoIn": 1
-    },
-    {
-      "id": "e049c06e73cc4c0f",
-      "examId": "appsc-group1-2026",
-      "title": "APPSC Group 1 Notification 2026: Major Recruitment Reforms, 95% Local Reservation and Direct DEO Recruitment",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxObEVOMWF2UEdlSFpINTdRMmFHa1VvbUh6RTBsTEV1UFNldGxoQnJLVXVXblVnWFZkTUllUWVZVjItMDhiZlJPQWMwemJLTUtYUzAyLU1fSVJZMlpPaWpvSlM0LUJwbXVKVXFHdUpnV0pocjVpWjVzWF9ic0kwR3JCRDl0MEhMNlFXaVVwdElGWFphR3czNzNqc1BDdTZRMmJ3UEFHTHF5OTcwejI0VmZJbmxTSWFvYWl3TUJhVmJYekhkcjlOWW5nZXluTVhydy1VSXotWVF2NVdDa3BSWUZOaG5PMm45bEdoWTRPOF9PRFQ1M3Fnb2FMQUN4Yw?oc=5",
-      "source": "APPSC news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-10-15T03:59:13+05:30",
-      "publisher": "Sakshi Education",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "33b4f12942bcf523",
-      "examId": "ssc-cgl-2026",
-      "title": "SSC MTS Havaldar Result 2026 Out, Download Merit List PDF",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YVkNpRU45QjhEeXB0U1ZTb0c1ZnNiZDJZdWkyX28yS2pkaVUySlNsZC10cjJ5RHRIeFRCSlo3eU0zYmRjcWpXcFJBNHprQlgybVloYWFkcjJ5UUx3Nmh4ckZWanV2MnY1OFVObURkZjZsMkhMcmc?oc=5",
-      "source": "SSC news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-10-15T03:42:48+05:30",
-      "publisher": "Adda247",
-      "kind": "result",
-      "alsoIn": 1
-    },
-    {
-      "id": "9e9c9805b80f6305",
-      "examId": "pfrda-grade-a-2026",
-      "title": "PFRDA Admit Card 2026 Grade A Phase 1 Hall Ticket Download",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ETWI0WkQtbEoxSW9FMF9yNnk3QjlFMEIxbmxhN1pmYmZxN2ZNSktGd05DLW1ZenFBdFpWRnV2SUVBZm44TURzZUlQekJBanRVTl9INWJ5Y3FQSEdfWkpVMDA4LUVlSWNNazJPT0V5SEVIQ1JQdEpmUmxPN3U?oc=5",
-      "source": "PFRDA news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-10-15T12:00:19+05:30",
-      "publisher": "KollegeApply News",
-      "kind": "admit-card",
-      "alsoIn": 1
-    },
-    {
-      "id": "564db8d128091728",
-      "examId": "ssc-cgl-2026",
-      "title": "SSC CGL Admit Card 2026 (OUT): Download Tier 1 Exam Hall Ticket at ssc.gov.in",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb3JFaWp1Nk9LV0FGSnVKalVPN210cVJpYmx4c09YRi1lZEIzUnBDWUxIWTRnVFo2NDdrM3pKWFZRZnJNd1ZQMmU5VzQyWkxncFJqSS1HZTlJS2QzWklreGx4STY3S1ByNFlMTVlsYXJDYWJYa0Ewamg2Smw4NENOcmNpVlZwc3l0b25KX3RzMVRtcERVNnJaR1dvLWxzaU5YQkNraVkxNllIcUdYUTZGamd0YnFqWk9pcUlLZGk5UEhnNy11Z2fSAcwBQVVfeXFMT2d6RDF5d1R2YUd2cnE4dFI4U3pQTGpYSlNBM2lOZ2lGUDVWd0owS3l1VzVYUmNQY0dPZHl3V291dXVfTzg2eS1odG5kZHhkeWctdnZXZE4tX2d4N29LUFk2ZmVIdnd1UVg2TmcyeTlEeW5BSWFjM0x6LTNKUklxeklTUTJQcHBMS3MtWE5YVG9IVHE2ZlViZW9XRlN6bFN2RUxVTWJOejZORFpPU1NOUkpQSElka19xTTc0RlF2akJXSzdyQk5PaFUwb0lO?oc=5",
-      "source": "SSC news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-10-15T13:12:05+05:30",
-      "publisher": "Jagran Josh",
-      "kind": "admit-card",
-      "alsoIn": 6
-    },
-    {
-      "id": "ddc09021fce03401",
-      "examId": "nicl-ao-2026",
-      "title": "NICL AO Cut Off 2026, Check Post Wise and Category Wise Previous Year Cut Off Marks",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBYUzAzVGhXWERIcEJERWRMNUxFZzhDZUhtSUNNZ05fQWwwWExUbUROMjQzT2ZyMjk0X0h5TXpZRWRWclF3SnRtN09iR25LQnFTY2N1bW5BTQ?oc=5",
-      "source": "NICL news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-10-17T12:39:43+05:30",
-      "publisher": "Bankersadda",
-      "kind": "cut-off",
-      "alsoIn": 1
-    },
-    {
-      "id": "92cf3c0d20714acc",
-      "examId": "nicl-ao-2026",
-      "title": "NICL AO Recruitment 2026 Notification Released for 321 Posts - Check Short Notice, Apply Online Date and More",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdXk0aTF4dV8yQ21WLWNuZEs1VkpON1gxcXo3TU54elNDQy1YX2xMZWRlU1QtWU5tYmZfa1dKSlhuQjY1M29sekVvM1p4YnZuTjB2dGQ1Q2hQRzZXX0hKV0tBSm8zTWxxeEJKZW5CSzJ6UjlFdzVnRlVaYjdoa2VrODQzM1JZZjlTQ2xYZXNERUtwSnlwMGtveTFBdnluSWtrR1hBOW43YnNDM3ZxZ1RfWVRhUnV6am41NUpYcXRodkYxcV9oeWpyTTBlYXBMN2xsYkhBbWJ2UHR0NlBmSFo0Y01VZVZzSlVyby1r0gHyAUFVX3lxTE01c2dIQllVMkxxTVBCNkJCNDd1cTlCTkFZSFg3b25tRkhhdU81dHdjNU0tbWp2Z0VUUjFKaVh1X2ozbUE2eklURjdqa1BCMlhPTThDU2IyVVdIb0lnUWpveXhOX1VJNlU2TDBIOEZiRnNpY2t3WWtQY2VLZ1gtNlg5bVczWmZWbC02bk93eTVMQkx5S3J4QWF0dl9aZ2xBVmlpQkctRHZWU21yN0pCWkdHbDNJNW5GV3pqeTlmZnpMX00wN014SmdYRU93Y1REejQtNjMwMnk3UG9KaHZDaktUQUZNY1VxWGd5SXVleWRKWmtB?oc=5",
-      "source": "NICL news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-10-20T13:23:14+05:30",
-      "publisher": "Jagran Josh",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "07afe2e22e6fb180",
-      "examId": "nicl-ao-2026",
-      "title": "NICL AO Previous Year Cutoff: Check Post & Category-Wise Qualifying Marks",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYnlUVEpuTFFRVWlZTnNtSkt0bkNNNWxURk41aV9FXzVNSnBNZDR5Z3c5cGJIeXlNNGZFLTBfeWVwZmI1eWpKUDFwenJzdlR2RVJ5NktxY2Y3Vm5VVUFUc3RKbV9vR3NUWmxTczZIMi1LemVfeG9pOC1icmtZWWhGRXZtLWJWc1d2d3h4QlhOajVkanczSnlhX1Vvb2Z5S3kwN05LRFltOWxJMVNiVXdpclNXd0lRSEVidThF0gHCAUFVX3lxTE9oZkNOMG1nMVNDVV9QRi1JTWRKNUEtbkFrdDVsT2JsNTBtc2w0bWJnR0pDWlJsSVBfb0ZRMFlEYURZNVd0dUhlYXlRWjluYVJ4eUFINGhxU29FNldmOXRVbG8ydXJwOVM5VWtnbjlfSUJ0VDRUUTMzTkpseGhlOUYwM28tdXQxX2NGZTBKN2N1MGZIV3k0QmpWZE56NklwcFZRRV90eXpLWTc0MTZMaGZnRW56eHVPVXJaX1R5dm1HRldn?oc=5",
-      "source": "NICL news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-10-20T13:23:14+05:30",
-      "publisher": "Jagran Josh",
-      "kind": "cut-off",
-      "alsoIn": 1
-    },
-    {
-      "id": "6d03952cc61b9d85",
-      "examId": "nicl-ao-2026",
-      "title": "NICL AO Recruitment 2026 Out, Apply Online Starts, Check Last Date and Application Fee",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Ua2lIUUlQMDM1RFJabXh2RkFUdWx0dWhmOWlVODFRMllQWjBtSzNXOEF6WmZuMTVzZXN0TGU3M0t4SEduNlI2VEJWV0xnbDdMRzJfWVREb2FjR0VnSThJNjZ1NHZNdWpsTkdJYXdLVk53T2cy?oc=5",
-      "source": "NICL news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-10-24T13:03:51+05:30",
-      "publisher": "Adda247",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "ac813025b31b1330",
-      "examId": "pci-aso-2026",
-      "title": "MIB nominates 13 working journalists to Press Council of India in updated gazette notification",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaGJDVkFZTVJQYWxsRURIMldqNTJscFR6RFZlVFhNYWtTcWNOQTRIOFRScktqbVZYWXdrOVVBTmVjU0sxcFBscWl2UmxNTkNtbVFLc0hYal96emdtMWR3QnBOOGNpSE1UZnhfbzN0LUJ1ZU02NnFrTl81eHBBRGRxXzU3OEozemNhYXBsM2RRMU1fa2lCZzhibXlhdV9sby1ndVFKclhGXzl6cUtRR1lwS3VoLUxyWmIyNV9fblNFenBJWjhUd1p4NA?oc=5",
-      "source": "PCI news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-10-24T13:03:51+05:30",
-      "publisher": "Adgully",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "e4b728fa3ad47af0",
-      "examId": "nicl-ao-2026",
-      "title": "NICL AO Recruitment 2026 Out, Apply Online Last Date (28 Oct), Check Exam Date",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Ua2lIUUlQMDM1RFJabXh2RkFUdWx0dWhmOWlVODFRMllQWjBtSzNXOEF6WmZuMTVzZXN0TGU3M0t4SEduNlI2VEJWV0xnbDdMRzJfWVREb2FjR0VnSThJNjZ1NHZNdWpsTkdJYXdLVk53T2cy?oc=5",
-      "source": "NICL news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-10-27T13:48:20+05:30",
-      "publisher": "Adda247",
-      "kind": "exam-date",
-      "alsoIn": 1
-    },
-    {
-      "id": "209aea52a53f4ce8",
-      "examId": "nicl-ao-2026",
-      "title": "NICL AO Recruitment 2026 Out, Last Date to Apply Today, Check Link",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Ua2lIUUlQMDM1RFJabXh2RkFUdWx0dWhmOWlVODFRMllQWjBtSzNXOEF6WmZuMTVzZXN0TGU3M0t4SEduNlI2VEJWV0xnbDdMRzJfWVREb2FjR0VnSThJNjZ1NHZNdWpsTkdJYXdLVk53T2cy?oc=5",
-      "source": "NICL news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-10-28T14:25:13+05:30",
-      "publisher": "Adda247",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "723e160b3b239c20",
-      "examId": "nicl-ao-2026",
-      "title": "NICL AO Notification 2026, Last Date to Apply Today For 321 Administrative Officer Post",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WR2dZNndHQTQ5LU5ISkJCVkF6cHB5QlVQbGRWcmFXZVBodkZUQUwyeGM1YTliMEVmMEJqazVBSUc0eWUzWEU0X0M4czc5eXNrZW4ydGQ3NVMxdVgtblhDLWVJMA?oc=5",
-      "source": "NICL news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-10-28T14:25:13+05:30",
-      "publisher": "Bankersadda",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "6b389b9a02cc5f8c",
-      "examId": "nicl-ao-2026",
-      "title": "NICL AO Exam Date 2026 Out, Prelims Scheduled for 17 November",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Ua2lIUUlQMDM1RFJabXh2RkFUdWx0dWhmOWlVODFRMllQWjBtSzNXOEF6WmZuMTVzZXN0TGU3M0t4SEduNlI2VEJWV0xnbDdMRzJfWVREb2FjR0VnSThJNjZ1NHZNdWpsTkdJYXdLVk53T2cy?oc=5",
-      "source": "NICL news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-10-29T14:20:10+05:30",
-      "publisher": "Adda247",
-      "kind": "exam-date",
-      "alsoIn": 1
-    },
-    {
-      "id": "1a3be3f6f954492b",
-      "examId": "nicl-ao-2026",
-      "title": "NICL AO Exam Date 2026 Out, Check Shift Timing and Schedule for 321 Administrative Officer Post",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WR2dZNndHQTQ5LU5ISkJCVkF6cHB5QlVQbGRWcmFXZVBodkZUQUwyeGM1YTliMEVmMEJqazVBSUc0eWUzWEU0X0M4czc5eXNrZW4ydGQ3NVMxdVgtblhDLWVJMA?oc=5",
-      "source": "NICL news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-10-30T14:25:48+05:30",
-      "publisher": "Bankersadda",
-      "kind": "exam-date",
-      "alsoIn": 1
-    },
-    {
-      "id": "72366b36c4c03154",
-      "examId": "nicl-ao-2026",
-      "title": "NICL AO Exam Date 2026 Out, PET Scheduled Starts From 9 Nov and Prelims on 17 November",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Ua2lIUUlQMDM1RFJabXh2RkFUdWx0dWhmOWlVODFRMllQWjBtSzNXOEF6WmZuMTVzZXN0TGU3M0t4SEduNlI2VEJWV0xnbDdMRzJfWVREb2FjR0VnSThJNjZ1NHZNdWpsTkdJYXdLVk53T2cy?oc=5",
-      "source": "NICL news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-11-07T14:39:36+05:30",
-      "publisher": "Adda247",
-      "kind": "exam-date",
-      "alsoIn": 1
-    },
-    {
-      "id": "1610d7b300a8b110",
-      "examId": "appsc-group1-2026",
-      "title": "TNPSC Group 1 Answer Key 2026 Released: Download Prelims Provisional Answer Key, Direct Link Here",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdVV1LWZkenZsM3hkY0gtNjREZXF6Z2VjUEFBdzR3a0FrdUpOVENxSEtLZE5pcFZHTGNfczZoTFQ5MWx1OVlnMDhKSzg4Q1VjMDZiZ3EzdTh5V3Z2aWlCNjI5VDBVcmExQVlwWFNUR3YzekppRFZnd2ZjVVNrWGRfcU1tM1V4Z0VWSlVBX2J2Y1ZaZ2F2NzVRck9jOC1Xd3hJeWpKQTl6dTRoa1ZTVkNQcnI1UXRaR1FmcDJBbkRrNlZXbldkaktTX1lhWmNObktsX1FxNzN5M2FzUHo40gHjAUFVX3lxTE1iUjJOUVNJekNMckYweW83TUZhVV9UdHg4TVNGWUhpNHJiLXJGT3pvN21pNkFZS1A3QU05OVBwUm15eGFVemRnRFg1eEo5Mjh1UTJtcmtfS2t6S0FjX0ZIWFFoWmdSV05VZF9NTXhIcklPSzNPTFZweEpzNmF5R080aVJRZnZuZ1ExNWJ2Y04wNjVib1pLeldpejI4NW96bkRkYk5VWFN6S3JGWXZPcjgtZ0R1WGVZNklsblpfRnRieWJIM0hVY1R3bENhbl9HWDU5SmtvcEU0MlhUSWpLcHk5M0Fr?oc=5",
-      "source": "APPSC exam news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-11-17T16:32:06+05:30",
-      "publisher": "Jagran Josh",
-      "kind": "answer-key",
-      "alsoIn": 1
-    },
-    {
-      "id": "5b6a2f3852de0200",
-      "examId": "nicl-ao-2026",
-      "title": "NICL AO Mains Exam Date 2026 Out, Check official Schedule",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Ua2lIUUlQMDM1RFJabXh2RkFUdWx0dWhmOWlVODFRMllQWjBtSzNXOEF6WmZuMTVzZXN0TGU3M0t4SEduNlI2VEJWV0xnbDdMRzJfWVREb2FjR0VnSThJNjZ1NHZNdWpsTkdJYXdLVk53T2cy?oc=5",
-      "source": "NICL news (Google News)",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-12-05T16:35:34+05:30",
-      "publisher": "Adda247",
-      "kind": "exam-date",
-      "alsoIn": 1
     }
   ]
 }
