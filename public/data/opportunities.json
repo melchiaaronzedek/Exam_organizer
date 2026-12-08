@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-12-07T17:30:44+05:30",
+  "discoveredAt": "2026-12-08T19:09:34+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,128 @@
     }
   ],
   "discovered": [
+    {
+      "id": "c813f76ce78e8b0d",
+      "org": "TNPSC",
+      "post": "TNPSC Annual Planner at tnpsc.gov.in Group 1, 2, 4 & Other , Check Exam Schedule - Adda247",
+      "title": "TNPSC Annual Planner 2027 Out at tnpsc.gov.in For Group 1, 2, 4 & Other Posts, Check Exam Schedule - Adda247",
+      "track": "state",
+      "sector": "state",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zRWRVVVZ5S21kdlZqUUdVN1FHZ090NjVSNF9aUHNkYkt1aEFyZDZkajlPb1RDZ2VzazIyNVc5R0NVa1FOVHhiN3FfU0FfWVdUSXQ0M3VNRHh5bEpQVDZQZURQOHRkTGh4cEh3?oc=5",
+      "source": "News · TNPSC",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: group 1",
+        "state"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-08",
+      "firstSeen": "2026-12-08T19:09:34+05:30",
+      "curated": false
+    },
+    {
+      "id": "54b07ed4ea077f2d",
+      "org": "IREDA",
+      "post": "IREDA (Cancelled) - Withdrawn 32 Manager & Officer",
+      "title": "IREDA Recruitment 2026 (Cancelled) - Notification Withdrawn for 32 Manager & Officer Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/ireda-recruitment-2026-notification-out-apply-online-for-32-manager-and-officer-posts-3041491",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-08",
+      "firstSeen": "2026-12-08T19:09:34+05:30",
+      "curated": false
+    },
+    {
+      "id": "414cf911c1633fdb",
+      "org": "Maharashtra CID",
+      "post": "Maharashtra CID – Apply Offline 3 Legal Advisor, Legal Officer",
+      "title": "Maharashtra CID Recruitment 2027 – Apply Offline for 3 Legal Advisor, Legal Officer Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/maharashtra-cid-recruitment-2027-legal-advisor-legal-officer-group-b-3088769",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-08",
+      "firstSeen": "2026-12-08T19:09:34+05:30",
+      "curated": false
+    },
+    {
+      "id": "f465788e560b5490",
+      "org": "A&N",
+      "post": "A&N Agriculture Department Assistant Director – Apply Offline",
+      "title": "A&N Agriculture Department Assistant Director Recruitment 2027 – Apply Offline",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/a-n-agriculture-department-assistant-director-recruitment-2027-3088758",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 60,
+      "fitWhy": [
+        "role: assistant director",
+        "agriculture degree"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-08",
+      "firstSeen": "2026-12-08T19:09:34+05:30",
+      "curated": false
+    },
+    {
+      "id": "ad626eebdb1d8713",
+      "org": "TISS",
+      "post": "TISS Project Coordinator Cum Documentation Officer",
+      "title": "TISS Project Coordinator Cum Documentation Officer Recruitment 2026 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/tiss-project-coordinator-cum-documentation-officer-recruitment-2026-3088750",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-08",
+      "firstSeen": "2026-12-08T19:09:34+05:30",
+      "curated": false
+    },
     {
       "id": "69400b595f30c3df",
       "org": "NSC",
@@ -11339,7 +11461,7 @@
       "summary": "Truva - Valuation Analyst 0 - 3 yrs 16-18 LPA Mumbai/Bangalore Posted 1 day ago Valuation Data Analytics Market Research + 1 Posted 1 day ago",
       "id": "portal-bff8fde38b29",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-07T17:30:47+05:30"
+      "lastSeen": "2026-12-08T19:09:39+05:30"
     },
     {
       "org": "2070 Health",
@@ -11483,7 +11605,7 @@
       "summary": "Associate Product Manager (APM) | Remote | Freshers Welcome No resume shortlisting here. Every applicant takes the same 10-minute video assessment, so your skills speak first, not your college name. ABOUT US We're an early-stage, founder-led tech startup based in Delhi NCR, building a consumer internet product for",
       "id": "portal-1546c181f5c6",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-07T17:30:47+05:30"
+      "lastSeen": "2026-12-08T19:09:39+05:30"
     },
     {
       "org": "Staunch Jobs",
@@ -11532,7 +11654,7 @@
       "summary": null,
       "id": "portal-86508bc8f443",
       "firstSeen": "2026-11-28T16:19:59+05:30",
-      "lastSeen": "2026-12-07T17:30:47+05:30"
+      "lastSeen": "2026-12-08T19:09:39+05:30"
     },
     {
       "org": "Shree Balaji Employment Services Pvt. Ltd",
@@ -11631,6 +11753,55 @@
       "id": "portal-ebe45694cd7e",
       "firstSeen": "2026-11-12T15:42:10+05:30",
       "lastSeen": "2026-11-23T16:39:57+05:30"
+    },
+    {
+      "org": "The Indian Hotels Company Limited (IHCL)",
+      "post": "Leadership Accelerator Program (LAP) Trainee",
+      "title": "Leadership Accelerator Program (LAP) Trainee",
+      "sector": "private",
+      "track": "private",
+      "eligibility": "Fresher OK — the listing says entry level",
+      "experienceText": "entry level",
+      "experienceMinYears": 0.0,
+      "experienceSource": "listing",
+      "experienceNote": "Fresher OK — the listing says entry level",
+      "checkedVia": "page",
+      "pay": null,
+      "payLakh": null,
+      "payMinLakh": null,
+      "payMaxLakh": null,
+      "payStated": false,
+      "trust": "verified",
+      "trustWhy": "indian hotels",
+      "website": null,
+      "checked": true,
+      "locations": [
+        "Mumbai",
+        "Maharashtra",
+        "India"
+      ],
+      "link": "https://in.linkedin.com/jobs/view/leadership-accelerator-program-lap-trainee-at-the-indian-hotels-company-limited-ihcl-4498413683",
+      "source": "LinkedIn",
+      "sourceType": "portal",
+      "fit": 10,
+      "fitWhy": [
+        "private",
+        "pay not listed",
+        "verified employer",
+        "fresher OK",
+        "listing opened and checked"
+      ],
+      "status": "open",
+      "postedAt": "2026-12-07",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "curated": false,
+      "kind": "portal",
+      "summary": "Location: Multiple Locations Across India Openings: Multiple Experience: 2-4 Years Qualification: MBA / Post Graduate Degree in Management or equivalent Programme Start Date: January 2027 Job Objective To develop a pipeline of future hotel leaders through an accelerated, structured learning journey that provides",
+      "id": "portal-8867523d3197",
+      "firstSeen": "2026-12-08T19:09:39+05:30",
+      "lastSeen": "2026-12-08T19:09:39+05:30"
     },
     {
       "org": "Malabar Gold",
@@ -11827,7 +11998,7 @@
       "summary": null,
       "id": "portal-00663d6a5184",
       "firstSeen": "2026-12-05T16:37:49+05:30",
-      "lastSeen": "2026-12-07T17:30:47+05:30"
+      "lastSeen": "2026-12-08T19:09:39+05:30"
     },
     {
       "org": "Cushman & Wakefield",
@@ -11877,7 +12048,7 @@
       "summary": null,
       "id": "portal-ec7a817dd7ae",
       "firstSeen": "2026-12-04T09:03:22+05:30",
-      "lastSeen": "2026-12-07T17:30:47+05:30"
+      "lastSeen": "2026-12-08T19:09:39+05:30"
     },
     {
       "org": "Genpact",
@@ -12022,7 +12193,7 @@
       "summary": null,
       "id": "portal-69c99a0a7d81",
       "firstSeen": "2026-11-30T17:42:03+05:30",
-      "lastSeen": "2026-12-07T17:30:47+05:30"
+      "lastSeen": "2026-12-08T19:09:39+05:30"
     },
     {
       "org": "nuvama group",
@@ -12166,7 +12337,7 @@
       "summary": null,
       "id": "portal-ae94c68590cf",
       "firstSeen": "2026-11-28T16:19:59+05:30",
-      "lastSeen": "2026-12-07T17:30:47+05:30"
+      "lastSeen": "2026-12-08T19:09:39+05:30"
     },
     {
       "org": "DP World",
@@ -12215,7 +12386,7 @@
       "summary": null,
       "id": "portal-084617f13573",
       "firstSeen": "2026-11-26T16:56:39+05:30",
-      "lastSeen": "2026-12-07T17:30:47+05:30"
+      "lastSeen": "2026-12-08T19:09:39+05:30"
     },
     {
       "org": "The Muthoot Group",
@@ -12611,7 +12782,7 @@
       "summary": null,
       "id": "portal-7e29a8f427a8",
       "firstSeen": "2026-11-15T15:20:32+05:30",
-      "lastSeen": "2026-12-06T16:18:00+05:30"
+      "lastSeen": "2026-12-08T19:09:39+05:30"
     },
     {
       "org": "Wipro Limited",
@@ -12712,7 +12883,7 @@
       "lastSeen": "2026-11-18T16:10:03+05:30"
     }
   ],
-  "portalAt": "2026-12-07T17:30:47+05:30",
+  "portalAt": "2026-12-08T19:09:39+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -12739,7 +12910,7 @@
       "name": "Naukri",
       "ok": false,
       "fetched": 0,
-      "errors": 7,
+      "errors": 8,
       "error": "blocked (recaptcha) — 406 Client Error: Not Acceptable for url: https://www.naukri",
       "state": "blocked",
       "reason": "recaptcha",
@@ -12748,32 +12919,32 @@
     {
       "name": "Foundit",
       "ok": true,
-      "fetched": 332,
+      "fetched": 329,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 332
+      "scanned": 329
     },
     {
       "name": "Unstop",
       "ok": true,
-      "fetched": 363,
+      "fetched": 359,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 363
+      "scanned": 359
     },
     {
       "name": "LinkedIn",
       "ok": true,
-      "fetched": 20,
-      "errors": 8,
+      "fetched": 60,
+      "errors": 4,
       "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
       "state": "partial",
       "reason": "some queries failed",
-      "scanned": 20
+      "scanned": 60
     },
     {
       "name": "Internshala",
@@ -12799,7 +12970,7 @@
       "name": "TimesJobs",
       "ok": false,
       "fetched": 0,
-      "errors": 6,
+      "errors": 7,
       "error": "blocked (listing loads client-side)",
       "state": "blocked",
       "reason": "listing loads client-sid",

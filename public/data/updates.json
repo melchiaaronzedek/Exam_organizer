@@ -1,17 +1,29 @@
 {
-  "updatedAt": "2026-12-07T17:28:49+05:30",
+  "updatedAt": "2026-12-08T19:07:38+05:30",
   "baseline": false,
   "updates": [
     {
-      "id": "0c049c5288a83106",
+      "id": "47b93a3159a70187",
       "examId": "pfrda-grade-a-2026",
       "title": "Recruitment of Grade A (Assistant...",
-      "url": "http://ibpsreg.ibps.in/pfrdajul26/oecla_nov26/login.php?appid=4e5b9d7c7360448fd110dbb610d4b684",
+      "url": "https://www.pfrda.org.in/en/web/pfrda/w/recruitment-of-grade-a-assistant-manager-2026-information-handout-for-phase-ii",
       "source": "PFRDA careers",
       "publishedAt": null,
-      "firstSeen": "2026-12-07T17:28:49+05:30",
+      "firstSeen": "2026-12-08T19:07:38+05:30",
       "kind": "other",
       "alsoIn": 3
+    },
+    {
+      "id": "0c66271f1ef331b7",
+      "examId": "upsc-epfo-apfc-2026",
+      "title": "UPSC EPFO APFC Exam Date 2026 Out, Check Exam Schedule",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRY2QwOWM5blg2VXpRUlItUk9TT3FyamhGUm5rU05FUFE0ajVFd3JLSWU3ZlE2OW91SVJiRmR4ZFlxa3loa1NSSGtmVUcwY2xnU2Nld0V6ZDRMQU90RXE0SFJWbU5hRlZIUU5hU3BfcGcxQ2JRenVZ?oc=5",
+      "source": "UPSC EPFO news (Google News)",
+      "publishedAt": "2026-12-08",
+      "firstSeen": "2026-12-08T19:07:38+05:30",
+      "publisher": "Adda247",
+      "kind": "exam-date",
+      "alsoIn": 1
     },
     {
       "id": "9a9a28a9f2a6b35d",
@@ -67,7 +79,7 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "PW",
       "kind": "result",
-      "alsoIn": 4
+      "alsoIn": 5
     },
     {
       "id": "5b6a2f3852de0200",
@@ -91,6 +103,18 @@
       "firstSeen": "2026-12-07T17:28:49+05:30",
       "publisher": "Bankersadda",
       "kind": "cut-off",
+      "alsoIn": 1
+    },
+    {
+      "id": "c9ea4d5a0f648c6c",
+      "examId": "iocl-marketing-officer-2026",
+      "title": "IOCL Apprentice Recruitment 2026 – Apply Online for 500 Technician Apprentice, Trade Apprentice and More Posts",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVEdVX1hXVmEwanlUOElrSkluREJ6UDNRemhsWHRxVXdWeXB0cFI2UDFEZC1KU1JveEJEQW5oTVpxREN4STBUbV8wemxLOERwWDRKaGVFdWgtZG1fdjU5MHV0Y25waVpyVjNXb2RySDhzTkZIdWhsTUhOaFFPRmlWb1hacW0?oc=5",
+      "source": "IOCL news (Google News)",
+      "publishedAt": "2026-12-02",
+      "firstSeen": "2026-12-08T19:07:38+05:30",
+      "publisher": "FreeJobAlert.Com",
+      "kind": "notification",
       "alsoIn": 1
     },
     {
@@ -294,6 +318,18 @@
       "firstSeen": "2026-11-25T17:08:41+05:30",
       "publisher": "Adda247",
       "kind": "result",
+      "alsoIn": 1
+    },
+    {
+      "id": "1f91b765a3796b82",
+      "examId": "nicl-ao-2026",
+      "title": "NICL Assistant Cut Off 2026, Check Expected (Prelims) and Last Year Category Wise Marks",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qcXRIMndQRlhnOU9KMWo3cEx0cjFXSFI0MlZlZmJTcjRwXzZpaFNpNVEwYV9xMms2VFZHb0ZNRHUtZkdBVEE2QjJVemF6UlpRa0trT1Brd3FjQVZXUFVpVzFn?oc=5",
+      "source": "NICL news (Google News)",
+      "publishedAt": "2026-11-23",
+      "firstSeen": "2026-12-08T19:07:38+05:30",
+      "publisher": "Adda247",
+      "kind": "cut-off",
       "alsoIn": 1
     },
     {
@@ -763,7 +799,7 @@
       "firstSeen": "2026-11-16T15:35:46+05:30",
       "publisher": "Adda247",
       "kind": "cut-off",
-      "alsoIn": 22
+      "alsoIn": 23
     },
     {
       "id": "79d3780612ffde62",
@@ -919,7 +955,7 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "Hindustan Times",
       "kind": "result",
-      "alsoIn": 4
+      "alsoIn": 5
     },
     {
       "id": "77c410fd88914dc6",
@@ -955,7 +991,7 @@
       "firstSeen": "2026-11-11T15:17:10+05:30",
       "publisher": "Career Power",
       "kind": "notification",
-      "alsoIn": 24
+      "alsoIn": 25
     },
     {
       "id": "e59cba7045e0a07c",
@@ -1003,7 +1039,7 @@
       "firstSeen": "2026-11-10T15:47:33+05:30",
       "publisher": "Education Times",
       "kind": "admit-card",
-      "alsoIn": 99
+      "alsoIn": 102
     },
     {
       "id": "ebc9090c35be358f",
@@ -1315,7 +1351,7 @@
       "firstSeen": "2026-11-05T15:17:19+05:30",
       "publisher": "The Times of India",
       "kind": "answer-key",
-      "alsoIn": 35
+      "alsoIn": 36
     },
     {
       "id": "937f4a42e9d47e46",
@@ -1735,7 +1771,7 @@
       "firstSeen": "2026-11-03T15:26:47+05:30",
       "publisher": "Jagran Josh",
       "kind": "exam-date",
-      "alsoIn": 27
+      "alsoIn": 28
     },
     {
       "id": "8632c69031c36bde",
@@ -1807,7 +1843,7 @@
       "firstSeen": "2026-10-31T14:15:56+05:30",
       "publisher": "Jagran Josh",
       "kind": "notification",
-      "alsoIn": 14
+      "alsoIn": 15
     },
     {
       "id": "cd131c7f3cbf09be",
@@ -2011,7 +2047,7 @@
       "firstSeen": "2026-10-26T13:33:59+05:30",
       "publisher": "EdexLive",
       "kind": "notification",
-      "alsoIn": 24
+      "alsoIn": 25
     },
     {
       "id": "35c8768885fda087",
@@ -2218,6 +2254,18 @@
       "alsoIn": 1
     },
     {
+      "id": "a16791b961376f19",
+      "examId": "nicl-ao-2026",
+      "title": "NICL Assistant Mains Exam Date 2026 Out for 500 Posts",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6VWphWjdoZTJYSHcxY2wtaGhlR2Q3NjNyeWNFTUFlbW0yWnpyV2lRS2NUc2VyUFBwQmZ1WW5DcHAzb2laNm8tLWJoX2hXSU5XaGd4YmtoSDhYb0lTRXRiXzJ2Zkt3ZlNtVE5JVA?oc=5",
+      "source": "NICL news (Google News)",
+      "publishedAt": "2026-10-21",
+      "firstSeen": "2026-12-08T19:07:38+05:30",
+      "publisher": "Bankersadda",
+      "kind": "exam-date",
+      "alsoIn": 1
+    },
+    {
       "id": "0f1102ee07eedafc",
       "examId": "aai-je-2026",
       "title": "AAI Admit Card 2026 Out, Download Manager & Junior Executive Hall Ticket",
@@ -2371,7 +2419,7 @@
       "firstSeen": "2026-10-18T12:54:04+05:30",
       "publisher": "Moneycontrol.com",
       "kind": "notification",
-      "alsoIn": 29
+      "alsoIn": 30
     },
     {
       "id": "307f72dfb095c2e4",
@@ -2638,6 +2686,28 @@
       "alsoIn": 23
     },
     {
+      "id": "8a2f95de60adb61f",
+      "examId": "pci-aso-2026",
+      "title": "Vacancy Circular dated 26.09.2026: Applications are invited from eligible Indian citizens to fill up the vacancies for the posts of Assistant Section Officer (Group B Non-Gazetted) in Press Council of India.",
+      "url": "https://presscouncil.nic.in/ViewPdfContent.aspx?Page=DocumentsOfPCI&Position=Opening&Title=2378",
+      "source": "Press Council home",
+      "publishedAt": "2026-10-15",
+      "firstSeen": "2026-12-08T19:07:38+05:30",
+      "kind": "notification",
+      "alsoIn": 1
+    },
+    {
+      "id": "96ee9e241b322ea3",
+      "examId": "pci-aso-2026",
+      "title": "Notice regarding Exam held on 04.05.2025 for the post of Assistant Section Officer (ASO).",
+      "url": "https://presscouncil.nic.in/ViewPdfContent.aspx?Page=DocumentsOfPCI&Title=Notice%20regarding%20Exam%20held%20on%2004.05.2025%20for%20the%20post%20of%20Assistant%20Section%20Officer%20(ASO",
+      "source": "Press Council home",
+      "publishedAt": "2026-10-15",
+      "firstSeen": "2026-12-08T19:07:38+05:30",
+      "kind": "other",
+      "alsoIn": 1
+    },
+    {
       "id": "a12c8c03d6e37cfd",
       "examId": "ssc-cgl-2026",
       "title": "Income Tax Delhi Sports Quota Recruitment 2026: Apply Online for 119 Vacancies",
@@ -2743,7 +2813,7 @@
       "firstSeen": "2026-10-15T12:00:19+05:30",
       "publisher": "India Today",
       "kind": "admit-card",
-      "alsoIn": 69
+      "alsoIn": 70
     },
     {
       "id": "ad5c82470d7b07a0",
@@ -2959,6 +3029,18 @@
       "firstSeen": "2026-10-29T14:20:10+05:30",
       "publisher": "Adda247",
       "kind": "exam-date",
+      "alsoIn": 1
+    },
+    {
+      "id": "8cb13b9541e4cb8e",
+      "examId": "appsc-group1-2026",
+      "title": "APPSC DIET Lecturer Recruitment 2026, Last Date Revised to 31 December for 160 DIET and SCERT Posts",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcjVLLS0tSGY5MlZJX0lhSEQ4VkJLWGxvT3lrVk5rQTVrZjJ0TXhUZGQ2TXJIUEt5eTIwM2dxNWhJaG0wc2g5RTFyS0NKY3VsanRuMVVXaWNPOFdjcXJ4NlBnbFpCX2FpREUwMVcyYjcyc1YyaG40WEZVdTM1YUpLRw?oc=5",
+      "source": "APPSC exam news (Google News)",
+      "publishedAt": "2026-10-13",
+      "firstSeen": "2026-12-08T19:07:38+05:30",
+      "publisher": "Adda247",
+      "kind": "notification",
       "alsoIn": 1
     },
     {
@@ -3211,89 +3293,7 @@
       "firstSeen": "2026-11-20T15:52:38+05:30",
       "publisher": "Jagran Josh",
       "kind": "admit-card",
-      "alsoIn": 18
-    },
-    {
-      "id": "03d8a245c14a9b55",
-      "examId": "nicl-ao-2026",
-      "title": "NICL AO Recruitment 2026: Registration begins for 321 posts at nationalinsurance.nic.co.in",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMExQeGZPZUpwZEdwdWRYQnE0SFljb2dLSGNISjdCWkxpOGVySlhJLWdsM2c5SXA5SDFxSWZPMnFJTVM1cXRUM3dtTUdwcl9jQlRNb0pwT3lValFaZmRuUWQxWFB6VFdOYVQ4TmV6TUVCZnN3NWJvRm9FLXNONi1nZlNSSVRtRl83RUJhbFdnOXd1TFJEV1RqVHBFLVFBeEhvOUdOM056Y0ZVOEtGdEF2WV9aTnBpODDSAcQBQVVfeXFMT0FaazJWemx3aEZQYmpuTXRWRDg3T3U1d3ZGRTlGVkcyb01fbm9iUGJSdkMtTFB4LUtxREZZcHk4RG9jN3hEMDRuZFMwZU41bFFCWk1wYVNkdEpNZ0hJNmRiMnNxZkpycWdYUGhvUDFaeEJwMnBQM0pNNjVBVDRZQXNxcmhpYThRZ19MaWxkSFVSeUtVeFBGMXQ2Q2JSaHFzRGpyOC00S0Y3YVZIdWp3NjFUdzNZdWQ0SGdISXdWaEJ1bUN6dw?oc=5",
-      "source": "NICL news (Google News)",
-      "publishedAt": "2026-10-08",
-      "firstSeen": "2026-10-15T08:13:17+05:30",
-      "publisher": "EdexLive",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "1f91b765a3796b82",
-      "examId": "nicl-ao-2026",
-      "title": "NICL Assistant Cut Off 2026, Check Expected (Prelims) and Last Year Category Wise Marks",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qcXRIMndQRlhnOU9KMWo3cEx0cjFXSFI0MlZlZmJTcjRwXzZpaFNpNVEwYV9xMms2VFZHb0ZNRHUtZkdBVEE2QjJVemF6UlpRa0trT1Brd3FjQVZXUFVpVzFn?oc=5",
-      "source": "NICL news (Google News)",
-      "publishedAt": "2026-10-08",
-      "firstSeen": "2026-10-15T04:05:56+05:30",
-      "publisher": "Adda247",
-      "kind": "cut-off",
-      "alsoIn": 1
-    },
-    {
-      "id": "8a2f95de60adb61f",
-      "examId": "pci-aso-2026",
-      "title": "Vacancy Circular dated 26.09.2026: Applications are invited from eligible Indian citizens to fill up the vacancies for the posts of Assistant Section Officer (Group B Non-Gazetted) in Press Council of India.",
-      "url": "https://presscouncil.nic.in/ViewPdfContent.aspx?Page=DocumentsOfPCI&Position=Opening&Title=2378",
-      "source": "Press Council home",
-      "publishedAt": "2026-10-08",
-      "firstSeen": "2026-10-15T03:50:32+05:30",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "96ee9e241b322ea3",
-      "examId": "pci-aso-2026",
-      "title": "Notice regarding Exam held on 04.05.2025 for the post of Assistant Section Officer (ASO).",
-      "url": "https://presscouncil.nic.in/ViewPdfContent.aspx?Page=DocumentsOfPCI&Title=Notice%20regarding%20Exam%20held%20on%2004.05.2025%20for%20the%20post%20of%20Assistant%20Section%20Officer%20(ASO",
-      "source": "Press Council home",
-      "publishedAt": "2026-10-08",
-      "firstSeen": "2026-10-15T03:50:32+05:30",
-      "kind": "other",
-      "alsoIn": 1
-    },
-    {
-      "id": "72f61d7533429026",
-      "examId": "ssc-cgl-2026",
-      "title": "SSC CHSL Cut Off 2026 out: Check tier 1, 2 category-wise qualifying marks",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVEJEYnRKSkdYQnoxTG81VzQ2VlVXeDJhTWhUYjd0Z3pGVk9EWEM5M2RRNEREMkFDR2Z1dW5hSTJsdzVGS3dXdUxEV05PNHd2TG16X0wtV1RtbjNNQ3BWTGZxOGdoakNFUHRUb29qcThiWWtsNTUxTHpWOFpOR19IMjM1WEk1bXdCUmpjS1I4TmE1dGlBYmRNNDU2bU9SZlFkX2V0LUEzUERuU0VhcFhNT3VQQTlCS3kybmg4LWhkVjF4b2tSNUdQWDU3VGE3ZDNhREJkc0ZUaC12THPSAeABQVVfeXFMT2NoRGhyQzF3LVVRQ1I0S1NjTF8zZ2NlWWYxZjdBVXQ1TzNWUVpQd0p2YU9CdEdnOWlPcVJSUzhzekxfcEFENXBPVHE2UXRmLVV6bHRZTmdzVFpmTWVTNmx1QnZCb2VWRHUxN2VXYlo4ZUVpRXJYdlh3a3RPX1NtU0hidHd5VGxZbmJ6YTdRY0h3eGF5cngwM1Z2UWRCZGxrck1CUlNGaUdRMThBOTMxN3Z3YWJOY1pmamUwMG5Qa2dZbFU4b2xnOS1nLUdsR2FQc0s3cmNlUnZ6SW96cTg3U1c?oc=5",
-      "source": "SSC CGL Tier 2 news (Google News)",
-      "publishedAt": "2026-10-08",
-      "firstSeen": "2026-10-15T03:50:32+05:30",
-      "publisher": "Business Standard",
-      "kind": "cut-off",
-      "alsoIn": 1
-    },
-    {
-      "id": "af8ec5e7a6f1b714",
-      "examId": "pfrda-grade-a-2026",
-      "title": "PFRDA Grade A admit card 2026 released for Phase 1 exam: Check direct link to download hall tickets here",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPZ3JfdUtJTy14TzNUa3JrX2hpQmFfbkpuZm05bFhkejExZmJRNk9oVFh6WllaTmVrM0Joc0MyNVdtSGxpaUQ0VFhDaTlUYVFSdlVmTW1OOU1CSXQ0SG55YV9maFY3R2d6bjVsN1Z4d1dZVFBoOS1uaHB5cDhKcWoyVTRzV01aUzlaSEhDWDJpOHdDR2hNdjQ1TndRRHozWW9EdkZ5RE1fNGpTTHJ0U2RzclY4RFdkM1pEN2dnMkE2enVEVVBMdmFLNjVFSTctS1YzR045RTRQX3d4eUotbHdJYTZqOEVLWkp5MDN0U09nak5ObkVnNWV5STBZaHhFX3ZMNkI1dnl4NDVzQnNu0gGSAkFVX3lxTE91NTZxU3piSm9vTFNPZGdaR2tpX2pGTzJIbXVMemxCaGh0ZXRqT3JKdTVKVVJpRXVVWC1sTERWRGx3enFJSGwxNUlGSzY4U05KdEdkQkNBMTVrb3diUWR2S3p5enRxN3NoSXlPNHpoS09BUlZxUnFIYlY3djZDXzh1YzFtZFJ2QVZDMzBBd2hhVU5zcGloOTZrQ3FzU3otTk5UVEVRMDJhbHd3NDc4d19NRTlzOFNpOTFEb04xMFpqZmsxYmNaN2ZuOVIycG1QZlU1aTZVdlZqQVFJUm4tNmJ0XzdnNHl3N2c3OTJTWVFmaWpsRkVXREhyUXpjQkpvN1Q4MUpQTWRiNjFhY2hSeWxUNHc?oc=5",
-      "source": "PFRDA news (Google News)",
-      "publishedAt": "2026-10-08",
-      "firstSeen": "2026-10-15T12:00:19+05:30",
-      "publisher": "The Times of India",
-      "kind": "admit-card",
-      "alsoIn": 1
-    },
-    {
-      "id": "c0c50f6fe42823ae",
-      "examId": "aai-je-2026",
-      "title": "AAI Recruitment through GATE 2026: Official Notification Soon, Dates, Eligibility, Vacancy",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSXdrNUp6YzJUQnA2Z0dGT3k0Tnc3WmNNMXlFTkNnUmFDYjNBZGhURmZfVzEtRzkzMksyaktLRGwzMjZqV3BqcUJhWnJVRkxMdHRGU21mZlVWUElPUDJDYlpmNkVfbVVLaUl3RWVhQy1zczdFd1AtU0NON2ZZRFV2MFRGRWJGU0VkcHljX3pMNA?oc=5",
-      "source": "AAI news (Google News)",
-      "publishedAt": "2026-10-08",
-      "firstSeen": "2026-10-15T12:00:19+05:30",
-      "publisher": "Shiksha.com",
-      "kind": "notification",
-      "alsoIn": 4
+      "alsoIn": 19
     }
   ]
 }
