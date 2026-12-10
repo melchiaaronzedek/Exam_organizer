@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-09T20:52:43+05:30",
+  "updatedAt": "2026-12-10T22:48:02+05:30",
   "baseline": false,
   "updates": [
     {
-      "id": "0c049c5288a83106",
+      "id": "47b93a3159a70187",
       "examId": "pfrda-grade-a-2026",
       "title": "Recruitment of Grade A (Assistant...",
-      "url": "http://ibpsreg.ibps.in/pfrdajul26/oecla_nov26/login.php?appid=4e5b9d7c7360448fd110dbb610d4b684",
+      "url": "https://www.pfrda.org.in/en/web/pfrda/w/recruitment-of-grade-a-assistant-manager-2026-information-handout-for-phase-ii",
       "source": "PFRDA careers",
       "publishedAt": null,
-      "firstSeen": "2026-12-09T20:52:43+05:30",
+      "firstSeen": "2026-12-10T22:48:02+05:30",
       "kind": "other",
       "alsoIn": 3
     },
@@ -187,7 +187,7 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "PW",
       "kind": "result",
-      "alsoIn": 6
+      "alsoIn": 7
     },
     {
       "id": "5b6a2f3852de0200",
@@ -907,7 +907,7 @@
       "firstSeen": "2026-11-16T15:35:46+05:30",
       "publisher": "Adda247",
       "kind": "cut-off",
-      "alsoIn": 24
+      "alsoIn": 25
     },
     {
       "id": "79d3780612ffde62",
@@ -1063,7 +1063,7 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "Hindustan Times",
       "kind": "result",
-      "alsoIn": 6
+      "alsoIn": 7
     },
     {
       "id": "77c410fd88914dc6",
@@ -1099,7 +1099,7 @@
       "firstSeen": "2026-11-11T15:17:10+05:30",
       "publisher": "Career Power",
       "kind": "notification",
-      "alsoIn": 26
+      "alsoIn": 27
     },
     {
       "id": "e59cba7045e0a07c",
@@ -1147,7 +1147,7 @@
       "firstSeen": "2026-11-10T15:47:33+05:30",
       "publisher": "Education Times",
       "kind": "admit-card",
-      "alsoIn": 105
+      "alsoIn": 107
     },
     {
       "id": "ebc9090c35be358f",
@@ -1459,7 +1459,7 @@
       "firstSeen": "2026-11-05T15:17:19+05:30",
       "publisher": "The Times of India",
       "kind": "answer-key",
-      "alsoIn": 38
+      "alsoIn": 39
     },
     {
       "id": "937f4a42e9d47e46",
@@ -1507,7 +1507,7 @@
       "firstSeen": "2026-11-05T15:17:19+05:30",
       "publisher": "Education Times",
       "kind": "answer-key",
-      "alsoIn": 19
+      "alsoIn": 20
     },
     {
       "id": "1167ab9a721d953e",
@@ -1891,7 +1891,7 @@
       "firstSeen": "2026-11-03T15:26:47+05:30",
       "publisher": "Jagran Josh",
       "kind": "exam-date",
-      "alsoIn": 29
+      "alsoIn": 30
     },
     {
       "id": "8632c69031c36bde",
@@ -1915,6 +1915,18 @@
       "firstSeen": "2026-11-05T15:17:19+05:30",
       "publisher": "Career Power",
       "kind": "exam-date",
+      "alsoIn": 1
+    },
+    {
+      "id": "8b1ae2c5acfa29a3",
+      "examId": "lic-hfl-mt-2026",
+      "title": "LIC HFL Management Trainee Recruitment 2026 Notification Out – Apply Online for 50 Posts",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWlY4NkEyaHdleTV6b1M2Z0hUSmRNVXlheTdiSkx1aF80QzhRVXZjSDNwYUV0ZFl5TEtfdUJ0XzVodkI0MGJMSVBTMVFiSUtDd2ZadnplREhsY0xoQmJ5Mmk0ZXFKT1QwbVRleTg2eFFhZ0hKLW1UUDNEYXoxaU1qbE84LVFNX1ZxRXlmVVhFWWdCeE94RHlYT1BQODFfTlZzcm42TXB5NGNVaWYtUHpjVVFsVUpRdw?oc=5",
+      "source": "LIC HFL news (Google News)",
+      "publishedAt": "2026-11-02",
+      "firstSeen": "2026-12-10T22:48:02+05:30",
+      "publisher": "FreeJobAlert.Com",
+      "kind": "notification",
       "alsoIn": 1
     },
     {
@@ -1963,7 +1975,7 @@
       "firstSeen": "2026-10-31T14:15:56+05:30",
       "publisher": "Jagran Josh",
       "kind": "notification",
-      "alsoIn": 16
+      "alsoIn": 17
     },
     {
       "id": "cd131c7f3cbf09be",
@@ -2167,7 +2179,7 @@
       "firstSeen": "2026-10-26T13:33:59+05:30",
       "publisher": "EdexLive",
       "kind": "notification",
-      "alsoIn": 26
+      "alsoIn": 27
     },
     {
       "id": "35c8768885fda087",
@@ -2539,7 +2551,7 @@
       "firstSeen": "2026-10-18T12:54:04+05:30",
       "publisher": "Moneycontrol.com",
       "kind": "notification",
-      "alsoIn": 31
+      "alsoIn": 32
     },
     {
       "id": "307f72dfb095c2e4",
@@ -2933,7 +2945,7 @@
       "firstSeen": "2026-10-15T12:00:19+05:30",
       "publisher": "India Today",
       "kind": "admit-card",
-      "alsoIn": 71
+      "alsoIn": 72
     },
     {
       "id": "ad5c82470d7b07a0",
@@ -3089,7 +3101,7 @@
       "firstSeen": "2026-10-15T03:50:32+05:30",
       "publisher": "Adda247",
       "kind": "notification",
-      "alsoIn": 2
+      "alsoIn": 3
     },
     {
       "id": "c72c01de482d9ef8",
@@ -3221,42 +3233,6 @@
       "firstSeen": "2026-11-13T15:24:20+05:30",
       "publisher": "Bankersadda",
       "kind": "exam-date",
-      "alsoIn": 1
-    },
-    {
-      "id": "549ef65a61c7a73a",
-      "examId": "nicl-ao-2026",
-      "title": "NICL AO Legal Recruitment 2026, Apply Online for Legal Specialist Posts",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Pa1Y0STBGNk4xemtGcDlqckpPNDVkYVAydTJNOW9JVG1hNHRxV0QzQUI0ekloU0VsbzZUVU40c3FPbUkxSzVlMm5xektza29talRXR3htUlVveHJLVzJqalFmMjllVE5DOGxxT2hxNkQxU3JG?oc=5",
-      "source": "NICL news (Google News)",
-      "publishedAt": "2026-10-10",
-      "firstSeen": "2026-10-15T08:13:17+05:30",
-      "publisher": "PW",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "8b1ae2c5acfa29a3",
-      "examId": "lic-hfl-mt-2026",
-      "title": "LIC HFL Management Trainee Recruitment 2026 Notification Out – Apply Online for 50 Posts",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWlY4NkEyaHdleTV6b1M2Z0hUSmRNVXlheTdiSkx1aF80QzhRVXZjSDNwYUV0ZFl5TEtfdUJ0XzVodkI0MGJMSVBTMVFiSUtDd2ZadnplREhsY0xoQmJ5Mmk0ZXFKT1QwbVRleTg2eFFhZ0hKLW1UUDNEYXoxaU1qbE84LVFNX1ZxRXlmVVhFWWdCeE94RHlYT1BQODFfTlZzcm42TXB5NGNVaWYtUHpjVVFsVUpRdw?oc=5",
-      "source": "LIC HFL news (Google News)",
-      "publishedAt": "2026-10-10",
-      "firstSeen": "2026-10-15T03:50:32+05:30",
-      "publisher": "FreeJobAlert.Com",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "1bfaf595b27d7643",
-      "examId": "appsc-group1-2026",
-      "title": "APPSC Social Welfare Officer Notification Out for 11 Vacancies, Apply Online Starts",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xZFFFaGl5cTMwVTdJVmZmQWdGREF1WTduV0JMZWJRMlN3YVA2UVdsS3loQmVsa25ZYmZTQVRVdXVHYW1RNWIzVVpuZFpSRVpQdVZVd3VTS3JCMTROQ0RpSFN6b3hxVE5CRVRj?oc=5",
-      "source": "APPSC exam news (Google News)",
-      "publishedAt": "2026-10-10",
-      "firstSeen": "2026-12-03T06:28:45+05:30",
-      "publisher": "Career Power",
-      "kind": "notification",
       "alsoIn": 1
     }
   ]

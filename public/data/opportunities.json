@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-12-09T20:54:40+05:30",
+  "discoveredAt": "2026-12-10T22:49:57+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,128 @@
     }
   ],
   "discovered": [
+    {
+      "id": "38f10fce6e0d15fd",
+      "org": "BHEL Trainee",
+      "post": "BHEL Trainee , Here’s How To Apply - PW",
+      "title": "BHEL Trainee Recruitment 2026 Apply Online, Here’s How To Apply - PW",
+      "track": "marketing",
+      "sector": "psu",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aeGViczk5Wk8zaHg1bmc1eGstNmFNekpxTDFobWlvdVp6UHZwdGNCczRPNGpydVlkMlI4MWVyaGxtOUhiZjRQZ2RrMGU3UFItdkF0YXNfaUJvMWJaLVB0SXQxMzBNSmQyXzFmaTEteGdfalpTRVE?oc=5",
+      "source": "News · executive trainee MBA PSU",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: marketing",
+        "psu"
+      ],
+      "status": "open",
+      "publishedAt": "2026-11-23",
+      "firstSeen": "2026-12-10T22:49:57+05:30",
+      "curated": false
+    },
+    {
+      "id": "15f88111768ccf4c",
+      "org": "MPSC",
+      "post": "MPSC replaces assistant agriculture officer with Krishi Sevak in Group C | Hindustan Times - Hindustan Times",
+      "title": "MPSC replaces assistant agriculture officer post with Krishi Sevak in Group C recruitment | Hindustan Times - Hindustan Times",
+      "track": "agri",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVmc0NktHVWNNZE1YdjdFQVBGLWtsbkMtbERJWDFiYzdwYWl1dDUwNU1ySENFN2ZDYUNRRkRpNVdJSFFKMmgwMnVOSjVKNXBNNkNsVjZxMWpnSy1ZeVJLNTAxR1F0bXBWclpWSlpPeUgzT0lBS2tvSE5nTzMwd0hPd0hFQm1SU0t0Rm9nNGhGYllITzZLWk1SMFBxUHRoSXVmU3huVFN2RXlPLV83X1hpZWZ6VmVrUmdSSlh2Sm1FNGJYQ0RYM3lxaWM1OFpnQXlmQkNQYjd5b3Aycm1FWlhwRHB6OHB3M1l4UlI2Q3B1a9IB9AFBVV95cUxOeXVNRVliRWVvR1N4bEpuNGdqcExvUUV1VVBBWjNtMzdBVG1HVk80aXA2TGdLMmZ4ckxjZGoyRk5Wc1lfQWlOZm1GX1AybzhaUHR2SnVxNnptNGowdjJmeG1QWGU2ZWVEZnhyNngwTVJqTFN4dTBHWmlJWVk4WmtxemE4Wlc2eGV2emN0LV9PbW1nWUhiNlEzN0hjLTBuZktEcUNMcW83QXB2M3BWaktfTVBxS0lrQ2dMSUowQXNsZUpEd1QyZ3pTRjU3UnhQQjJXWU8yWVh3S2lMMVFYQXNwRFFwNGpxaHVPNnRJZWVmWExzU3J5?oc=5",
+      "source": "News · NABARD / agriculture officer",
+      "sourceType": "news",
+      "fit": 60,
+      "fitWhy": [
+        "role: officer",
+        "agriculture degree"
+      ],
+      "status": "open",
+      "publishedAt": "2026-11-24",
+      "firstSeen": "2026-12-10T22:49:57+05:30",
+      "curated": false
+    },
+    {
+      "id": "ccbcbe547fa0ea5b",
+      "org": "DGFT",
+      "post": "DGFT – 2 Young Professional",
+      "title": "DGFT Recruitment 2026 – Apply Online for 2 Young Professional Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/dgft-recruitment-2026-young-professional-3089511",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: young professional"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-10",
+      "firstSeen": "2026-12-10T22:49:57+05:30",
+      "curated": false
+    },
+    {
+      "id": "f877900e3438bd95",
+      "org": "DES Consultant",
+      "post": "DES Consultant – Apply Offline",
+      "title": "DES Consultant Recruitment 2026 – Apply Offline",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/des-consultant-recruitment-2026-3089496",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: consultant"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-10",
+      "firstSeen": "2026-12-10T22:49:57+05:30",
+      "curated": false
+    },
+    {
+      "id": "493a513d5a644963",
+      "org": "ISI Hindi Officer",
+      "post": "ISI Hindi Officer",
+      "title": "ISI Hindi Officer Recruitment 2026 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/isi-hindi-officer-recruitment-2026-3089494",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-10",
+      "firstSeen": "2026-12-10T22:49:57+05:30",
+      "curated": false
+    },
     {
       "id": "2fb159767ee0e30f",
       "org": "Tripura University",
@@ -11211,128 +11333,6 @@
       "publishedAt": "2026-10-09",
       "firstSeen": "2026-10-15T00:05:48+05:30",
       "curated": false
-    },
-    {
-      "id": "72420ad2cd6581fc",
-      "org": "IFFCO Agriculture Graduate Trainee AGT",
-      "post": "IFFCO Agriculture Graduate Trainee AGT , at careers.iffco-recruitments.in - Adda247",
-      "title": "IFFCO Agriculture Graduate Trainee AGT Recruitment 2026 Out, Apply Online at careers.iffco-recruitments.in - Adda247",
-      "track": "general",
-      "sector": "psu",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5UQ1FLcnVfeGJXMlZPeV91Vld2SURoSW5WTWhWRWdGdi1nRVZ3NnRhLUZpU29LbXkxYXFMZWprNTd6RUo1Sm8zWnhZblNHYkJ6c2xMeGg3WVE4NW9peDhRY09KajNmSE1DVHBhSUZtV1BINUVBdkpydQ?oc=5",
-      "source": "News · UPSC / SSC recruitment",
-      "sourceType": "news",
-      "fit": 50,
-      "fitWhy": [
-        "graduate eligible",
-        "agriculture degree",
-        "psu"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-12",
-      "firstSeen": "2026-10-15T00:05:48+05:30",
-      "curated": false
-    },
-    {
-      "id": "37d2ae917eb50c7e",
-      "org": "District Panchayat Kondagaon",
-      "post": "District Panchayat Kondagaon – Apply Offline Accountant, Program Officer and More",
-      "title": "District Panchayat Kondagaon Recruitment 2026 – Apply Offline for Accountant, Program Officer and More Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/district-panchayat-kondagaon-recruitment-2026-apply-offline-for-accountant-program-officer-and-more-posts-3073620",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-14",
-      "firstSeen": "2026-10-15T00:05:48+05:30",
-      "curated": false
-    },
-    {
-      "id": "fec16d06fee00fdc",
-      "org": "ICMR NIRDH Consultant",
-      "post": "ICMR NIRDH Consultant",
-      "title": "ICMR NIRDH Consultant Recruitment 2026 – Apply Online",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/icmr-nirdh-consultant-recruitment-2026-apply-online-3073608",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: consultant"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-14",
-      "firstSeen": "2026-10-15T00:05:48+05:30",
-      "curated": false
-    },
-    {
-      "id": "636e77ab59dcc86d",
-      "org": "DMRL DRDO Consultant",
-      "post": "DMRL DRDO Consultant – 7",
-      "title": "DMRL DRDO Consultant Recruitment 2026 – Apply Online for 7 Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/dmrl-drdo-consultant-recruitment-2026-apply-online-for-7-posts-3073589",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: consultant"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-14",
-      "firstSeen": "2026-10-15T00:05:48+05:30",
-      "curated": false
-    },
-    {
-      "id": "bca14b23a53cf67a",
-      "org": "NHSRC Consultant",
-      "post": "NHSRC Consultant",
-      "title": "NHSRC Consultant Recruitment 2026 – Apply Online",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/nhsrc-consultant-recruitment-2026-apply-online-3073587",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: consultant"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-14",
-      "firstSeen": "2026-10-15T00:05:48+05:30",
-      "curated": false
     }
   ],
   "discoverBaseline": false,
@@ -11483,7 +11483,7 @@
       "summary": "Truva - Valuation Analyst 0 - 3 yrs 16-18 LPA Mumbai/Bangalore Posted 1 day ago Valuation Data Analytics Market Research + 1 Posted 1 day ago",
       "id": "portal-bff8fde38b29",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-09T20:54:44+05:30"
+      "lastSeen": "2026-12-10T22:50:00+05:30"
     },
     {
       "org": "2070 Health",
@@ -11676,7 +11676,7 @@
       "summary": "Associate Product Manager (APM) | Remote | Freshers Welcome No resume shortlisting here. Every applicant takes the same 10-minute video assessment, so your skills speak first, not your college name. ABOUT US We're an early-stage, founder-led tech startup based in Delhi NCR, building a consumer internet product for",
       "id": "portal-1546c181f5c6",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-09T20:54:44+05:30"
+      "lastSeen": "2026-12-10T22:50:00+05:30"
     },
     {
       "org": "Staunch Jobs",
@@ -11725,7 +11725,7 @@
       "summary": null,
       "id": "portal-86508bc8f443",
       "firstSeen": "2026-11-28T16:19:59+05:30",
-      "lastSeen": "2026-12-08T19:09:39+05:30"
+      "lastSeen": "2026-12-10T22:50:00+05:30"
     },
     {
       "org": "Shree Balaji Employment Services Pvt. Ltd",
@@ -11826,6 +11826,55 @@
       "lastSeen": "2026-11-23T16:39:57+05:30"
     },
     {
+      "org": "nuvama group",
+      "post": "Management Trainee - Trade Surveillance",
+      "title": "Management Trainee - Trade Surveillance",
+      "sector": "private",
+      "track": "private",
+      "eligibility": "Fresher programme by its title — years of experience not stated in the listing",
+      "experienceText": "not stated",
+      "experienceMinYears": 0.0,
+      "experienceSource": "title",
+      "experienceNote": "Fresher programme by its title — years of experience not stated in the listing",
+      "checkedVia": null,
+      "pay": null,
+      "payLakh": null,
+      "payMinLakh": null,
+      "payMaxLakh": null,
+      "payStated": false,
+      "trust": "verified",
+      "trustWhy": "nuvama",
+      "website": null,
+      "checked": false,
+      "locations": [
+        "Mumbai",
+        "India"
+      ],
+      "link": "https://www.foundit.in/job/management-trainee-trade-surveillance-nuvama-group-mumbai-india-70188403",
+      "source": "Foundit",
+      "sourceType": "portal",
+      "fit": 60,
+      "fitWhy": [
+        "role: management trainee",
+        "MBA eligible",
+        "private",
+        "pay not listed",
+        "verified employer",
+        "fresher programme by title"
+      ],
+      "status": "open",
+      "postedAt": "2026-12-08",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "curated": false,
+      "kind": "portal",
+      "summary": null,
+      "id": "portal-e133ac919231",
+      "firstSeen": "2026-12-10T22:50:00+05:30",
+      "lastSeen": "2026-12-10T22:50:00+05:30"
+    },
+    {
       "org": "The Indian Hotels Company Limited (IHCL)",
       "post": "Leadership Accelerator Program (LAP) Trainee",
       "title": "Leadership Accelerator Program (LAP) Trainee",
@@ -11872,7 +11921,7 @@
       "summary": "Location: Multiple Locations Across India Openings: Multiple Experience: 2-4 Years Qualification: MBA / Post Graduate Degree in Management or equivalent Programme Start Date: January 2027 Job Objective To develop a pipeline of future hotel leaders through an accelerated, structured learning journey that provides",
       "id": "portal-8867523d3197",
       "firstSeen": "2026-12-08T19:09:39+05:30",
-      "lastSeen": "2026-12-09T20:54:44+05:30"
+      "lastSeen": "2026-12-10T22:50:00+05:30"
     },
     {
       "org": "Malabar Gold",
@@ -12119,7 +12168,7 @@
       "summary": null,
       "id": "portal-ec7a817dd7ae",
       "firstSeen": "2026-12-04T09:03:22+05:30",
-      "lastSeen": "2026-12-08T19:09:39+05:30"
+      "lastSeen": "2026-12-10T22:50:00+05:30"
     },
     {
       "org": "Genpact",
@@ -12218,7 +12267,7 @@
       "summary": "NLC India Limited is hiring for the role of Graduate Executive Trainee (GET)! Responsibilities of the Candidate: Undergo one year of training as a Graduate Executive Trainee. Work in assigned areas such as Thermal Power Stations, Mines and Allied Services, Renewable Energy Projects and Planning, or Services and",
       "id": "portal-ba2de918d571",
       "firstSeen": "2026-11-30T17:42:03+05:30",
-      "lastSeen": "2026-12-04T09:03:22+05:30"
+      "lastSeen": "2026-12-10T22:50:00+05:30"
     },
     {
       "org": "Aditya Birla Capital",
@@ -12954,7 +13003,7 @@
       "lastSeen": "2026-11-18T16:10:03+05:30"
     }
   ],
-  "portalAt": "2026-12-09T20:54:44+05:30",
+  "portalAt": "2026-12-10T22:50:00+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -12981,7 +13030,7 @@
       "name": "Naukri",
       "ok": false,
       "fetched": 0,
-      "errors": 6,
+      "errors": 8,
       "error": "blocked (recaptcha) — 406 Client Error: Not Acceptable for url: https://www.naukri",
       "state": "blocked",
       "reason": "recaptcha",
@@ -12989,33 +13038,33 @@
     },
     {
       "name": "Foundit",
-      "ok": false,
-      "fetched": 0,
-      "errors": 10,
-      "error": "403 Client Error: Forbidden for url: https://www.foundit.in/middleware/jobsearch?sort=1&limit=40&query=growth%20associat",
-      "state": "error",
-      "reason": "http 403",
-      "scanned": 0
-    },
-    {
-      "name": "Unstop",
       "ok": true,
-      "fetched": 355,
+      "fetched": 328,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 355
+      "scanned": 328
+    },
+    {
+      "name": "Unstop",
+      "ok": true,
+      "fetched": 356,
+      "errors": 0,
+      "error": null,
+      "state": "ok",
+      "reason": null,
+      "scanned": 356
     },
     {
       "name": "LinkedIn",
       "ok": true,
-      "fetched": 60,
-      "errors": 4,
+      "fetched": 80,
+      "errors": 2,
       "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
       "state": "partial",
       "reason": "some queries failed",
-      "scanned": 60
+      "scanned": 80
     },
     {
       "name": "Internshala",
@@ -13041,7 +13090,7 @@
       "name": "TimesJobs",
       "ok": false,
       "fetched": 0,
-      "errors": 3,
+      "errors": 7,
       "error": "blocked (listing loads client-side)",
       "state": "blocked",
       "reason": "listing loads client-sid",
