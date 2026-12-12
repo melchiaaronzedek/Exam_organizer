@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-12-12T00:07:41+05:30",
+  "discoveredAt": "2026-12-12T22:46:51+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,128 @@
     }
   ],
   "discovered": [
+    {
+      "id": "cb16594efe0d5f7b",
+      "org": "BIADA",
+      "post": "BIADA : 3 , - FreeJobAlert.Com",
+      "title": "BIADA Recruitment 2026: 3 Vacancies, Apply Online - FreeJobAlert.Com",
+      "track": "marketing",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdjhQLV85S0xndWZzZmFuSDNKSGhRelhxRXgzZkU4WndEbURKQWdZTTZuWW1iRkF5Ny1OVm5VMUVjSFRWTVBkUld4ZlNqTV80TE5aM2UwLVFPZVFjVTF1Q0RVSi1TOFNIVExkTGFKSGNTMFF2dGR4b1haS3pvY01nY1lqbUJYOTVQQ1dFdUlVN1U?oc=5",
+      "source": "News · management trainee MBA",
+      "sourceType": "news",
+      "fit": 40,
+      "fitWhy": [
+        "role: marketing"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-05",
+      "firstSeen": "2026-12-12T22:46:51+05:30",
+      "curated": false
+    },
+    {
+      "id": "3f424dab1837bee9",
+      "org": "ZP Wardha",
+      "post": "ZP Wardha : 4 , Offline Form - FreeJobAlert.Com",
+      "title": "ZP Wardha Recruitment 2026: 4 Posts, Offline Form - FreeJobAlert.Com",
+      "track": "marketing",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRkhEQWVoZ0M5bVg0NDBQOTV4aW5TUVdhLUpqenp4NlhibnBKakxBYXI5eVQtZlA4VU5fOE5wTHJwbktReUhoZ1psY3AzVEg1bkxJbVMxaFl3YU5EMFQwaVFNQkhzZ2ZnMGRkR1lDNk5paUFCVENIdjk1enZrRC1DdXRMVTdqeVpPQlpwZThRVFo0bG1nSlVhSEZNMXo2WTFz?oc=5",
+      "source": "News · management trainee MBA",
+      "sourceType": "news",
+      "fit": 40,
+      "fitWhy": [
+        "role: marketing"
+      ],
+      "status": "open",
+      "publishedAt": "2026-11-27",
+      "firstSeen": "2026-12-12T22:46:51+05:30",
+      "curated": false
+    },
+    {
+      "id": "98e99498f7fef9a9",
+      "org": "APPSC",
+      "post": "APPSC Group 2 Last Date Extended? Check , Application Steps, Latest Updates Here - Telegraph India",
+      "title": "APPSC Group 2 Last Date Extended? Check Vacancies, Application Steps, Latest Updates Here - Telegraph India",
+      "track": "state",
+      "sector": "state",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS2xJWFFjQ2ZjUzdKSmYwUG9SbTBRSUFWNDR2QjlfRjVGNGdXZFp1YkNLcVpTQVlWX0h3Y2lSX3psVUxteEtmc0RHaUd5ZUFpN0c2STZtWEVOMEdZLUhzdTJFQ0dMM2g2TVdyRW4wcl96ZkoxajNINTNKVl9Gc3lrU2NEaUlLU0dNZUJTTG9ZbEZvazBjdFVBb2JhbjlDMEViNWJNeUJlMFdKNUhkYnlQWHhvZ2N5cllTNEgwR0V1R216RXprX3IydDM0Um1yd9IB0wFBVV95cUxQRG96VHMtb2twWWtFX3pWOU5PRlJINkJJNllCMHVIeUlGNjRjSzNEd2V1LWlmUFFSYndod3Fwb09iaTVxN0toNEk4Zzd4RFRhRnA0bHg1a21lT25KWENWRGJsNFo5TVBWY0Y5MVlOSi1EdkhyZ19zcV9OckNaSTRBRVhqVWJpQVZMMEhJM3BkX2JRZEVEd0ZIVFZONHRNaWVYUl8xanloek1adnBuSEZTclNGNlRCaWRaQ2paUldHRl9FSHB4Q2I0ZDZ0N0d0QU1WZzhv?oc=5",
+      "source": "News · APPSC",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: group 2",
+        "state"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-11",
+      "firstSeen": "2026-12-12T22:46:51+05:30",
+      "curated": false
+    },
+    {
+      "id": "9ed09427bee21b0a",
+      "org": "Bank of Baroda",
+      "post": "Bank of Baroda – 105 Manager AI Engineer, Company Secretariat Officer - FreeJobAlert.Com",
+      "title": "Bank of Baroda Recruitment 2026 – Apply Online for 105 Manager AI Engineer, Company Secretariat Officer Posts - FreeJobAlert.Com",
+      "track": "private",
+      "sector": "bank",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOEJZZ3Z5d2tWOXc2dzR0b2Z1cFJhazdjQWNqRndUSmk2dnlPbWVVRzFYX0k3ZE9BaVlmN0RIVnVRNTZCeEs2SGVEOHFxX0hTY1lFeC1CcjVIUWV6Y3FzX24xaGdmQXRsUzdyeXRIMlBqclN2TmZCYjVaWElQSDA2Ym9WRWVJNzQ1YnUwSE92c0w2dmx0U0M4ZXJHX2NQcnN6TjFZaU8wbFVMUQ?oc=5",
+      "source": "News · NBFC / private MT",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: officer",
+        "bank"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-07",
+      "firstSeen": "2026-12-12T22:46:51+05:30",
+      "curated": false
+    },
+    {
+      "id": "a6873bc12921fbd4",
+      "org": "DGMS",
+      "post": "DGMS Young Professional (Legal) – Apply Offline 2",
+      "title": "DGMS Young Professional (Legal) Recruitment 2026 – Apply Offline for 2 Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/dgms-young-professional-legal-recruitment-2026-3090029",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: young professional"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-12",
+      "firstSeen": "2026-12-12T22:46:51+05:30",
+      "curated": false
+    },
     {
       "id": "9b8347872532b905",
       "org": "BEL",
@@ -11203,131 +11325,6 @@
       "publishedAt": "2026-10-08",
       "firstSeen": "2026-10-15T00:05:48+05:30",
       "curated": false
-    },
-    {
-      "id": "d72d26a787e8387a",
-      "org": "NICL AO",
-      "post": "NICL AO - 321 Vacant Administrative Officer announced online - Careers360",
-      "title": "NICL AO Recruitment 2026 - 321 Vacant Administrative Officer posts announced online - Careers360",
-      "track": "general",
-      "sector": "insurance",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85TTdLVHNjNkRFR1czOHd4NHkwT3ZKbEpPUVJnX09WRXdaUVlXWDFfejRkb1ZfaThkMjdZOFlqNWx1V18weDBJZ0ZMZUpSWlg3N1ZHSWZvSkZKcTlsYmRDYTFRY2MxMlB1VXJIdzJoN1E?oc=5",
-      "source": "News · administrative officer",
-      "sourceType": "news",
-      "fit": 55,
-      "fitWhy": [
-        "role: administrative officer",
-        "insurance"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-07",
-      "firstSeen": "2026-10-15T00:05:48+05:30",
-      "curated": false
-    },
-    {
-      "id": "9533c305cf5ef3c2",
-      "org": "NICL Specialist Officer",
-      "post": "NICL Specialist Officer 121 , Link Active - PW",
-      "title": "NICL Specialist Officer Recruitment 2026 Out For 121 Posts, Apply Online Link Active - PW",
-      "track": "general",
-      "sector": "insurance",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fbkxxQjNZYzZ2VXVMWlZVODRPbnRYaDdSOWp6MFUzVUpZWkJvaTcwUHFhU3pOcDFUMjA1NzZpVVZXZDhucjc1Wm5rQ3NoaVRWSUlGZWlGbzdpdFprSmU5djJob1lRWWp2ZHVTWlktSUdGQ2tSX05PN2JHdw?oc=5",
-      "source": "News · administrative officer",
-      "sourceType": "news",
-      "fit": 55,
-      "fitWhy": [
-        "role: specialist officer",
-        "insurance"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-12",
-      "firstSeen": "2026-10-15T00:05:48+05:30",
-      "curated": false
-    },
-    {
-      "id": "475fa07417d87d77",
-      "org": "PFRDA",
-      "post": "PFRDA Grade A Exam Date , Phase 1 on 15 October - Adda247",
-      "title": "PFRDA Grade A Exam Date 2026 Out, Phase 1 on 15 October - Adda247",
-      "track": "general",
-      "sector": "regulator",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jbUNCeG5vVkY1enBZVm02Um5YN281Z19WeXAwQmNhUWItV29XVjNSeGlQMFl1dFUtTF9yQXJLdk9FdTY0SDQzT3ZWYndfTEpGNm5lSEt3REpMQVV5MzlQclExYWRkN004WlBKQVJB?oc=5",
-      "source": "News · grade A regulator",
-      "sourceType": "news",
-      "fit": 55,
-      "fitWhy": [
-        "role: grade a",
-        "regulator"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-09",
-      "firstSeen": "2026-10-15T00:05:48+05:30",
-      "curated": false
-    },
-    {
-      "id": "7b7067c0a2cb06f0",
-      "org": "MECL",
-      "post": "MECL Extends Application Deadline Executive Trainee to 8 October - PSU Connect",
-      "title": "MECL Extends Application Deadline for Executive Trainee Posts to 8 October 2026 - PSU Connect",
-      "track": "marketing",
-      "sector": "psu",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM0JkUGZZRkZ6VUMwbkpNcUd1LXRTZ0dIampsVi1JMmtfeW51eFFwR2NIeGdidGRTMlkxaHY4NGNhRkpwT1N6X1VwUU1OXzVVMl9KWjN5Mzlkdy16SU1ZcDluZUxwOWV4M1ZDOE9QeHF2eERQek9XcWM0cXRocGxVTktZbWZQaVQzOVJYbUNKX1FISGNYUnd3UW1FeFdrc0lvRTgzQWxSbnAtTGFULU9z?oc=5",
-      "source": "News · executive trainee MBA PSU",
-      "sourceType": "news",
-      "fit": 55,
-      "fitWhy": [
-        "role: marketing",
-        "psu"
-      ],
-      "status": "open",
-      "publishedAt": "2026-09-26",
-      "firstSeen": "2026-10-15T00:05:48+05:30",
-      "curated": false
-    },
-    {
-      "id": "455b64d3c25cc990",
-      "org": "NABARD Technical Officer",
-      "post": "NABARD Technical Officer ( ), - PW",
-      "title": "NABARD Technical Officer Recruitment 2026 Notification (Out), Apply Online - PW",
-      "track": "agri",
-      "sector": "regulator",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TTDRFdEN5RFFjY2VVeDhMRVpNMmxpSFRUaFpKYlhhQWVocHVTeFRIdEhRSVpua0k1bzgxa0IxTWlSQXl1MUE1Q2hyUW1QR3QzZ3hnVENzWnVKa201OTJpbGdSamtCTFlxS25MUW5qZHRwdEFPRjRCNW15eG0?oc=5",
-      "source": "News · NABARD / agriculture officer",
-      "sourceType": "news",
-      "fit": 55,
-      "fitWhy": [
-        "role: officer",
-        "regulator"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-13",
-      "firstSeen": "2026-10-15T00:05:48+05:30",
-      "curated": false
     }
   ],
   "discoverBaseline": false,
@@ -11478,7 +11475,7 @@
       "summary": "Truva - Valuation Analyst 0 - 3 yrs 16-18 LPA Mumbai/Bangalore Posted 1 day ago Valuation Data Analytics Market Research + 1 Posted 1 day ago",
       "id": "portal-bff8fde38b29",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-12T00:07:44+05:30"
+      "lastSeen": "2026-12-12T22:46:54+05:30"
     },
     {
       "org": "2070 Health",
@@ -11671,7 +11668,7 @@
       "summary": "Associate Product Manager (APM) | Remote | Freshers Welcome No resume shortlisting here. Every applicant takes the same 10-minute video assessment, so your skills speak first, not your college name. ABOUT US We're an early-stage, founder-led tech startup based in Delhi NCR, building a consumer internet product for",
       "id": "portal-1546c181f5c6",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-12T00:07:44+05:30"
+      "lastSeen": "2026-12-12T22:46:54+05:30"
     },
     {
       "org": "Staunch Jobs",
@@ -11720,7 +11717,7 @@
       "summary": null,
       "id": "portal-86508bc8f443",
       "firstSeen": "2026-11-28T16:19:59+05:30",
-      "lastSeen": "2026-12-12T00:07:44+05:30"
+      "lastSeen": "2026-12-12T22:46:54+05:30"
     },
     {
       "org": "Shree Balaji Employment Services Pvt. Ltd",
@@ -11867,7 +11864,7 @@
       "summary": null,
       "id": "portal-e133ac919231",
       "firstSeen": "2026-12-10T22:50:00+05:30",
-      "lastSeen": "2026-12-12T00:07:44+05:30"
+      "lastSeen": "2026-12-12T22:46:54+05:30"
     },
     {
       "org": "The Indian Hotels Company Limited (IHCL)",
@@ -12163,7 +12160,7 @@
       "summary": null,
       "id": "portal-ec7a817dd7ae",
       "firstSeen": "2026-12-04T09:03:22+05:30",
-      "lastSeen": "2026-12-12T00:07:44+05:30"
+      "lastSeen": "2026-12-12T22:46:54+05:30"
     },
     {
       "org": "Genpact",
@@ -12262,7 +12259,7 @@
       "summary": "NLC India Limited is hiring for the role of Graduate Executive Trainee (GET)! Responsibilities of the Candidate: Undergo one year of training as a Graduate Executive Trainee. Work in assigned areas such as Thermal Power Stations, Mines and Allied Services, Renewable Energy Projects and Planning, or Services and",
       "id": "portal-ba2de918d571",
       "firstSeen": "2026-11-30T17:42:03+05:30",
-      "lastSeen": "2026-12-12T00:07:44+05:30"
+      "lastSeen": "2026-12-12T22:46:54+05:30"
     },
     {
       "org": "Aditya Birla Capital",
@@ -12308,7 +12305,7 @@
       "summary": null,
       "id": "portal-69c99a0a7d81",
       "firstSeen": "2026-11-30T17:42:03+05:30",
-      "lastSeen": "2026-12-12T00:07:44+05:30"
+      "lastSeen": "2026-12-12T22:46:54+05:30"
     },
     {
       "org": "nuvama group",
@@ -12452,7 +12449,7 @@
       "summary": null,
       "id": "portal-ae94c68590cf",
       "firstSeen": "2026-11-28T16:19:59+05:30",
-      "lastSeen": "2026-12-12T00:07:44+05:30"
+      "lastSeen": "2026-12-12T22:46:54+05:30"
     },
     {
       "org": "DP World",
@@ -12998,7 +12995,7 @@
       "lastSeen": "2026-11-18T16:10:03+05:30"
     }
   ],
-  "portalAt": "2026-12-12T00:07:44+05:30",
+  "portalAt": "2026-12-12T22:46:54+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -13025,7 +13022,7 @@
       "name": "Naukri",
       "ok": false,
       "fetched": 0,
-      "errors": 8,
+      "errors": 7,
       "error": "blocked (recaptcha) — 406 Client Error: Not Acceptable for url: https://www.naukri",
       "state": "blocked",
       "reason": "recaptcha",
@@ -13034,12 +13031,12 @@
     {
       "name": "Foundit",
       "ok": true,
-      "fetched": 337,
+      "fetched": 326,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 337
+      "scanned": 326
     },
     {
       "name": "Unstop",
@@ -13054,12 +13051,12 @@
     {
       "name": "LinkedIn",
       "ok": true,
-      "fetched": 40,
-      "errors": 6,
+      "fetched": 70,
+      "errors": 3,
       "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
       "state": "partial",
       "reason": "some queries failed",
-      "scanned": 40
+      "scanned": 70
     },
     {
       "name": "Internshala",
@@ -13085,7 +13082,7 @@
       "name": "TimesJobs",
       "ok": false,
       "fetched": 0,
-      "errors": 8,
+      "errors": 7,
       "error": "blocked (listing loads client-side)",
       "state": "blocked",
       "reason": "listing loads client-sid",
