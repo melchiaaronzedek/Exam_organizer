@@ -1,17 +1,149 @@
 {
-  "updatedAt": "2026-12-13T22:03:44+05:30",
+  "updatedAt": "2026-12-14T23:25:37+05:30",
   "baseline": false,
   "updates": [
     {
-      "id": "0c049c5288a83106",
+      "id": "47b93a3159a70187",
       "examId": "pfrda-grade-a-2026",
       "title": "Recruitment of Grade A (Assistant...",
-      "url": "http://ibpsreg.ibps.in/pfrdajul26/oecla_nov26/login.php?appid=4e5b9d7c7360448fd110dbb610d4b684",
+      "url": "https://www.pfrda.org.in/en/web/pfrda/w/recruitment-of-grade-a-assistant-manager-2026-information-handout-for-phase-ii",
       "source": "PFRDA careers",
       "publishedAt": null,
-      "firstSeen": "2026-12-13T22:03:44+05:30",
+      "firstSeen": "2026-12-14T23:25:37+05:30",
       "kind": "other",
       "alsoIn": 3
+    },
+    {
+      "id": "3f71823aba236693",
+      "examId": "nicl-ao-2026",
+      "title": "NICL AO Mains Admit Card 2026 Out @nationalinsurance.nic.co.in, Download Call Letter",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UNmUzSUtRNlJYR1RSZ0NUajkzX3dDeGJWOTEyZ0Y1ZzloZ3JQMzE3Vk9iaThsQi1zaXRqSldSOUVjSGNCR21FT3BWQnVlR3ZTRGZLaDhLUlprd2lTNDUwbVpILXlMLWlKVXc?oc=5",
+      "source": "NICL news (Google News)",
+      "publishedAt": "2026-12-14",
+      "firstSeen": "2026-12-14T23:25:37+05:30",
+      "publisher": "Bankersadda",
+      "kind": "admit-card",
+      "alsoIn": 1
+    },
+    {
+      "id": "3adaf1a6a46faedb",
+      "examId": "cwc-am-general-2026",
+      "title": "CWC Admit Card 2026 released for 327 Assistant Manager, Junior Executive vacancies; check download link...",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdWZaS05LNzJNNEprN1RCNTF3c2pIejg2dDZKeWVQbHc2cEZXSk9VYXFjYkd5VHlHYlVLWFRveDdsZHFwaUgzQnc0WU1XM0FDSWlITFRJUFU3LS1CRjJoNEhpejRwTG4zcFAtZG11UE9PdUk1ZEQyTERpN21TUzhxSy13RnM1aC1aNVVQTFhwbWcwWS10YXdETTJhZ3M5V1FPTFBTa0poVDBKOUtMNkRwQVZjOU50cGdjZ2ZVemZNbVd2YjNWbW9oUjE3N2lGekNKQjd4c2FxZmVlVnVRSEJVemRBS0s5UHhzYl9LSm1xTUpEVG8ySko5dllYONIBgAJBVV95cUxPLVpuTklQajczOTVJSXliUG5acjZPeFFjcEZKTUYxbjhoeldRQTFUdkRURmtEZTV5b3gzYmZsQnVIaXlkaFdKUUE5NDdGQmtlWUdxcjk5NmVKeFZORFRBcWN6VzZpaXFNMEN5NDhQaGpINTh5TThyV1hFVV9rUlRET0VJblp5SjhfTlBRNUNfN3QzMzFzcXRDSGJ2czQ5OFNRTU5SMzJYYm1BZ19HbTljeEd2b3EzZkNtdE1LNF90UElzOTB2SVEzRE54MnFfOGtuZEZWWGFpa3RqRU5wdTJkRGdTdXBFSy13TmlYVDlfUV91M1AyZ1YzRHJVOWdNRHd5?oc=5",
+      "source": "CWC news (Google News)",
+      "publishedAt": "2026-12-14",
+      "firstSeen": "2026-12-14T23:25:37+05:30",
+      "publisher": "Moneycontrol.com",
+      "kind": "admit-card",
+      "alsoIn": 1
+    },
+    {
+      "id": "17f8a353a0e4d7ea",
+      "examId": "cwc-am-general-2026",
+      "title": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcWFxdU5uWEpWLXpsOG1waXZYS2ZZVld4Q2NIQnB1V1VHZHU3MVhRUnFJdDZHS3lzVVBZNzF5VzN4eGJOdWpTY1ZPdkRodFg0bUNwV1kybkRtY0xPb1lWdk1TcDUzbzN3TnpzbnhXN043YVFHSnZqSWMwMXNEVHZYNzhjTHBSWUJqZXBQOUNWUTdnMDdaVm03bnYwY1JZTUxvZ0o5bHVnSXc3YzJRY2x4SXpxLXVkdE0wZnZTWV9kYVlCTzd2cTF6bWxzdnA2cm50eEh6T0EzZVVFNkR4Z05ReHNBZ25iWDRRV1NRQVNHLU55cXlKNnBuU1FyYi1hZmvSAYQCQVVfeXFMTkNISENjUVE3eXUyX1lzVDN2SHNLUFhWQ2c3RVgyQzlJdE5SeFE0M1FWOWVVRjRSb2NHVHhBckc2SEx3MVRUTnBLQ0cwcHhpWHJLMWliS1hidVBXZ2o3cUZMcVBSZzlyUXVmbThZOGMxV1AwRFkxeXBSc1JKM0RHMFNHV3MxMlRyd0hGekVwUlJmbzE4RDJBV1QxLVpEU1R4YWlybG9rbzFpSktYbG53a1I5TjFOb0hiV1lQWjM1akM0ZmJBU28yUEhJLTR5UkxBa0hleVpIelBBLWs2QVNYM0JNRjN5dU84ZDNOdkJJX21PRGh3SUI3a3FpSkQwdHlnOUxwcGg?oc=5",
+      "source": "CWC news (Google News)",
+      "publishedAt": "2026-12-14",
+      "firstSeen": "2026-12-14T23:25:37+05:30",
+      "publisher": "The Times of India",
+      "kind": "admit-card",
+      "alsoIn": 1
+    },
+    {
+      "id": "cc1fede9915ccd9e",
+      "examId": "cwc-am-general-2026",
+      "title": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUFNDYm5lcEtZODVvVEUxNU5YUTc1d0xqUlJjVkR2d1N2NWdQX0ZMazQ4cTVSYkFFbXNFX0FZSjhmbHQ1aU01amR0SFlvMEJadlZjVTVEY0RFTllNZTlLSEU3MHZLOGNDMkE0cjJQQzVtNnJxQk80STM1ekRCcHE1dTJrNUE0b0lzeXZRSnQ1V0xHWUxUMG5XQmd4ZjBOV2d0NTJUX09BbV9TV3g2VmtDSHpSS3N4UXViQ3ZNdi11aUNsMjh3bnZldQ?oc=5",
+      "source": "CWC news (Google News)",
+      "publishedAt": "2026-12-14",
+      "firstSeen": "2026-12-14T23:25:37+05:30",
+      "publisher": "NDTV Profit",
+      "kind": "admit-card",
+      "alsoIn": 1
+    },
+    {
+      "id": "33099ad9d515dd68",
+      "examId": "cwc-am-general-2026",
+      "title": "CWC Admit Card 2026 for Assistant Manager and Junior Executive posts out at cwceportal.com, download link here | Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOY21zMHJINHUzdnIyVkhYbV9DVTYzWUFvV1lsanNaVnM5WURtSktmU1hESWNWNnJ3dDJnTm9tUEtNQnJzcEZJR2ZtVHdqSXpTSWdraUZ5REhIU2xyMjhhajBnNjJha1cwY0g4S0VsMGczbnQyNlE1U2RoQ0hkS0dOS19SSWQ3NUhxT05Ncl9OUE53ODF1aEFwbzJSeWR0c01pX0ozSm1HRVR1WmJOM0JfLUx3TnZHbHhiaTBndl9CS3hybWtMVmtJT2dUeU05VXF2SjUtSkZWdzdwYkpKMFVDb0kySDFWM2VQSGRnd1RTX3IzZVJEZXRjZGwyVG5obTk2OWlFeUJBTUMwTGNsREhZbkNnRVFtd9IBmwJBVV95cUxPVGFiWFNOT2x4T09VSmJzTXVuN2Z0bHl1MmNnS2tLX1FpeWRleUVQNE9UeEhud0FMM3YzZVVzS3puZy1KNVZYWEVjbUF0ZWRKX1htampjd0tONFl2YlJEQjJfb1pkNXRqQjduS24yWTBxdTN2MmtVVGVjVFNQVW9rNHdYMU5peC1UUlQ1OWFlNmxHd0xsR196a0c5Q1BZMk9pRzZkam5NQURKTkh3YmFQMzNNYWNRQ1dDZTFMX2NKUWgtMkhhNmFjVnBTaWZ1NlR2bHJDY2RsUzZtbXc2QWpHdU9sNTRYTm1kbUN5SHhCeTZQUi0zcVB1akRwSmlURU9WdGRhRGRkS3Z6R1ZxYUhoTEh4R0ktZFpVWUJJ?oc=5",
+      "source": "CWC news (Google News)",
+      "publishedAt": "2026-12-14",
+      "firstSeen": "2026-12-14T23:25:37+05:30",
+      "publisher": "Hindustan Times",
+      "kind": "admit-card",
+      "alsoIn": 1
+    },
+    {
+      "id": "9eb0522259ce7ddd",
+      "examId": "cwc-am-general-2026",
+      "title": "CWC 2026 Admit Card Released: Download Hall Ticket for AM & JE Posts",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZktSSi1FeXpMYjVIT0RvbTdtMDQwUUYzajBaY1lKUXVGVHFONE9rZkdqaWVJR1h3ai1qaGlwRjVZNDJMRDVfZnhGeVJzWmlqM2gxWVVFdXRJWWd4TjN5ZFFocGZnLXB4SzR6aHR2dVhpNTAzamNGUWtmLVZtY0Z2RUdHSkJVSlluTmJ5c2h4ekFycGxaY0N3?oc=5",
+      "source": "CWC news (Google News)",
+      "publishedAt": "2026-12-14",
+      "firstSeen": "2026-12-14T23:25:37+05:30",
+      "publisher": "FlipItMoney",
+      "kind": "admit-card",
+      "alsoIn": 1
+    },
+    {
+      "id": "1da780a1d1bd5ba5",
+      "examId": "cwc-am-general-2026",
+      "title": "CWC Admit Card 2026 OUT for JE & Assistant Manager Posts, Call Letter Download Link",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90R2VCY1RyX0cwWUkxZDEtcXFVbHBGTlh3Y2NxamRxRzRzdjdJRHd5WnVlcGs1SExobWhvZzYxZ0YtZTJfZG9ObUoybTFUbko5emNHZmdVYmdGLWlHNnBSVw?oc=5",
+      "source": "CWC news (Google News)",
+      "publishedAt": "2026-12-14",
+      "firstSeen": "2026-12-14T23:25:37+05:30",
+      "publisher": "Career Power",
+      "kind": "admit-card",
+      "alsoIn": 1
+    },
+    {
+      "id": "c5bf7ab15c2bc8d4",
+      "examId": "cwc-am-general-2026",
+      "title": "CWC Admit Card 2026 Out - Download Assistant Manager and Junior Executive Hall Ticket",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PaXNJTWZwMlZmNmYtZG1NUE1pc1c0bmhKYXF5Z2pteTNqb2tzTXRCTkFXdG9qZnA5aGNydmNjNWVudXZuT1NxeVdRY3JHMkgzcWU5c2JHeGdFeFZraV9ZbkxaWkNONEQxTk5WZVR3MG1tS1U?oc=5",
+      "source": "CWC news (Google News)",
+      "publishedAt": "2026-12-14",
+      "firstSeen": "2026-12-14T23:25:37+05:30",
+      "publisher": "FreeJobAlert.Com",
+      "kind": "admit-card",
+      "alsoIn": 1
+    },
+    {
+      "id": "ccbf686bb3a72387",
+      "examId": "cwc-am-general-2026",
+      "title": "CWC Admit Card 2026 Out, Download Hall Ticket Link",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRzUxZkxnOTNldUt1al96WHlTS3hFOWE4cy01X3Myd1JITVVlLXdmcFNlbFc5eWxOdnJsSzE5aUhxV0E5SEI1cmwxVlpBdWYwUEZSWi1wN19YMXFzS2UtTWdHLUpuOEdHdmx5cEZYUTJFc21yLVFGNFV3d3FKcEtrc19tRE1mb2xMSkVlSw?oc=5",
+      "source": "CWC news (Google News)",
+      "publishedAt": "2026-12-14",
+      "firstSeen": "2026-12-14T23:25:37+05:30",
+      "publisher": "KollegeApply News",
+      "kind": "admit-card",
+      "alsoIn": 2
+    },
+    {
+      "id": "97a08d143e7f711e",
+      "examId": "cwc-am-general-2026",
+      "title": "CWC Admit Card 2026 Out: How to Download, Exam Pattern and Exam Day Checklist",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LV2x5RXhXX0ZaZmlpSXprUElicC1IaG5yNkIyQm5BNmJhdWx6TjZSaHFPNjdibTBfYlVoaGNnRk9uRVIwd19ZY2Ywc3NUMjU2X3ZnelJwOENJOXZrZDNCbk4tQQ?oc=5",
+      "source": "CWC news (Google News)",
+      "publishedAt": "2026-12-14",
+      "firstSeen": "2026-12-14T23:25:37+05:30",
+      "publisher": "TechnoSports Media Group",
+      "kind": "admit-card",
+      "alsoIn": 1
+    },
+    {
+      "id": "e2c49953347ab71a",
+      "examId": "cwc-am-general-2026",
+      "title": "CWC Call Letter 2026 Out for 327 Assistant Manager and Junior Executive Posts: Exam Date Is on the Call Letter",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iTEkxMzNFb3hDVTZzYnNfdmtHcGpObDRrSG1sYTZDRXVfcnp3aHpLYzR3aHlSa2w5VThvM1h3THphSWZwTGFvYWxYRjAxTkFBbU12TFRIWEl4eGpfc3UyRWVSdmllNERwMEE?oc=5",
+      "source": "CWC news (Google News)",
+      "publishedAt": "2026-12-14",
+      "firstSeen": "2026-12-14T23:25:37+05:30",
+      "publisher": "AglaSem News",
+      "kind": "admit-card",
+      "alsoIn": 1
     },
     {
       "id": "6e3077747c603a3a",
@@ -35,7 +167,7 @@
       "firstSeen": "2026-12-13T22:03:44+05:30",
       "publisher": "The Times of India",
       "kind": "admit-card",
-      "alsoIn": 1
+      "alsoIn": 2
     },
     {
       "id": "2434971a0cb1b434",
@@ -59,6 +191,30 @@
       "firstSeen": "2026-12-13T22:03:44+05:30",
       "publisher": "Jagran Josh",
       "kind": "admit-card",
+      "alsoIn": 2
+    },
+    {
+      "id": "0e6625a459f9e817",
+      "examId": "cwc-am-general-2026",
+      "title": "CWC 2026 Admit Card Soon: Download Hall Ticket for 327 AM, JE Posts Here",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYjhBb2cwVjNHbTJEdzhjZ0RYaVUzaEdPcTVvRl9MMnRkS05fUlB5NVQxMDhCcDYtQWJuS2dqUVRlMUwyMmVaQmFGQlhPVExtVmNRTTJqNEluVWhFZnRJd0VRaWYtdWFSR2k2bDVCS0ZqZWszRmlaVG4wU2NDQWpNQmRaTFVqNHJacV9UWTZkUGZncEdRM3RoSm5jZ0dfdw?oc=5",
+      "source": "CWC news (Google News)",
+      "publishedAt": "2026-12-13",
+      "firstSeen": "2026-12-14T23:25:37+05:30",
+      "publisher": "FlipItMoney",
+      "kind": "admit-card",
+      "alsoIn": 1
+    },
+    {
+      "id": "5a5ea31c75a1ceed",
+      "examId": "cwc-am-general-2026",
+      "title": "CWC Exam Date 2026 Out, Official Schedule For 327 Assistant Manager and Junior Executive Posts",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fdDVxNURObW9aMU9GNW9HejZLTEd3Y25sXzhnMWFDbjAybnpNaUdVd0xHYUxpU1R5ajlnMjZCa2JYNVF0ZXFvSWVGVGxmaml0QWxySXoxaWlGTXFLM2tWem5R?oc=5",
+      "source": "CWC news (Google News)",
+      "publishedAt": "2026-12-13",
+      "firstSeen": "2026-12-14T23:25:37+05:30",
+      "publisher": "Career Power",
+      "kind": "exam-date",
       "alsoIn": 1
     },
     {
@@ -422,7 +578,7 @@
     {
       "id": "e8a43123b6f67515",
       "examId": "upsc-epfo-apfc-2026",
-      "title": "UPSC EPFO APFC Admit Card 2026 Download Link | How To Download Admit Card | Sarkari Result",
+      "title": "UPSC EPFO APFC Admit Card 2026 Download Link | How To Download Admit Card",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1YWGxpQ0MwN2pLMzdYaXF2MmtSaU5sckx4MDdCcHBNUVpibXpBQXYyWDFuNzNjM2NWMWJSTkZuR0Q0UQ?oc=5",
       "source": "UPSC EPFO news (Google News)",
       "publishedAt": "2026-12-12",
@@ -430,6 +586,30 @@
       "publisher": "YouTube",
       "kind": "admit-card",
       "alsoIn": 1
+    },
+    {
+      "id": "834e81658d13b52d",
+      "examId": "appsc-group1-2026",
+      "title": "APPSC Group 2 Notification 2026 Out For 720 Posts, Apply Last Date Extended Till 21 Dec",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UcEpkd0hWdE5LcEUwNjZ5Y0FNeURickU3ZkpEM1diVm0yalBjNzdVMlQtaWsteXNEb2Q1dnVyZWVjZDB0S0otWTdrLWJ2UWc0TURxME5kSjh3X1dqb1ZXZlBzNVF4N2lwOTFR?oc=5",
+      "source": "APPSC news (Google News)",
+      "publishedAt": "2026-12-12",
+      "firstSeen": "2026-12-14T23:25:37+05:30",
+      "publisher": "Adda247",
+      "kind": "notification",
+      "alsoIn": 1
+    },
+    {
+      "id": "4f15c4fac9204460",
+      "examId": "appsc-group1-2026",
+      "title": "APPSC Group 2 Recruitment 2026: Application Deadline Extended Till December 21, Check Details Here",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc3p2S1V2a1VxSDlwa2pSMm1TLTdlbDRLd0R1czQ3cWF5djB4a2RSZ05iQnNGTXlfVkxFd09acjhycWU1NEJDLTVsQml3d0ROOE9qeE5zdVUtWGdPZTYxbGU0aF9Ycy1xQy1zbk8wczRUbDVYb2dweFhBWGcySXB3eENucTVCV3k1VU9ZSFk2ZHNGdVFtV05VV0RJb1FjNlhNdXZTcmNSeFRESlByQ2FBM0hLTGxrOUF1NUM5b2xGRUJaNEtrdGpUYlJxcXFMLU00S3RtMS1OX0NBOS1Ib1HSAeQBQVVfeXFMT2hmUnMxWkdZT2FZdGgxRVhWeDRNV3BiYmtxeXZ4dE53MnJPcUdwWmZsQW94azdGeHFzdl9sQjFVV0hNdC1qb181anpOSDF1X0ZnSlRhcjVCSlJHSk51NGNsaHdLVXhxU2E3Y3FQVm9aTGpKMHF4TkZVb1JidnppeUZMbnFGT2QxY3hJd1FnR0tzMFRGMzZac2YtWGVzaDZNRE9LS0cwRVZPSVUyR1B6MWNPTl9BQlJIc2l6WTgtcEJOM1JUWVhmbHkyTVNUOE1WT0JncW9KTGxuZ1gxNFJXZ2ZBLTZ0?oc=5",
+      "source": "APPSC news (Google News)",
+      "publishedAt": "2026-12-12",
+      "firstSeen": "2026-12-14T23:25:37+05:30",
+      "publisher": "Jagran Josh",
+      "kind": "notification",
+      "alsoIn": 2
     },
     {
       "id": "da9f42fc0f5c9712",
@@ -465,7 +645,7 @@
       "firstSeen": "2026-12-12T00:05:46+05:30",
       "publisher": "Moneycontrol.com",
       "kind": "admit-card",
-      "alsoIn": 4
+      "alsoIn": 5
     },
     {
       "id": "259cf6edb63f634e",
@@ -516,18 +696,6 @@
       "alsoIn": 1
     },
     {
-      "id": "b15117e103bd692a",
-      "examId": "appsc-group1-2026",
-      "title": "APPSC Group 2 Recruitment 2026: Application deadline extended till December 21; no further extension",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbTVSOXRQRi1INTdmMF94a3RjSTFQeF83MG55ZkIyenN6ZjFIRnVPOFp0RFg4UHRib1p3cXlwM0RUZ2oyVWxUNGJHd2dPNUxZQUZYZ1pMR2w5RHN4TUZ0UDlZWUFIX3cyQjVxbXhBZS14RkFLUzdCZ1E5eDJKTDVNQTJjSlZoTS1zQ25EeUJKZE0xa1QwRDRnMURjMVlSSXFnMXROLVZHM2Z6dmRCZC1ka1Mxb3NmdDFNTmVGLUVPbG9uSWRJZGhsMNIB1gFBVV95cUxPdjRiMF93ckxPVTRveVF6aUNUQU4yTERyZlJ4Q2NYaEZ1SU41OFVkY1pfbVp0NnJyQ21rVGlCdnR5eGxVY2NTbUJZMlNRbVRtWm1ybmtETVEwVmJuVVBYNjIzT3Nwc1dXdWRHZ0RqZllmLUYyMXcwRjBiX0JlbkZuLUp5TUdoLXBDZVh2QnQtekZTVFF1VDJsbUpOVGY3QVM3Tk9RMjBSYVFxV3Nfbjc3QVlXRHRyV1UtUEIydi1Zc2VvVWJwRXBzdTY3MzhaRGczRlZ3Z2lB?oc=5",
-      "source": "APPSC news (Google News)",
-      "publishedAt": "2026-12-11",
-      "firstSeen": "2026-12-12T00:05:46+05:30",
-      "publisher": "EdexLive",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
       "id": "5451139697c8dd5f",
       "examId": "appsc-group1-2026",
       "title": "APPSC Group 2 Recruitment 2026: Registration closes in a few hours; candidates face intermittent server issues despite four application links",
@@ -548,6 +716,30 @@
       "publishedAt": "2026-12-11",
       "firstSeen": "2026-12-12T22:44:52+05:30",
       "publisher": "Drishti IAS",
+      "kind": "admit-card",
+      "alsoIn": 1
+    },
+    {
+      "id": "bd6b7a3601917f78",
+      "examId": "appsc-group1-2026",
+      "title": "APPSC Group 2 Last Date Extended Till Today (Dec 11, 2026): Check Direct Link and Steps To Apply",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcXFwMFNWLXdkdlBzc09mV3BXbk43UGNyb1hNZXE4X0VQVUZzUGNDekZ2amcxTHN6T2cyTWhLcmlRemRCck9GajRkX1kwTVlrTHRCTnJZSnJSMlNZMk05V0x2Q3FwZHFxQklxOGh0ZjREaGFMMWJ2SlJEem9hVzhzTDVQaTM3OUFiRXp2cUFjcFdrM1NtUXR3SVhUMUdRQ0RhYnlaR01kLW5zTWM3dGfSAbQBQVVfeXFMUFpRR1VHSzNpOGRuanpvMTFPdHpHSHI3b3U2UFFtdGwweGl2WkwtTGxaMUU3Z2xaeXNTMnlfWDB0MHgxaFFKMm9pVTRkdVQ3Rnc5bk8wSTFOQ3NvUnZoSlhfSUdoNkJHRzZpSG5Qbmhocm5iOTJYcEhSYjhVVjJlWGZsTXVoZzh6eFI1VGJZcUFqZGdsSkZMUHE4TXlxNV9VQUFlcElQVFFlVHhtQXdNQVRFb2xW?oc=5",
+      "source": "APPSC news (Google News)",
+      "publishedAt": "2026-12-11",
+      "firstSeen": "2026-12-14T23:25:37+05:30",
+      "publisher": "Jagran Josh",
+      "kind": "notification",
+      "alsoIn": 1
+    },
+    {
+      "id": "7d9dcf0d8dbb05d3",
+      "examId": "appsc-group1-2026",
+      "title": "APPSC Admit Card 2026, Hall Ticket Download, Dec 14",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzV3gyRGVYYTdpYmlFZExJVUF4dHM3Ynh2RWlWRG1YZ2gwVkZvUjEzVEttazZnTnJlS21ndWx6bVcxSTlRbGNfLXJuQUFJLTVhZFJ0NkZSSndUS0RwanBiakt3?oc=5",
+      "source": "APPSC news (Google News)",
+      "publishedAt": "2026-12-11",
+      "firstSeen": "2026-12-14T23:25:37+05:30",
+      "publisher": "PW",
       "kind": "admit-card",
       "alsoIn": 1
     },
@@ -797,7 +989,7 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "PW",
       "kind": "result",
-      "alsoIn": 10
+      "alsoIn": 11
     },
     {
       "id": "5b6a2f3852de0200",
@@ -1380,6 +1572,18 @@
       "alsoIn": 1
     },
     {
+      "id": "9db4e4deb490e022",
+      "examId": "nicl-ao-2026",
+      "title": "NICL AO Admit Card 2026 Out, Download Administrative Officer Hall Ticket for 321 Posts",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vMXdmUWpVdUNnSVhMdTlpQ0x6OXNZVmpVT2dFRHhBMjJZeWlocDN0ZEVnT1VFME9mVnJRdVFRT1I5NExCQ2JldE5MS2pPOVpCdktLemlLeEh6UkhMSTNnSEdrV2x6eTQ?oc=5",
+      "source": "NICL news (Google News)",
+      "publishedAt": "2026-11-16",
+      "firstSeen": "2026-12-14T23:25:37+05:30",
+      "publisher": "Bankersadda",
+      "kind": "admit-card",
+      "alsoIn": 2
+    },
+    {
       "id": "669d68ba83f51674",
       "examId": "ssc-cgl-2026",
       "title": "Combined Graduate Level Examination, 2024",
@@ -1508,18 +1712,6 @@
       "alsoIn": 1
     },
     {
-      "id": "ed13a88336080d7a",
-      "examId": "nicl-ao-2026",
-      "title": "NICL AO Admit Card 2026 Out, Download Administrative Officer Hall Ticket for 321 Posts at",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vMXdmUWpVdUNnSVhMdTlpQ0x6OXNZVmpVT2dFRHhBMjJZeWlocDN0ZEVnT1VFME9mVnJRdVFRT1I5NExCQ2JldE5MS2pPOVpCdktLemlLeEh6UkhMSTNnSEdrV2x6eTQ?oc=5",
-      "source": "NICL news (Google News)",
-      "publishedAt": "2026-11-13",
-      "firstSeen": "2026-11-15T15:18:27+05:30",
-      "publisher": "Bankersadda",
-      "kind": "admit-card",
-      "alsoIn": 1
-    },
-    {
       "id": "84cd6fab1e20a947",
       "examId": "uiic-ao-2026",
       "title": "UIIC AO Cut Off 2026 Out, Check Prelims Cut Off Marks for UR/ST/SC/OBC/EWS",
@@ -1529,7 +1721,7 @@
       "firstSeen": "2026-11-16T15:35:46+05:30",
       "publisher": "Adda247",
       "kind": "cut-off",
-      "alsoIn": 28
+      "alsoIn": 29
     },
     {
       "id": "79d3780612ffde62",
@@ -1685,7 +1877,7 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "Hindustan Times",
       "kind": "result",
-      "alsoIn": 10
+      "alsoIn": 11
     },
     {
       "id": "77c410fd88914dc6",
@@ -1710,6 +1902,18 @@
       "publisher": "India Today",
       "kind": "result",
       "alsoIn": 2
+    },
+    {
+      "id": "cf9d8fc5aad371b0",
+      "examId": "pfrda-grade-a-2026",
+      "title": "PFRDA Grade A Mains Admit Card 2026 Out, Download Phase 2 Call Letter",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDZnZmczlNT2t0MVRxLVZ2X0RNRTloZzZNRFcyVEpnczFrYUgydWdMY2w4dkR6Q21ndTRTM2oyUHltV0wxWVNGNTZIR1VJM0FidmloYjVSaHFkcldyZ2NRNFJBcFR1NGVFUlYyenpCak02QQ?oc=5",
+      "source": "PFRDA news (Google News)",
+      "publishedAt": "2026-11-12",
+      "firstSeen": "2026-12-14T23:25:37+05:30",
+      "publisher": "Bankersadda",
+      "kind": "admit-card",
+      "alsoIn": 1
     },
     {
       "id": "972724983e6b1694",
@@ -1769,7 +1973,7 @@
       "firstSeen": "2026-11-10T15:47:33+05:30",
       "publisher": "Education Times",
       "kind": "admit-card",
-      "alsoIn": 115
+      "alsoIn": 117
     },
     {
       "id": "ebc9090c35be358f",
@@ -1781,7 +1985,7 @@
       "firstSeen": "2026-11-10T15:47:33+05:30",
       "publisher": "NDTV Profit",
       "kind": "admit-card",
-      "alsoIn": 3
+      "alsoIn": 4
     },
     {
       "id": "580045898f513c7d",
@@ -1805,7 +2009,7 @@
       "firstSeen": "2026-11-10T15:47:33+05:30",
       "publisher": "India Today",
       "kind": "admit-card",
-      "alsoIn": 7
+      "alsoIn": 8
     },
     {
       "id": "12790e09d8a3afc7",
@@ -1952,6 +2156,18 @@
       "alsoIn": 1
     },
     {
+      "id": "f4a4afa1ca98b3cd",
+      "examId": "nicl-ao-2026",
+      "title": "NICL AO Mains Admit Card 2026 Out, Download Phase 2 Hall Ticket PDF",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSQWNfTGhobGJyVjRKRjhfMHRuNUdzb2dhT3g3a3ZzQ2hRVXVhNzJuVnhhNEI2NHloX2JvaUwtR1ZBeEFIRko4NE9vTURiTHl5OGxmaFQxM0lZZEFmazh1bU02UC1SMEZna0RhVVlUQjBSdw?oc=5",
+      "source": "NICL news (Google News)",
+      "publishedAt": "2026-11-10",
+      "firstSeen": "2026-12-14T23:25:37+05:30",
+      "publisher": "Adda247",
+      "kind": "admit-card",
+      "alsoIn": 1
+    },
+    {
       "id": "d26a30c289c13de6",
       "examId": "appsc-group1-2026",
       "title": "APPSC Group 1 Application Form 2026 closes today for 166 Vacancies; no further extension",
@@ -2033,7 +2249,7 @@
       "firstSeen": "2026-11-07T14:39:36+05:30",
       "publisher": "College Mentor",
       "kind": "answer-key",
-      "alsoIn": 1
+      "alsoIn": 2
     },
     {
       "id": "bd548f66b21a09a9",
@@ -2081,7 +2297,7 @@
       "firstSeen": "2026-11-05T15:17:19+05:30",
       "publisher": "The Times of India",
       "kind": "answer-key",
-      "alsoIn": 44
+      "alsoIn": 45
     },
     {
       "id": "937f4a42e9d47e46",
@@ -2513,7 +2729,7 @@
       "firstSeen": "2026-11-03T15:26:47+05:30",
       "publisher": "Jagran Josh",
       "kind": "exam-date",
-      "alsoIn": 33
+      "alsoIn": 34
     },
     {
       "id": "8632c69031c36bde",
@@ -2609,7 +2825,7 @@
       "firstSeen": "2026-10-31T14:15:56+05:30",
       "publisher": "Jagran Josh",
       "kind": "notification",
-      "alsoIn": 20
+      "alsoIn": 21
     },
     {
       "id": "cd131c7f3cbf09be",
@@ -2813,7 +3029,7 @@
       "firstSeen": "2026-10-26T13:33:59+05:30",
       "publisher": "EdexLive",
       "kind": "notification",
-      "alsoIn": 30
+      "alsoIn": 31
     },
     {
       "id": "35c8768885fda087",
@@ -3368,6 +3584,18 @@
       "alsoIn": 1
     },
     {
+      "id": "60a503e29bbfb5f6",
+      "examId": "cwc-am-general-2026",
+      "title": "CWC Exam Date 2026 Out, CBT Exam Scheduled on 29 & 31 December",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04X2ZHY3VfLXJzUXRTNjVkSkd2akJILVV1VGtGVFhJU1BPRFdzal8wejZua0VVM2dZQ25wUl9La2JjR2RIUGlhYTFUNmxYaXZzREdRMEdFRW5WbmpMNGkwdmthM2lJZzVKYmRUMHVIQQ?oc=5",
+      "source": "CWC news (Google News)",
+      "publishedAt": "2026-10-16",
+      "firstSeen": "2026-12-14T23:25:37+05:30",
+      "publisher": "Adda247",
+      "kind": "exam-date",
+      "alsoIn": 1
+    },
+    {
       "id": "c40cf2710134b60a",
       "examId": "uiic-ao-2026",
       "title": "UIIC AO admit card 2026 expected today, check download steps and exam pattern",
@@ -3498,195 +3726,15 @@
       "alsoIn": 1
     },
     {
-      "id": "a12c8c03d6e37cfd",
-      "examId": "ssc-cgl-2026",
-      "title": "Income Tax Delhi Sports Quota Recruitment 2026: Apply Online for 119 Vacancies",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZWFIVXF5U2kyM1Nzb1VPZFh4REtrQW52VEM3Y3VpMXRGcUJmUFFyTGYtTzc0ZmV1MW5fckRvUDItTGV4TFVINm5vejFERmlobmlsYi1WcjZNWDluOGdnbENjR2pSZHUxb1luZzBkdVpGVHMwOW1lMlFNTDI4M2VUUWxB?oc=5",
-      "source": "SSC news (Google News)",
-      "publishedAt": "2026-10-14",
-      "firstSeen": "2026-10-15T08:13:17+05:30",
-      "publisher": "Adda247",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "bfcc8d631e13d0ad",
-      "examId": "appsc-group1-2026",
-      "title": "APPSC ASO Recruitment 2026 Notification Out For 196 Posts, Apply Online Starts",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lSkJSbFplN3RGN0c0MzNkT2tTeFNuTW9rNnVJcTgzWFFKTWh4V1p2STNvdUlnOVU5M0Fpa1V3TzhhQ1NpQklGbkJGM2pwZzF3YTdZODBrMFBtSWRMVy1nT20zQXRMQQ?oc=5",
-      "source": "APPSC news (Google News)",
-      "publishedAt": "2026-10-14",
-      "firstSeen": "2026-10-15T04:05:56+05:30",
-      "publisher": "Adda247",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "3cc324b23c16c4b3",
-      "examId": "appsc-group1-2026",
-      "title": "APPSC Announces 1,466 Government Jobs; Group-2 Notification for 686 Posts on November 9",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUHBRck44VjlDdEJFZlpJUFZHYlpmaUhaNHZwTVB2QlpJQnBYc1NZZXdrY2VhR3NJZGs1SjNELWdDMGtpN2hKRDYtVURBeXRrc2VUOVpnbXlyd0ZxVDhnUmtYUVJuSWZRNjdzRFUwYjN6UU1YZUVTZzNMZ1VVem9ZUjNOd1VOTXJOQzhnM1JMWTdJTUdXOXAzNVFabjVQeDlwbW5FRm9WcnJWX2N3SkpxdEs2OTVvVHRlWUpoTmpybG1xMWQ0b0FMazEwZmE3Z0t3N0hrSA?oc=5",
-      "source": "APPSC news (Google News)",
-      "publishedAt": "2026-10-14",
-      "firstSeen": "2026-10-15T04:05:56+05:30",
-      "publisher": "Sakshi Education",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "0c90a301cb57d197",
-      "examId": "aai-je-2026",
-      "title": "AAI Law Officer Admit Card 2026 OUT, Download Call Letter Link Active @aai.aero",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4Yi16TVIxQ2FkSWZKTEZ2b2VZSTJwX1NzenhGQ09zNmtNZl9EeDNlU2lGUGp2ZVdYcjdSVHI5ejBWZXh6Z1RVVHg2Ulg4V1dUdERNNUtnelNYaW5IVFV0eGVPNmpsRVU5TkE0V0U3dUh5VHc5bktCVXZqTQ?oc=5",
-      "source": "AAI news (Google News)",
-      "publishedAt": "2026-10-14",
-      "firstSeen": "2026-10-15T03:59:13+05:30",
-      "publisher": "PW",
-      "kind": "admit-card",
-      "alsoIn": 1
-    },
-    {
-      "id": "225eec07c796fd4b",
-      "examId": "appsc-group1-2026",
-      "title": "APPSC AEE Notification 2026 Out for 503 Assistant Executive Engineer Posts",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85Q3JULTlIcUdhRUxORzl1M0hFYkFRb0pBVi1wR0dPRzBBZjVxem1WZWJsb2xKbmk0SlVGWTFsd0NfYUV1T1o1Smh4ay1CekxhVno1dTRXUDNyTHBXS21GREFYVzJmT1Z6VXdB?oc=5",
-      "source": "APPSC exam news (Google News)",
-      "publishedAt": "2026-10-14",
-      "firstSeen": "2026-10-15T03:50:32+05:30",
-      "publisher": "Career Power",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "5f96b55cbc7f0507",
-      "examId": "ssc-cgl-2026",
-      "title": "SSC GD Result 2026 Out, Download Constable Merit List and Cut Off PDF",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WNEZDVGw1WXRrTU5tbGl5anIwZkktajRkM2pqT09LcGs0MFJKb1lMaFl0SUtyUFdVMS1oQTNNajVNc01zUmVQNURPNU1ScWZuTGw4b1BvWmNzRWExZmF6NUlnWjNSWUF5?oc=5",
-      "source": "SSC CGL Tier 2 news (Google News)",
-      "publishedAt": "2026-10-14",
-      "firstSeen": "2026-10-15T03:50:32+05:30",
-      "publisher": "Adda247",
-      "kind": "result",
-      "alsoIn": 1
-    },
-    {
-      "id": "2472b4322812e796",
-      "examId": "uiic-ao-2026",
-      "title": "UIIC AO Admit Card 2026: Prelims Hall Ticket PDF Download Link to Activate Soon at uiic.co.in",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kOU1RcTNfVXlVRVZVRHFCaUxDY3UxR3JISzJ1cHFMdm9yQWRRY2VpVkthQ2hTZ1NleldKblowU3JUaW52bjA2ZlA1cWxvOXZPb3VsTm1mdWxnVXFN?oc=5",
-      "source": "UIIC news (Google News)",
-      "publishedAt": "2026-10-14",
-      "firstSeen": "2026-10-15T03:28:40+05:30",
-      "publisher": "PW",
-      "kind": "admit-card",
-      "alsoIn": 3
-    },
-    {
-      "id": "1eef921ac533b321",
-      "examId": "aai-je-2026",
-      "title": "AAI JE admit card 2026 released for 379 vacancies: Check direct link to download hall tickets here",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUGFVNU54bDhjX055YVZIVDdVLTNQT0ctTzNUX1JjOW45ZTBaeHJWU29vQ2VmVE1CemVCaloyZjlxa0wtYy1LOHc1QlRxanJBMlFlTmg3dXVESGpGaDkwUnJ6ckdFb1ZuNG8yTEpGVmt2THMwY2hGMG5aQ2NoZFdfMTNRTzBTOFdlMVp5RlE3SjBxdkE5WVNkMDZpSWgwYXhiN2g5c2hpQ1BvVlJMbVc4bEhEaFpfbGdfZXJfdDFsNlljRjg5by10NDZjVWtYa240NTNxZTRhUXJhR0UwTG1HakJydWNKa1ltVHlfbllyRVlXYmw1T1JRNUZsRW9mV3hwaUpBWdIBigJBVV95cUxQS0Z0VnpOaTBiUGN0aVRBX0dHSld2Sjg5cEl1a2plUXVXejFpdTVsMm1kQmpMaUxVdTBjLV9JUkIxdzZFQ0Q3cDJZbS1hQzRwcHlJQnJqZDIwX3pkYy1YT2tWV3BBSUxTOGxBTUVwYmpuT0kxejVSOGFsY0NyMms0ellFZFFJbl9iRWlvdllqd3ltOFplbURNXzRyQmNiOU5BUEFMOS1oWHFvSm1qNWxhVGt3Z0ZfSXZnT1pwS25xZ3F2cll2Njg4N0VCcjJyamw0WGRwbE9yWWllZ0NiM01oZ3JPRjZPWjBGRTF5ekRDRnNVTWtURzlMMW12UWR6dXhCU28ycUo2Q3hlZw?oc=5",
-      "source": "AAI news (Google News)",
-      "publishedAt": "2026-10-14",
-      "firstSeen": "2026-10-15T12:00:19+05:30",
-      "publisher": "The Times of India",
-      "kind": "admit-card",
-      "alsoIn": 1
-    },
-    {
-      "id": "943c09487347b15b",
-      "examId": "aai-je-2026",
-      "title": "AAI JE admit card 2026 out for 379 vacancies: Direct link to download hall tickets here",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVVlFTVFTd2EwT09aYlhSZnI0Y2xBVXBTaEx5NWdEd3Jtd3ZIU1dvVXpuVkFtdnFzZlAtdTR6UUtTTnZQQm1BYmFxZHZaRGNjRFpTM3JxLW14V2t2STZrZkM3ejlKdEZtcGpsRDZ0aHVPLS01NWNjZlk1aWRVZjFzc05EZTROV3oyOHNZaV8wYnBuYjBfVzNFVU1HTmdhRzZ4VG1NN3hnczRyUHdBajRFbHd3QWVXYl9BZ1BxWnJ4bi05QTN4OThLU0REZFNuaEE0MHFCWmhB?oc=5",
-      "source": "AAI news (Google News)",
-      "publishedAt": "2026-10-14",
-      "firstSeen": "2026-10-15T12:00:19+05:30",
-      "publisher": "India Today",
-      "kind": "admit-card",
-      "alsoIn": 75
-    },
-    {
       "id": "ad5c82470d7b07a0",
       "examId": "aai-je-2026",
       "title": "AAI Admit Card 2026 Out @aai.aero for Manager and Junior Executive Posts, Download Hall Ticket PDF, Exam Date",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WVUR1eWF6NW1LUDduMGQyTlA3bms1RzhWQU1xaFpqZEdMY1ZiSW01RWp5YmlPMWVCMW1rXzlzZ05OY2hvb3lKQXAtUkFCMTUwSzZtRkMybTQ1MXA2WjMxdGhn?oc=5",
       "source": "AAI news (Google News)",
-      "publishedAt": "2026-10-14",
-      "firstSeen": "2026-10-17T12:39:43+05:30",
+      "publishedAt": "2026-10-15",
+      "firstSeen": "2026-12-14T23:25:37+05:30",
       "publisher": "Bankersadda",
       "kind": "admit-card",
-      "alsoIn": 1
-    },
-    {
-      "id": "39bac170ca3c0668",
-      "examId": "aai-je-2026",
-      "title": "AAI Exam Date 2026 Out For Manager and Junior Executive, Check Schedule and Shift Timing",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc1U0U3d5RHNoYjNqMDJnVW11RXlzbFJvTDEtWlhjWWxTLUZGSXdob2JMV2c0WU9oQ19YdTVzVEhPaEFtb0U4OEEzTk5oeG93M0xPZndDWFk3REJjeXZEU0VKaHZYMjRIa3RINUJyaHdmUGUwTnVrUDlfcWh3dXh2OVdn?oc=5",
-      "source": "AAI news (Google News)",
-      "publishedAt": "2026-10-14",
-      "firstSeen": "2026-10-17T12:39:43+05:30",
-      "publisher": "Bankersadda",
-      "kind": "exam-date",
-      "alsoIn": 1
-    },
-    {
-      "id": "94b9934d4b2333c0",
-      "examId": "aai-je-2026",
-      "title": "AAI Junior Executive Admit Card 2026 OUT: Download Manager Hall Ticket Here",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaDB2cVh3a0U3LVduRmFONUZCTEZNeWdMeWYtanMzQ3R4bkZ4Smp5MVBBMjhURWdWN2FMenpEeGFLeWg5UnRTNWdTOVdsMUhEc0tYcXA1U2tnN2p0cnZ3Ni1iQVljQ1RzWFdPd0YtazZrOUJYbUl1SzZMbXFRVU9SSmFHZm1CVmxrWjRObi1Ybm1DQmZYamg0?oc=5",
-      "source": "AAI news (Google News)",
-      "publishedAt": "2026-10-14",
-      "firstSeen": "2026-10-25T13:16:56+05:30",
-      "publisher": "KollegeApply News",
-      "kind": "admit-card",
-      "alsoIn": 1
-    },
-    {
-      "id": "e0b7feb36d98737f",
-      "examId": "aai-je-2026",
-      "title": "AAI JE Admit Card 2026 OUT: Download Manager & Junior Executive CBT Hall Ticket at aai.aero- Get Direct Link",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVlhranZtUjUtUDd3NTAwamVESW04U042MkU1QlZmalp2cjZla2xYRjBGMXN2ZUpqSkdmQmV0NFBvU1FUUmh4OVVFTFVUY01JSWVLYk1KOHZQa3NfRzFzRU9iUnVlWC0wdEpoX0stT0VMTXJmSGlUdlMwQm4tTXQ2Z3dCZGpFNmN1RjhQTTBqNWdCQlIwcmZIcW1ydG5ITWNSQkRUeUd5WF9mN1YyT0dRWUJqb1RhWTg5cTM5ZnlCNG44NGR6VWZocXhPZXBmM0NYQ01QZm5zMFZMQzNVb2NuMVk0OXdQZDkx0gHvAUFVX3lxTE02WUE5REpfakc3OTFoWm1lQmY1ZktfVGRaZkxxcGNYbjRaTGpCNzhGYjk1Slk1THduaEtCNFROUzUtMHlFeEhYUTNHYl9rVVZ6UUx6SzQ5N1FNb2hEbTB3N1J0aWloa2JibVFnYkEtSkVvcGVfSEVSMWlieGhBNVU5OFRRZnQwVno4MWJEVjJsSTEyWTZ3WGFVQkJ4MnBCV1lVN3V5ZU1sWXlob2pzUm1XYURzY3hkTTdqNFQ4a1BmcG8xcVlWSnJiMGN1MDJUak9EOXpTYkFqZldiSUJTMEZNT2FzeW0xZXhRMTFKZDRv?oc=5",
-      "source": "AAI news (Google News)",
-      "publishedAt": "2026-10-14",
-      "firstSeen": "2026-10-25T13:16:56+05:30",
-      "publisher": "Jagran Josh",
-      "kind": "admit-card",
-      "alsoIn": 1
-    },
-    {
-      "id": "7818ed0764eb6a52",
-      "examId": "appsc-group1-2026",
-      "title": "APPSC Group 2 Notification 2026: Check Eligibility and Important Dates",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTGFhUGR1WFpYZ2p4TmM2TG44aHR1MldVZlZLbnZHckE1dkE0QW1rVXgtQkREYTlnSkNTZzE2SDFUeFJPWGM4S1Q4X0JneTl3R2p2eWZ3SVZDR25DSWY5emEtUHpQTExwS1JlOFo1WTEtTlRPaWMxbkVWMTdIbUVsZ1pYZjZ0SDRLTnRFc0lzbFkzY0hncGpNNlRXajRtd3pEWElGVTA1dS1zVDlydEhuYTNSUHpPclVoSVZWbzhXLU9HUEd2N1B4U0oxTQ?oc=5",
-      "source": "APPSC news (Google News)",
-      "publishedAt": "2026-10-14",
-      "firstSeen": "2026-10-27T13:48:20+05:30",
-      "publisher": "Sakshi Education",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "eee5beec17c4f5f4",
-      "examId": "appsc-group1-2026",
-      "title": "APPSC AEE Recruitment 2026: Notification out for 503 vacancies; applications to open on November 2",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQkJVemhOQ3BUOGVyRWxsaHFsczRqSm5pREJIQ0pvWF93dy1tSm9fVWhGdGgtYldldWJTUzFtM3NZMHU0dzI4SnJHc29hVTN5cUlIUDFfTWFtS2dtRkJ3bFFFWi1uY0ZTcjMxWlZROTdGM05UbEMtZFpIdHEwaDFJc1E2dnVqVlIwc2dhYWxvdGpTcXlHNm83Vks3UEMtd9IBqwFBVV95cUxPbW10OHBWRndydW96akYtSV9YaFhlWTVqejQ3SldXWklwN2REOVc2MjI4bmpyWDhXV2FLM3ZnOFJQWjVGTGQwM1lGNFFwMFk2aTByVDNVZDNVUXZfUldDVG9uMnNyRi11bm1WcDFyai15emNkTDh1bl9RNTgtX3R4WlBSV09aZFA4QUZMVUVKeWcyUTNETDZWSnR1cEU3cXpxXzdkT1pvSmRjYWc?oc=5",
-      "source": "APPSC news (Google News)",
-      "publishedAt": "2026-10-14",
-      "firstSeen": "2026-11-04T15:15:32+05:30",
-      "publisher": "EdexLive",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "7f153b727995d0f8",
-      "examId": "appsc-group1-2026",
-      "title": "APPSC Group 2 Notification 2026 Out at psc.ap.gov.in: Apply Online from 10 November; Check Eligibility Here",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM3hRdE9ONGFoT2JHM2RhVktkanhFUEpHRUZ6SllPVm4yTjdHYms1Szl5aC00TUg1N1VYbXZSY3RKWnFCU2d3T2l2Rkc1TFlSRjRObmtYYWZqb1R4Z09EY013VWI2ZE05ekt2UGNaWmNncklmSWt0TWhUU3plcW9USGkxMEhpcWxkUFZsdUUxOGNJeUZXdFdxbDBMNXAzUW1HeWQ5RjNRckt0SGNCRzFZREFxSXhBTjlUeTRoWVQ3a0dreDhXR0Z5MWFkck1LVWhMY0NCNnhaR1LSAd8BQVVfeXFMUGxucm44bFZScEVJeG41cDI4OThybk5NeFFLRFAtRGNpREd5dkVzNllLTEFUakVWaW84QUd6dnppQmVIbkFXbVQ2Um1LdGFyckR5dHFQY1hwclR5MndfMVJmRFBJVzJENjR1OGZEei1ZdUc0RXN1RF9LUmg0emNyN01vNEtjZnFtN2M3SVY5Ry1vMmhkZWotUTFKc1lkVHVibVMzanpMczFwSjAzQ1l2dlRwblZ0Z3lvc3UwSG90NkdjSTVlSF9qQ1I4MXl1YWR0Si1jOUhoX3JZZWhiMUlvVQ?oc=5",
-      "source": "APPSC news (Google News)",
-      "publishedAt": "2026-10-14",
-      "firstSeen": "2026-11-26T16:54:23+05:30",
-      "publisher": "Jagran Josh",
-      "kind": "notification",
       "alsoIn": 1
     }
   ]

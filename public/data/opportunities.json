@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-12-13T22:05:38+05:30",
+  "discoveredAt": "2026-12-14T23:27:33+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,103 @@
     }
   ],
   "discovered": [
+    {
+      "id": "a6d6f12d3a1184dc",
+      "org": "HPCL Officers",
+      "post": "HPCL Officers - 116 Junior Executive, Assistant Manager and More - FreeJobAlert.Com",
+      "title": "HPCL Officers Recruitment 2026 Notification Out - Apply Online for 116 Junior Executive, Assistant Manager and More Posts - FreeJobAlert.Com",
+      "track": "marketing",
+      "sector": "psu",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeHJwcTNnQ1NuSjJkN1dFbWFMNWNhUXp2U3RvcTE5aER3UnhHV1ZRb1A4UFJBU0I0Zy12R2pCYzFyWWpTSnVBM0h2dE1UX05WTEhYODR6TEdTN0pOVExua0VwZ1V5OFhNYU5rZVo4MXBNbE5iX2pnNVQyRHNBbXgxWGJXdk9hR2hPVGc1YTd5emdkOFN4U1BYYTRKME83S0lyNE5udkVlZ1RNVm9rVm5PQmZEb21yUHVqSUcwZlpVVllYbnIzUTBpLVd5Y1JFQ0JLNzY5aA?oc=5",
+      "source": "News · management trainee MBA",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: marketing",
+        "psu"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-03",
+      "firstSeen": "2026-12-14T23:27:33+05:30",
+      "curated": false
+    },
+    {
+      "id": "43052fcda432f815",
+      "org": "UERC Consultant",
+      "post": "UERC Consultant – Apply Offline",
+      "title": "UERC Consultant Recruitment 2026 – Apply Offline",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/uerc-consultant-tariff-recruitment-2026-3090425",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: consultant"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-14",
+      "firstSeen": "2026-12-14T23:27:33+05:30",
+      "curated": false
+    },
+    {
+      "id": "562fbcff86ee3d7a",
+      "org": "GBU",
+      "post": "GBU Written Exam Date - Fire Cum Security Officer, Horticulture Inspector & Other List PDF",
+      "title": "GBU Written Exam Date 2026 Out - Fire Cum Security Officer, Horticulture Inspector & Other Posts List PDF",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/gbu-written-fire-security-officer-horticulture-inspector-cashier-exam-date-2026-3090393",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-14",
+      "firstSeen": "2026-12-14T23:27:33+05:30",
+      "curated": false
+    },
+    {
+      "id": "a2a9b279d3dc2c3d",
+      "org": "GSL",
+      "post": "GSL Consultant (R&D) – Apply Offline",
+      "title": "GSL Consultant (R&D) Recruitment 2026 – Apply Offline",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/gsl-consultant-r-d-recruitment-2026-3090388",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: consultant"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-14",
+      "firstSeen": "2026-12-14T23:27:33+05:30",
+      "curated": false
+    },
     {
       "id": "001d5023a85ecc64",
       "org": "IIT Gandhinagar",
@@ -11227,102 +11324,6 @@
       "publishedAt": "2026-10-16",
       "firstSeen": "2026-10-16T13:00:51+05:30",
       "curated": false
-    },
-    {
-      "id": "7fefb6e6c9c2eb18",
-      "org": "ANIIDCO Consultant",
-      "post": "ANIIDCO Consultant",
-      "title": "ANIIDCO Consultant Recruitment 2026 – Apply Online",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/aniidco-consultant-recruitment-2026-apply-online-3074096",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: consultant"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-16",
-      "firstSeen": "2026-10-16T13:00:51+05:30",
-      "curated": false
-    },
-    {
-      "id": "82e86bfc4cad77da",
-      "org": "HPSC Food Safety Officer FSO",
-      "post": "HPSC Food Safety Officer FSO - 45",
-      "title": "HPSC Food Safety Officer FSO Recruitment 2026 Notification Out - Apply Online for 45 Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/hpsc-fso-recruitment-2026-apply-online-for-45-food-safety-officer-posts-3068315",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-15",
-      "firstSeen": "2026-10-15T12:02:07+05:30",
-      "curated": false
-    },
-    {
-      "id": "1f2e083c1eab735d",
-      "org": "Bihar BTSC FSO",
-      "post": "Bihar BTSC FSO - 105 Food Safety Officer",
-      "title": "Bihar BTSC FSO Recruitment 2026 Notification Out - Apply Online for 105 Food Safety Officer Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/btsc-food-safety-officer-recruitment-2026-3073684",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-15",
-      "firstSeen": "2026-10-15T12:02:07+05:30",
-      "curated": false
-    },
-    {
-      "id": "822927495699d706",
-      "org": "Assam Rifles Technical And Tradesman",
-      "post": "Assam Rifles Technical And Tradesman - 354 Warrant Officer, Rifleman and Other",
-      "title": "Assam Rifles Technical And Tradesman Recruitment 2026 - Apply Online 354 Warrant Officer, Rifleman and Other Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/assam-riffles-technical-and-tradesman-recruitment-rally-notification-2026-3068597",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-15",
-      "firstSeen": "2026-10-15T12:02:07+05:30",
-      "curated": false
     }
   ],
   "discoverBaseline": false,
@@ -11473,56 +11474,7 @@
       "summary": "Truva - Valuation Analyst 0 - 3 yrs 16-18 LPA Mumbai/Bangalore Posted 1 day ago Valuation Data Analytics Market Research + 1 Posted 1 day ago",
       "id": "portal-bff8fde38b29",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-13T22:05:42+05:30"
-    },
-    {
-      "org": "2070 Health",
-      "post": "Marketing Associate",
-      "title": "Marketing Associate",
-      "sector": "private",
-      "track": "private",
-      "eligibility": "Fresher OK — the listing says entry level",
-      "experienceText": "entry level",
-      "experienceMinYears": 0.0,
-      "experienceSource": "listing",
-      "experienceNote": "Fresher OK — the listing says entry level",
-      "checkedVia": "page",
-      "pay": "₹12–24 LPA",
-      "payLakh": 12.0,
-      "payMinLakh": 12.0,
-      "payMaxLakh": 24.0,
-      "payStated": true,
-      "trust": "unverified",
-      "trustWhy": null,
-      "website": null,
-      "checked": true,
-      "locations": [
-        "Delhi",
-        "India"
-      ],
-      "link": "https://in.linkedin.com/jobs/view/marketing-associate-at-2070-health-4489909326",
-      "source": "LinkedIn",
-      "sourceType": "portal",
-      "fit": 75,
-      "fitWhy": [
-        "role: marketing",
-        "private",
-        "pay ₹12–24 LPA",
-        "employer not in the known list",
-        "fresher OK",
-        "listing opened and checked"
-      ],
-      "status": "open",
-      "postedAt": "2026-11-11",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "curated": false,
-      "kind": "portal",
-      "summary": "*Please note this role is not for 2070 Health* About BeatO BeatO is a digital health company in India focused on diabetes care and GLP-1 weight loss. It combines smart devices (glucometers, CGM, BP monitors, smart scales), doctor-led care programs, diet coaching, and a curated range of health foods, supplements, and",
-      "id": "portal-61eabdf9c2e9",
-      "firstSeen": "2026-11-13T15:26:20+05:30",
-      "lastSeen": "2026-11-16T15:37:54+05:30"
+      "lastSeen": "2026-12-14T23:27:38+05:30"
     },
     {
       "org": "Sanjay Saraf Educational Institute Pvt Ltd (SSEI)",
@@ -11718,6 +11670,55 @@
       "lastSeen": "2026-12-12T22:46:54+05:30"
     },
     {
+      "org": "acer biomedicals llp",
+      "post": "Management Trainee Females only",
+      "title": "Management Trainee Females only",
+      "sector": "private",
+      "track": "private",
+      "eligibility": "Fresher programme by its title — years of experience not stated in the listing",
+      "experienceText": "not stated",
+      "experienceMinYears": 0.0,
+      "experienceSource": "title",
+      "experienceNote": "Fresher programme by its title — years of experience not stated in the listing",
+      "checkedVia": null,
+      "pay": null,
+      "payLakh": null,
+      "payMinLakh": null,
+      "payMaxLakh": null,
+      "payStated": false,
+      "trust": "verified",
+      "trustWhy": "acer",
+      "website": null,
+      "checked": false,
+      "locations": [
+        "Dadri",
+        "India"
+      ],
+      "link": "https://www.foundit.in/job/management-trainee-females-only-acer-biomedicals-llp-dadri-india-70269786",
+      "source": "Foundit",
+      "sourceType": "portal",
+      "fit": 60,
+      "fitWhy": [
+        "role: management trainee",
+        "MBA eligible",
+        "private",
+        "pay not listed",
+        "verified employer",
+        "fresher programme by title"
+      ],
+      "status": "open",
+      "postedAt": "2026-12-13",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "curated": false,
+      "kind": "portal",
+      "summary": null,
+      "id": "portal-5ea5f57bc265",
+      "firstSeen": "2026-12-14T23:27:38+05:30",
+      "lastSeen": "2026-12-14T23:27:38+05:30"
+    },
+    {
       "org": "nuvama group",
       "post": "Management Trainee - Trade Surveillance",
       "title": "Management Trainee - Trade Surveillance",
@@ -11764,7 +11765,7 @@
       "summary": null,
       "id": "portal-e133ac919231",
       "firstSeen": "2026-12-10T22:50:00+05:30",
-      "lastSeen": "2026-12-13T22:05:42+05:30"
+      "lastSeen": "2026-12-14T23:27:38+05:30"
     },
     {
       "org": "The Indian Hotels Company Limited (IHCL)",
@@ -12010,7 +12011,7 @@
       "summary": null,
       "id": "portal-00663d6a5184",
       "firstSeen": "2026-12-05T16:37:49+05:30",
-      "lastSeen": "2026-12-13T22:05:42+05:30"
+      "lastSeen": "2026-12-14T23:27:38+05:30"
     },
     {
       "org": "Cushman & Wakefield",
@@ -12060,7 +12061,7 @@
       "summary": null,
       "id": "portal-ec7a817dd7ae",
       "firstSeen": "2026-12-04T09:03:22+05:30",
-      "lastSeen": "2026-12-13T22:05:42+05:30"
+      "lastSeen": "2026-12-14T23:27:38+05:30"
     },
     {
       "org": "Genpact",
@@ -12159,7 +12160,7 @@
       "summary": "NLC India Limited is hiring for the role of Graduate Executive Trainee (GET)! Responsibilities of the Candidate: Undergo one year of training as a Graduate Executive Trainee. Work in assigned areas such as Thermal Power Stations, Mines and Allied Services, Renewable Energy Projects and Planning, or Services and",
       "id": "portal-ba2de918d571",
       "firstSeen": "2026-11-30T17:42:03+05:30",
-      "lastSeen": "2026-12-13T22:05:42+05:30"
+      "lastSeen": "2026-12-14T23:27:38+05:30"
     },
     {
       "org": "Aditya Birla Capital",
@@ -12205,7 +12206,7 @@
       "summary": null,
       "id": "portal-69c99a0a7d81",
       "firstSeen": "2026-11-30T17:42:03+05:30",
-      "lastSeen": "2026-12-13T22:05:42+05:30"
+      "lastSeen": "2026-12-14T23:27:38+05:30"
     },
     {
       "org": "nuvama group",
@@ -12349,7 +12350,7 @@
       "summary": null,
       "id": "portal-ae94c68590cf",
       "firstSeen": "2026-11-28T16:19:59+05:30",
-      "lastSeen": "2026-12-13T22:05:42+05:30"
+      "lastSeen": "2026-12-14T23:27:38+05:30"
     },
     {
       "org": "DP World",
@@ -12398,7 +12399,7 @@
       "summary": null,
       "id": "portal-084617f13573",
       "firstSeen": "2026-11-26T16:56:39+05:30",
-      "lastSeen": "2026-12-08T19:09:39+05:30"
+      "lastSeen": "2026-12-14T23:27:38+05:30"
     },
     {
       "org": "The Muthoot Group",
@@ -12696,7 +12697,7 @@
       "summary": null,
       "id": "portal-03de661452ed",
       "firstSeen": "2026-11-18T16:10:03+05:30",
-      "lastSeen": "2026-12-07T17:30:47+05:30"
+      "lastSeen": "2026-12-14T23:27:38+05:30"
     },
     {
       "org": "dentsu",
@@ -12895,7 +12896,7 @@
       "lastSeen": "2026-11-18T16:10:03+05:30"
     }
   ],
-  "portalAt": "2026-12-13T22:05:42+05:30",
+  "portalAt": "2026-12-14T23:27:38+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -12931,32 +12932,32 @@
     {
       "name": "Foundit",
       "ok": true,
-      "fetched": 328,
+      "fetched": 325,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 328
+      "scanned": 325
     },
     {
       "name": "Unstop",
       "ok": true,
-      "fetched": 345,
+      "fetched": 352,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 345
+      "scanned": 352
     },
     {
       "name": "LinkedIn",
       "ok": true,
-      "fetched": 100,
-      "errors": 0,
-      "error": null,
-      "state": "ok",
-      "reason": null,
-      "scanned": 100
+      "fetched": 30,
+      "errors": 7,
+      "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
+      "state": "partial",
+      "reason": "some queries failed",
+      "scanned": 30
     },
     {
       "name": "Internshala",
@@ -12982,7 +12983,7 @@
       "name": "TimesJobs",
       "ok": false,
       "fetched": 0,
-      "errors": 3,
+      "errors": 6,
       "error": "blocked (listing loads client-side)",
       "state": "blocked",
       "reason": "listing loads client-sid",
