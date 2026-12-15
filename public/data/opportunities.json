@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-12-14T23:27:33+05:30",
+  "discoveredAt": "2026-12-16T03:33:51+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,127 @@
     }
   ],
   "discovered": [
+    {
+      "id": "7538496b1cfcd415",
+      "org": "TGPSC",
+      "post": "TGPSC Certificate Verification : 54 Candidates Shortlisted Deputy EO & Gazetted HM - Sakshi Education",
+      "title": "TGPSC Certificate Verification 2026: 54 Candidates Shortlisted for Deputy EO & Gazetted HM Posts - Sakshi Education",
+      "track": "state",
+      "sector": "state",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZU90c1dlbFpHR0lLZ1ZtaEJiX1NPNGxoV1gtN3kxSWphY01VLXZSSWo3Zk1VZHFIM1p0bnBBcXVwZTJnMktwc3cyUVN6b0k4V3ZpWXM1T3NkWnpUalVNSmtwSkkxSC1fQ3h1Z0pZTzVkc2VhTHVxQWU1eXJTY0ZFVnZxUm9ORXo3UXlvX0k4NkdWWlg5V09SakxveG4ydkItbk9hWFV4b1BGbGYtYll1M3d2ZWxsMnFZOG1ZbXY1RjV5a1dBaTBUNzB3djduTmlmakZRODZ5RlQ0S1hhSWY4UHpqNA?oc=5",
+      "source": "News · TSPSC",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: gazetted",
+        "state"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-15",
+      "firstSeen": "2026-12-16T03:33:51+05:30",
+      "curated": false
+    },
+    {
+      "id": "86fffdb92cb464b5",
+      "org": "NCST Research Officer",
+      "post": "NCST Research Officer – Apply Offline",
+      "title": "NCST Research Officer Recruitment 2026 – Apply Offline",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/ncst-research-officer-recruitment-2026-3090838",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-15",
+      "firstSeen": "2026-12-16T03:33:51+05:30",
+      "curated": false
+    },
+    {
+      "id": "fd99bc6abb50e1b1",
+      "org": "Tahsildar Office Korchi Revenue Servant",
+      "post": "Tahsildar Office Korchi Revenue Servant – Apply Offline 8",
+      "title": "Tahsildar Office Korchi Revenue Servant Recruitment 2026 – Apply Offline for 8 Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/tahsildar-office-korchi-revenue-servant-kotwal-recruitment-2026-3090836",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: tahsildar"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-15",
+      "firstSeen": "2026-12-16T03:33:51+05:30",
+      "curated": false
+    },
+    {
+      "id": "b1b0479d7128b361",
+      "org": "Tahsildar Deoni Mahasul Sevak",
+      "post": "Tahsildar Deoni Mahasul Sevak – Apply Offline 7",
+      "title": "Tahsildar Deoni Mahasul Sevak Recruitment 2026 – Apply Offline for 7 Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/tahsildar-deoni-mahasul-sevak-kotwal-recruitment-2026-3090758",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: tahsildar"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-15",
+      "firstSeen": "2026-12-16T03:33:51+05:30",
+      "curated": false
+    },
+    {
+      "id": "a59b9e48ab96bbce",
+      "org": "DVC Medical Officer",
+      "post": "DVC Medical Officer – 16",
+      "title": "DVC Medical Officer Recruitment 2026 – Apply Online for 16 Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/dvc-medical-officer-recruitment-2026-3090812",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-15",
+      "firstSeen": "2026-12-16T03:33:51+05:30",
+      "curated": false
+    },
     {
       "id": "a6d6f12d3a1184dc",
       "org": "HPCL Officers",
@@ -11201,129 +11322,6 @@
       "publishedAt": "2026-10-17",
       "firstSeen": "2026-10-17T12:41:37+05:30",
       "curated": false
-    },
-    {
-      "id": "00557b54ed82fc50",
-      "org": "BMHRC Group B & C",
-      "post": "BMHRC Group B & C - 66 Engineer, Officer and More",
-      "title": "BMHRC Group B & C Recruitment 2026 Notification Out - Apply Online for 66 Engineer, Officer and More Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/bmhrc-group-b-and-c-recruitment-2026-apply-online-for-66-engineer-officer-and-more-posts-3068127",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-17",
-      "firstSeen": "2026-10-17T12:41:37+05:30",
-      "curated": false
-    },
-    {
-      "id": "c67fa09c6e8ffca6",
-      "org": "KVIC",
-      "post": "KVIC – Apply Offline Technical Expert, Marketing Expert and More",
-      "title": "KVIC Recruitment 2026 – Apply Offline for Technical Expert, Marketing Expert and More Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/kvic-recruitment-2026-apply-offline-for-technical-expert-marketing-expert-and-more-posts-3074270",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: marketing"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-16",
-      "firstSeen": "2026-10-17T12:41:37+05:30",
-      "curated": false
-    },
-    {
-      "id": "55efe5daf8ba36e0",
-      "org": "NABARD",
-      "post": "NABARD Grade A Soon, Exam Date, Eligibility and Application Form - Adda247",
-      "title": "NABARD Grade A 2026 Notification Soon, Exam Date, Eligibility and Application Form - Adda247",
-      "track": "general",
-      "sector": "regulator",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HU0NzS0RJX2tlNzRld3puZ0hMZ2xEdnFUQUFOSVUwTkNISVJVV3RsQ0Z0cTNiQ1BvNmRGNnF5YjYwM2Y2bjRPY05DaW9mcWdFaWZDS3djY0lGOXlYSWY0aGtlYUZiM3NR?oc=5",
-      "source": "News · grade A regulator",
-      "sourceType": "news",
-      "fit": 55,
-      "fitWhy": [
-        "role: grade a",
-        "regulator"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-13",
-      "firstSeen": "2026-10-16T13:00:51+05:30",
-      "curated": false
-    },
-    {
-      "id": "882b443ab3b4270c",
-      "org": "SEBI Grade A",
-      "post": "SEBI Grade A : Eligibility rules changed, check who can apply - Education Times",
-      "title": "SEBI Grade A recruitment 2026: Eligibility rules changed, check who can apply - Education Times",
-      "track": "general",
-      "sector": "regulator",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNHk2OGdHbEcwZVdIZnF5b2pudWZHcXRoVU9GS0loLVpsamJyMTRZWlhteG5ySnd1bE11dTFOMmh0N1FURnNwbjZfYTJnVVNHZDI1Ty1lZXZ6eUJ3anZ4d3o2a1d6RVJYTnpBU1ZxcDZmV0ZSOHhIQ3hlQXFoYU5LWl91T2p4MWNBVFh5YUp2cF9rUFNvUmVsVmtOZndKZ3FKTFBZMzI2UVRJbFVpMW54MVBQWi1jSW5iWDR2MkhiSlNsY0lfVXdrNlpjbmhmNUJOd3hJ?oc=5",
-      "source": "News · grade A regulator",
-      "sourceType": "news",
-      "fit": 55,
-      "fitWhy": [
-        "role: grade a",
-        "regulator"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-15",
-      "firstSeen": "2026-10-16T13:00:51+05:30",
-      "curated": false
-    },
-    {
-      "id": "f9e9e81210bbb001",
-      "org": "ONGC Assam Asset",
-      "post": "ONGC Assam Asset – 20 Associate Consultant, Junior Consultant",
-      "title": "ONGC Assam Asset Recruitment 2026 – Apply Online for 20 Associate Consultant, Junior Consultant Posts",
-      "track": "general",
-      "sector": "psu",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/ongc-recruitment-2026-apply-online-for-20-associate-consultant-junior-consultant-posts-3074111",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 55,
-      "fitWhy": [
-        "role: consultant",
-        "psu"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-16",
-      "firstSeen": "2026-10-16T13:00:51+05:30",
-      "curated": false
     }
   ],
   "discoverBaseline": false,
@@ -11474,7 +11472,7 @@
       "summary": "Truva - Valuation Analyst 0 - 3 yrs 16-18 LPA Mumbai/Bangalore Posted 1 day ago Valuation Data Analytics Market Research + 1 Posted 1 day ago",
       "id": "portal-bff8fde38b29",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-14T23:27:38+05:30"
+      "lastSeen": "2026-12-16T03:33:55+05:30"
     },
     {
       "org": "Sanjay Saraf Educational Institute Pvt Ltd (SSEI)",
@@ -11716,7 +11714,7 @@
       "summary": null,
       "id": "portal-5ea5f57bc265",
       "firstSeen": "2026-12-14T23:27:38+05:30",
-      "lastSeen": "2026-12-14T23:27:38+05:30"
+      "lastSeen": "2026-12-16T03:33:55+05:30"
     },
     {
       "org": "nuvama group",
@@ -11765,7 +11763,7 @@
       "summary": null,
       "id": "portal-e133ac919231",
       "firstSeen": "2026-12-10T22:50:00+05:30",
-      "lastSeen": "2026-12-14T23:27:38+05:30"
+      "lastSeen": "2026-12-16T03:33:55+05:30"
     },
     {
       "org": "The Indian Hotels Company Limited (IHCL)",
@@ -12061,7 +12059,7 @@
       "summary": null,
       "id": "portal-ec7a817dd7ae",
       "firstSeen": "2026-12-04T09:03:22+05:30",
-      "lastSeen": "2026-12-14T23:27:38+05:30"
+      "lastSeen": "2026-12-16T03:33:55+05:30"
     },
     {
       "org": "Genpact",
@@ -12160,7 +12158,7 @@
       "summary": "NLC India Limited is hiring for the role of Graduate Executive Trainee (GET)! Responsibilities of the Candidate: Undergo one year of training as a Graduate Executive Trainee. Work in assigned areas such as Thermal Power Stations, Mines and Allied Services, Renewable Energy Projects and Planning, or Services and",
       "id": "portal-ba2de918d571",
       "firstSeen": "2026-11-30T17:42:03+05:30",
-      "lastSeen": "2026-12-14T23:27:38+05:30"
+      "lastSeen": "2026-12-16T03:33:55+05:30"
     },
     {
       "org": "Aditya Birla Capital",
@@ -12206,7 +12204,7 @@
       "summary": null,
       "id": "portal-69c99a0a7d81",
       "firstSeen": "2026-11-30T17:42:03+05:30",
-      "lastSeen": "2026-12-14T23:27:38+05:30"
+      "lastSeen": "2026-12-16T03:33:55+05:30"
     },
     {
       "org": "nuvama group",
@@ -12350,7 +12348,7 @@
       "summary": null,
       "id": "portal-ae94c68590cf",
       "firstSeen": "2026-11-28T16:19:59+05:30",
-      "lastSeen": "2026-12-14T23:27:38+05:30"
+      "lastSeen": "2026-12-16T03:33:55+05:30"
     },
     {
       "org": "DP World",
@@ -12399,7 +12397,7 @@
       "summary": null,
       "id": "portal-084617f13573",
       "firstSeen": "2026-11-26T16:56:39+05:30",
-      "lastSeen": "2026-12-14T23:27:38+05:30"
+      "lastSeen": "2026-12-16T03:33:55+05:30"
     },
     {
       "org": "The Muthoot Group",
@@ -12697,7 +12695,7 @@
       "summary": null,
       "id": "portal-03de661452ed",
       "firstSeen": "2026-11-18T16:10:03+05:30",
-      "lastSeen": "2026-12-14T23:27:38+05:30"
+      "lastSeen": "2026-12-16T03:33:55+05:30"
     },
     {
       "org": "dentsu",
@@ -12746,157 +12744,9 @@
       "id": "portal-e8337acd1772",
       "firstSeen": "2026-11-17T16:34:08+05:30",
       "lastSeen": "2026-11-18T16:10:03+05:30"
-    },
-    {
-      "org": "beforest lifestyle solutions",
-      "post": "Business Operations & Management Trainee",
-      "title": "Business Operations & Management Trainee",
-      "sector": "private",
-      "track": "private",
-      "eligibility": "Fresher OK — the listing says 0-2 years",
-      "experienceText": "0-2 years",
-      "experienceMinYears": 0.0,
-      "experienceSource": "listing",
-      "experienceNote": "Fresher OK — the listing says 0-2 years",
-      "checkedVia": null,
-      "pay": null,
-      "payLakh": null,
-      "payMinLakh": null,
-      "payMaxLakh": null,
-      "payStated": false,
-      "trust": "verified",
-      "trustWhy": "lifestyle",
-      "website": null,
-      "checked": false,
-      "locations": [
-        "Hyderabad",
-        "India"
-      ],
-      "link": "https://www.foundit.in/job/business-operations-management-trainee-beforest-lifestyle-solutions-hyderabad-secunderabad-telangana-india-69810727",
-      "source": "Foundit",
-      "sourceType": "portal",
-      "fit": 80,
-      "fitWhy": [
-        "role: management trainee",
-        "MBA eligible",
-        "private",
-        "South / all-India",
-        "pay not listed",
-        "verified employer",
-        "fresher OK"
-      ],
-      "status": "open",
-      "postedAt": "2026-11-14",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "curated": false,
-      "kind": "portal",
-      "summary": null,
-      "id": "portal-7e29a8f427a8",
-      "firstSeen": "2026-11-15T15:20:32+05:30",
-      "lastSeen": "2026-12-08T19:09:39+05:30"
-    },
-    {
-      "org": "Wipro Limited",
-      "post": "Management Trainee",
-      "title": "Management Trainee",
-      "sector": "private",
-      "track": "private",
-      "eligibility": "Fresher programme by its title — years of experience not stated in the listing",
-      "experienceText": "not stated",
-      "experienceMinYears": 0.0,
-      "experienceSource": "title",
-      "experienceNote": "Fresher programme by its title — years of experience not stated in the listing",
-      "checkedVia": null,
-      "pay": null,
-      "payLakh": null,
-      "payMinLakh": null,
-      "payMaxLakh": null,
-      "payStated": false,
-      "trust": "verified",
-      "trustWhy": "wipro",
-      "website": null,
-      "checked": false,
-      "locations": [
-        "Bangalore"
-      ],
-      "link": "https://unstop.com/jobs/management-trainee-wipro-limited-1805056",
-      "source": "Unstop",
-      "sourceType": "portal",
-      "fit": 70,
-      "fitWhy": [
-        "role: management trainee",
-        "MBA eligible",
-        "private",
-        "South / all-India",
-        "pay not listed",
-        "verified employer",
-        "fresher programme by title"
-      ],
-      "status": "closed",
-      "postedAt": null,
-      "applyCloses": "2026-11-25",
-      "examDate": null,
-      "examDateType": "tba",
-      "curated": false,
-      "kind": "portal",
-      "summary": "Wipro is hiring for the role of Management Trainee! Responsibilities of the Candidate: Hands on experience with asset servicing, processing principal activities like Drawdown, Paydown, Interest In Geneva Reconcile cash and positions across all funds on daily basis using DUCO platform Reviewing upcoming activities",
-      "id": "portal-00427cf59f1a",
-      "firstSeen": "2026-11-15T15:20:32+05:30",
-      "lastSeen": "2026-11-24T18:23:51+05:30"
-    },
-    {
-      "org": "parle global technologies pvt. ltd.",
-      "post": "Management Trainee Human Resources",
-      "title": "Management Trainee Human Resources",
-      "sector": "private",
-      "track": "private",
-      "eligibility": "Fresher OK — the listing says 0-1 years",
-      "experienceText": "0-1 years",
-      "experienceMinYears": 0.0,
-      "experienceSource": "listing",
-      "experienceNote": "Fresher OK — the listing says 0-1 years",
-      "checkedVia": null,
-      "pay": null,
-      "payLakh": null,
-      "payMinLakh": null,
-      "payMaxLakh": null,
-      "payStated": false,
-      "trust": "verified",
-      "trustWhy": "parle",
-      "website": null,
-      "checked": false,
-      "locations": [
-        "Sanand",
-        "India"
-      ],
-      "link": "https://www.foundit.in/job/management-trainee-human-resources-parle-global-technologies-pvt-ltd-sanand-india-69803425",
-      "source": "Foundit",
-      "sourceType": "portal",
-      "fit": 70,
-      "fitWhy": [
-        "role: management trainee",
-        "MBA eligible",
-        "private",
-        "pay not listed",
-        "verified employer",
-        "fresher OK"
-      ],
-      "status": "open",
-      "postedAt": "2026-11-13",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "curated": false,
-      "kind": "portal",
-      "summary": null,
-      "id": "portal-048892f30251",
-      "firstSeen": "2026-11-14T14:50:51+05:30",
-      "lastSeen": "2026-11-18T16:10:03+05:30"
     }
   ],
-  "portalAt": "2026-12-14T23:27:38+05:30",
+  "portalAt": "2026-12-16T03:33:55+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -12923,7 +12773,7 @@
       "name": "Naukri",
       "ok": false,
       "fetched": 0,
-      "errors": 8,
+      "errors": 7,
       "error": "blocked (recaptcha) — 406 Client Error: Not Acceptable for url: https://www.naukri",
       "state": "blocked",
       "reason": "recaptcha",
@@ -12932,12 +12782,12 @@
     {
       "name": "Foundit",
       "ok": true,
-      "fetched": 325,
+      "fetched": 313,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 325
+      "scanned": 313
     },
     {
       "name": "Unstop",
@@ -12952,12 +12802,12 @@
     {
       "name": "LinkedIn",
       "ok": true,
-      "fetched": 30,
-      "errors": 7,
-      "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
-      "state": "partial",
-      "reason": "some queries failed",
-      "scanned": 30
+      "fetched": 100,
+      "errors": 0,
+      "error": null,
+      "state": "ok",
+      "reason": null,
+      "scanned": 100
     },
     {
       "name": "Internshala",
@@ -12983,7 +12833,7 @@
       "name": "TimesJobs",
       "ok": false,
       "fetched": 0,
-      "errors": 6,
+      "errors": 2,
       "error": "blocked (listing loads client-side)",
       "state": "blocked",
       "reason": "listing loads client-sid",
