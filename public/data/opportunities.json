@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-12-16T03:33:51+05:30",
+  "discoveredAt": "2026-12-16T19:13:41+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,127 @@
     }
   ],
   "discovered": [
+    {
+      "id": "d356449044d95c60",
+      "org": "NABARD",
+      "post": "NABARD Grade A Soon, 80+ , Exam Date, Eligibility - Career Power",
+      "title": "NABARD Grade A 2026 Notification Soon, 80+ Vacancies, Exam Date, Eligibility - Career Power",
+      "track": "general",
+      "sector": "regulator",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBldUt0YUJUNlRLRVJSanhWc3l1alljeHFOQjhTUUZOQjlpODZUd2NjOVpIWGk5VmFtX2s1QjVoZGs2RU5JaTdWZTZwdkJsc3pjaHBmTjVkVHJGUQ?oc=5",
+      "source": "News · grade A regulator",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: grade a",
+        "regulator"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-12",
+      "firstSeen": "2026-12-16T19:13:41+05:30",
+      "curated": false
+    },
+    {
+      "id": "acd676c7458b0f84",
+      "org": "APSRTC Medical Officer",
+      "post": "APSRTC Medical Officer – Apply Offline 7",
+      "title": "APSRTC Medical Officer Recruitment 2026 – Apply Offline for 7 Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/apsrtc-medical-officer-general-recruitment-2026-3091199",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-16",
+      "firstSeen": "2026-12-16T19:13:41+05:30",
+      "curated": false
+    },
+    {
+      "id": "b8e04615f16474d2",
+      "org": "Tahsildar Office Dapoli Revenue Servant",
+      "post": "Tahsildar Office Dapoli Revenue Servant – Apply Offline 11",
+      "title": "Tahsildar Office Dapoli Revenue Servant Recruitment 2026 – Apply Offline for 11 Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/tahsildar-office-dapoli-revenue-servant-kotwal-recruitment-2026-3091183",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: tahsildar"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-16",
+      "firstSeen": "2026-12-16T19:13:41+05:30",
+      "curated": false
+    },
+    {
+      "id": "44c9186d39bedcb9",
+      "org": "Tahsildar Office Khed Revenue Servant",
+      "post": "Tahsildar Office Khed Revenue Servant – Apply Offline",
+      "title": "Tahsildar Office Khed Revenue Servant Recruitment 2026 – Apply Offline",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/tahsildar-office-khed-revenue-servant-kotwal-recruitment-2026-3091181",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: tahsildar"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-16",
+      "firstSeen": "2026-12-16T19:13:41+05:30",
+      "curated": false
+    },
+    {
+      "id": "0e10601fc72ad7ef",
+      "org": "National",
+      "post": "National Ayush Mission, Beed – Apply Offline 3 Dietician, Ayush Medical Officer and More",
+      "title": "National Ayush Mission, Beed Recruitment 2026 – Apply Offline for 3 Dietician, Ayush Medical Officer and More Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/national-ayush-mission-beed-recruitment-2026-dietician-3091153",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-16",
+      "firstSeen": "2026-12-16T19:13:41+05:30",
+      "curated": false
+    },
     {
       "id": "7538496b1cfcd415",
       "org": "TGPSC",
@@ -11199,129 +11320,6 @@
       "publishedAt": "2026-10-17",
       "firstSeen": "2026-10-18T12:56:28+05:30",
       "curated": false
-    },
-    {
-      "id": "5cc8275289657fe7",
-      "org": "UIIC",
-      "post": "UIIC AO Exam Date 225 Generalists & Hindi Officers - Bankersadda",
-      "title": "UIIC AO Exam Date 2026 Out for 225 Generalists & Hindi Officers Posts - Bankersadda",
-      "track": "general",
-      "sector": "insurance",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84Q1ZSaEZucVN4a01pbXM0R3hQWlN1Rl8wSTJvbGp1cmE2SEp2alZnaWVMbEp0bTZaLUR5NmJMbTI5Uzh1Ukp1Q1dNOTBFdzJ0dnBOTnlOblNHSVVFQl90QWFrYw?oc=5",
-      "source": "News · administrative officer",
-      "sourceType": "news",
-      "fit": 55,
-      "fitWhy": [
-        "role: officer",
-        "insurance"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-09",
-      "firstSeen": "2026-10-17T12:41:37+05:30",
-      "curated": false
-    },
-    {
-      "id": "9c46e7037d5d93fd",
-      "org": "APPSC District Probation Officer",
-      "post": "APPSC District Probation Officer 15 IPO , Starts - Adda247",
-      "title": "APPSC District Probation Officer Notification 2026 Out For 15 IPO Posts, Apply Online Starts - Adda247",
-      "track": "state",
-      "sector": "state",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUVhLOFVKdzFxX3BsTjRmM3VQT01hT3NvTjltTkNaNXFrVW80NXlMNnpMRTQtTk1WNTh5OHpRQjRhUGVZOXBGbGZKcGpXa0JUbWt5WGFDYmxBUXdXblVNc1I5bmVKNzVnMDRubWQtNW1ic01Ja0l1NFg0dWxnczd2QWJwbW4zOVNzei16Q1lHTWt6RDJXSjFkNTdXM1A?oc=5",
-      "source": "News · APPSC",
-      "sourceType": "news",
-      "fit": 55,
-      "fitWhy": [
-        "role: officer",
-        "state"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-16",
-      "firstSeen": "2026-10-17T12:41:37+05:30",
-      "curated": false
-    },
-    {
-      "id": "ce4eb0188d531e7b",
-      "org": "Lucknow University",
-      "post": "Lucknow University – 24 Research Assistant, Young Professional",
-      "title": "Lucknow University Recruitment 2026 – Apply Online for 24 Research Assistant, Young Professional Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/lucknow-university-recruitment-2026-apply-online-for-24-research-assistant-young-professional-posts-3074308",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: young professional"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-17",
-      "firstSeen": "2026-10-17T12:41:37+05:30",
-      "curated": false
-    },
-    {
-      "id": "c2fd29e39957cfb7",
-      "org": "ICAR CIRCOT Young Professional",
-      "post": "ICAR CIRCOT Young Professional – 20",
-      "title": "ICAR CIRCOT Young Professional Recruitment 2026 – Apply Online for 20 Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/icar-circot-young-professional-recruitment-2026-apply-online-for-20-posts-3074303",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: young professional"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-17",
-      "firstSeen": "2026-10-17T12:41:37+05:30",
-      "curated": false
-    },
-    {
-      "id": "f227afb957e8d76f",
-      "org": "South Indian Bank Junior Officer",
-      "post": "South Indian Bank Junior Officer – Operations",
-      "title": "South Indian Bank Junior Officer Recruitment 2026 Notification Out – Apply Online for Operations Posts",
-      "track": "general",
-      "sector": "bank",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/south-indian-bank-junior-officer-recruitment-2026-3074295",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 55,
-      "fitWhy": [
-        "role: officer",
-        "bank"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-17",
-      "firstSeen": "2026-10-17T12:41:37+05:30",
-      "curated": false
     }
   ],
   "discoverBaseline": false,
@@ -11472,7 +11470,7 @@
       "summary": "Truva - Valuation Analyst 0 - 3 yrs 16-18 LPA Mumbai/Bangalore Posted 1 day ago Valuation Data Analytics Market Research + 1 Posted 1 day ago",
       "id": "portal-bff8fde38b29",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-16T03:33:55+05:30"
+      "lastSeen": "2026-12-16T19:13:47+05:30"
     },
     {
       "org": "Sanjay Saraf Educational Institute Pvt Ltd (SSEI)",
@@ -11714,7 +11712,7 @@
       "summary": null,
       "id": "portal-5ea5f57bc265",
       "firstSeen": "2026-12-14T23:27:38+05:30",
-      "lastSeen": "2026-12-16T03:33:55+05:30"
+      "lastSeen": "2026-12-16T19:13:47+05:30"
     },
     {
       "org": "nuvama group",
@@ -11763,7 +11761,7 @@
       "summary": null,
       "id": "portal-e133ac919231",
       "firstSeen": "2026-12-10T22:50:00+05:30",
-      "lastSeen": "2026-12-16T03:33:55+05:30"
+      "lastSeen": "2026-12-16T19:13:47+05:30"
     },
     {
       "org": "The Indian Hotels Company Limited (IHCL)",
@@ -12059,7 +12057,7 @@
       "summary": null,
       "id": "portal-ec7a817dd7ae",
       "firstSeen": "2026-12-04T09:03:22+05:30",
-      "lastSeen": "2026-12-16T03:33:55+05:30"
+      "lastSeen": "2026-12-16T19:13:47+05:30"
     },
     {
       "org": "Genpact",
@@ -12158,7 +12156,7 @@
       "summary": "NLC India Limited is hiring for the role of Graduate Executive Trainee (GET)! Responsibilities of the Candidate: Undergo one year of training as a Graduate Executive Trainee. Work in assigned areas such as Thermal Power Stations, Mines and Allied Services, Renewable Energy Projects and Planning, or Services and",
       "id": "portal-ba2de918d571",
       "firstSeen": "2026-11-30T17:42:03+05:30",
-      "lastSeen": "2026-12-16T03:33:55+05:30"
+      "lastSeen": "2026-12-16T19:13:47+05:30"
     },
     {
       "org": "Aditya Birla Capital",
@@ -12397,7 +12395,7 @@
       "summary": null,
       "id": "portal-084617f13573",
       "firstSeen": "2026-11-26T16:56:39+05:30",
-      "lastSeen": "2026-12-16T03:33:55+05:30"
+      "lastSeen": "2026-12-16T19:13:47+05:30"
     },
     {
       "org": "The Muthoot Group",
@@ -12746,7 +12744,7 @@
       "lastSeen": "2026-11-18T16:10:03+05:30"
     }
   ],
-  "portalAt": "2026-12-16T03:33:55+05:30",
+  "portalAt": "2026-12-16T19:13:47+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -12792,22 +12790,22 @@
     {
       "name": "Unstop",
       "ok": true,
-      "fetched": 352,
+      "fetched": 359,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 352
+      "scanned": 359
     },
     {
       "name": "LinkedIn",
       "ok": true,
-      "fetched": 100,
-      "errors": 0,
-      "error": null,
-      "state": "ok",
-      "reason": null,
-      "scanned": 100
+      "fetched": 40,
+      "errors": 6,
+      "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
+      "state": "partial",
+      "reason": "some queries failed",
+      "scanned": 40
     },
     {
       "name": "Internshala",

@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-16T03:31:52+05:30",
+  "updatedAt": "2026-12-16T19:11:43+05:30",
   "baseline": false,
   "updates": [
     {
-      "id": "0c049c5288a83106",
+      "id": "47b93a3159a70187",
       "examId": "pfrda-grade-a-2026",
       "title": "Recruitment of Grade A (Assistant...",
-      "url": "http://ibpsreg.ibps.in/pfrdajul26/oecla_nov26/login.php?appid=4e5b9d7c7360448fd110dbb610d4b684",
+      "url": "https://www.pfrda.org.in/en/web/pfrda/w/recruitment-of-grade-a-assistant-manager-2026-information-handout-for-phase-ii",
       "source": "PFRDA careers",
       "publishedAt": null,
-      "firstSeen": "2026-12-16T03:31:52+05:30",
+      "firstSeen": "2026-12-16T19:11:43+05:30",
       "kind": "other",
       "alsoIn": 3
     },
@@ -44,6 +44,42 @@
       "publishedAt": null,
       "firstSeen": "2026-12-16T03:31:52+05:30",
       "kind": "other",
+      "alsoIn": 1
+    },
+    {
+      "id": "b23cd07a800b4e4d",
+      "examId": "upsc-epfo-apfc-2026",
+      "title": "UPSC EPFO APFC Final Result 2026 OUT, Download Final Merit List PDF",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmSExJNXJjb01zbGpyV24tbXZQbGNsMjJDcUhBQy05RG84YVR3UFhVckZ1dnJpLXNYM0l0THpJM3pKbXZjSzVQRW5QelhKWm5BVU5yMDRhbk4yLU9QaU8zZjVWLTNiUkpDN3VEdnhB?oc=5",
+      "source": "UPSC EPFO news (Google News)",
+      "publishedAt": "2026-12-16",
+      "firstSeen": "2026-12-16T19:11:43+05:30",
+      "publisher": "PW",
+      "kind": "result",
+      "alsoIn": 1
+    },
+    {
+      "id": "3344cec7e7f483f4",
+      "examId": "upsc-epfo-apfc-2026",
+      "title": "UPSC EPFO Final Result 2026 OUT @upsc.gov.in, Download APFC Merit List PDF",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56WjVMcU0ybWttVko2eUJPRTFDd1JZdTY1ZjcxcnZXS2NWeEQ0a0dBVVNOMGxoWlVYOHYzTjJVSUxXak91M0JONmlwSlZneTQyb3NCeThDVmRsa0xGTFFkUHlhZW0yNEE?oc=5",
+      "source": "UPSC EPFO news (Google News)",
+      "publishedAt": "2026-12-16",
+      "firstSeen": "2026-12-16T19:11:43+05:30",
+      "publisher": "Bankersadda",
+      "kind": "result",
+      "alsoIn": 1
+    },
+    {
+      "id": "6efeda0ed8db64bc",
+      "examId": "appsc-group1-2026",
+      "title": "APPSC ATWO Exam Date 2026, Check Exam Schedule",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XbndhRWVmVVpJNW5wZkdSazFjbHpjYU9VQ0Q3SXo1SnFVZDNEZ0pubS1taFk0WjZBUGVOR0U3aW9rS0JtWmRvcXJpYm1ZcXhPV0hXTWcwMVJjVDFGS3BFYWt4Wm9UOGFfc2VZT2haaVZ5S05wZnFVVVZ6dy1QQQ?oc=5",
+      "source": "APPSC exam news (Google News)",
+      "publishedAt": "2026-12-16",
+      "firstSeen": "2026-12-16T19:11:43+05:30",
+      "publisher": "Adda247",
+      "kind": "exam-date",
       "alsoIn": 1
     },
     {
@@ -116,7 +152,7 @@
       "firstSeen": "2026-12-14T23:25:37+05:30",
       "publisher": "Hindustan Times",
       "kind": "admit-card",
-      "alsoIn": 2
+      "alsoIn": 3
     },
     {
       "id": "9eb0522259ce7ddd",
@@ -193,13 +229,49 @@
     {
       "id": "5f4586f997569c7c",
       "examId": "nicl-ao-2026",
-      "title": "NICL AO Admit Card 2026 (OUT): Download Mains Call Letter PDF at nationalinsurance.nic.co.in - Direct Link Here",
+      "title": "NICL AO Admit Card 2026 (OUT): Download Mains Call Letter PDF at nationalinsurance.nic.co.in",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNejk0VTYtajI5eGlGZURWdFFKQ0RZQmtOclpGZGlrdXp5cFNQR2NOZ1ZMSEx5QmY0c2xsSVhFYlVjWWVCMGFNUHphM014ZjZHelROVDRBU3JNb1JiaW52RWZXNk5ESDdPWGRmTTBYNnoxRU8yeWxkOFpEWmpGeWUyR181NU1WUGt5a1haT0Y1elB3R1c3TmZRY1B3SGFHMzk1ZFBscWRucnR2ZjNvMi1hQ1h2VzVIWHcyQ0tiTmVfMndVd2dERFhhSHh5Mm1HYjJmUEhYNk1yWGZlNE5Bd3dYNzczdGFuQjBR0gHvAUFVX3lxTFBYb0pTWEZ6ZjE5bHhYWFRRZEdYMFVRekxlb29LRTJ5WVlkYUZpVGFrTEdPS2FvRlhPZ3NUSXkzUkFaMmRBMTlBUzdCejJ3ME9hVVNqUDUtODVtdUlhejVjMXRoUVRQTnFOcklKb3BwNDY5MHRQYW5SQ3dBV0txVFBmWVVKNGJjS3ZWU1hUVUJsRmJhRHRCMU1TU3hwMjJET3d6cXNKOWQ4SVFWZE84aDlySUxyV0EtbnhHMS1rdGZVRHAwdWhYRXBvM0R5a2hqZ2lmbThaMjRoalQ4akFyMzNYamlTTUtlMjI0UHlTdV9N?oc=5",
       "source": "NICL news (Google News)",
       "publishedAt": "2026-12-14",
       "firstSeen": "2026-12-16T03:31:52+05:30",
       "publisher": "Jagran Josh",
       "kind": "admit-card",
+      "alsoIn": 1
+    },
+    {
+      "id": "43c4f501e0c65642",
+      "examId": "ssc-cgl-2026",
+      "title": "OSSC CGL Final Result 2026 Out For Group B & C Posts at ossc.gov.in, Download Merit List PDF",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYTnZQX3dWQ1MzQTRFMWdkb2pGb1cySnBTeFhDZm5zcEpzUXdKRFhNbHRPQk03ejZoaXV4U3VtNi03SXlFSlJIYjFmem9aSzlLWWFMMXNjTGNQcHpRcFQ3Q3pjMWhKbWRRbmc?oc=5",
+      "source": "SSC news (Google News)",
+      "publishedAt": "2026-12-14",
+      "firstSeen": "2026-12-16T19:11:43+05:30",
+      "publisher": "Adda247",
+      "kind": "result",
+      "alsoIn": 1
+    },
+    {
+      "id": "c4b8c2e65cd6bbc8",
+      "examId": "nicl-ao-2026",
+      "title": "NICL AO Mains Admit Card 2026 Out, Phase 2 Call Letter Download Link for 22 December Exam",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EVm1rNU9KX2x3cHQ1V3FoaDAxZHA0MDZSTUJacjR2QWdValFrRnN4TlEtb3BOWTRfa0l3cW1uSWgwakp2cXl0NlV4bnNTdkEyV2thRVRJVFJfNGJ4Q0xZ?oc=5",
+      "source": "NICL news (Google News)",
+      "publishedAt": "2026-12-14",
+      "firstSeen": "2026-12-16T19:11:43+05:30",
+      "publisher": "Career Power",
+      "kind": "admit-card",
+      "alsoIn": 1
+    },
+    {
+      "id": "60a503e29bbfb5f6",
+      "examId": "cwc-am-general-2026",
+      "title": "CWC Exam Date 2026 Out, CBT Exam Scheduled on 29 & 31 December",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04X2ZHY3VfLXJzUXRTNjVkSkd2akJILVV1VGtGVFhJU1BPRFdzal8wejZua0VVM2dZQ25wUl9La2JjR2RIUGlhYTFUNmxYaXZzREdRMEdFRW5WbmpMNGkwdmthM2lJZzVKYmRUMHVIQQ?oc=5",
+      "source": "CWC news (Google News)",
+      "publishedAt": "2026-12-14",
+      "firstSeen": "2026-12-16T19:11:43+05:30",
+      "publisher": "Adda247",
+      "kind": "exam-date",
       "alsoIn": 1
     },
     {
@@ -224,7 +296,7 @@
       "firstSeen": "2026-12-13T22:03:44+05:30",
       "publisher": "The Times of India",
       "kind": "admit-card",
-      "alsoIn": 3
+      "alsoIn": 4
     },
     {
       "id": "2434971a0cb1b434",
@@ -248,7 +320,7 @@
       "firstSeen": "2026-12-13T22:03:44+05:30",
       "publisher": "Jagran Josh",
       "kind": "admit-card",
-      "alsoIn": 3
+      "alsoIn": 5
     },
     {
       "id": "0e6625a459f9e817",
@@ -693,6 +765,42 @@
       "alsoIn": 1
     },
     {
+      "id": "c6e87f0cac3990c4",
+      "examId": "upsc-epfo-apfc-2026",
+      "title": "UPSC EPFO Admit Card 2026 Out at upsc.gov.in, Hall Ticket Download Link",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hTWRkZUpVbVZkb290SkNGMl9vRUIxdEdnUWhSN0JjajhiaUN5dkttNW9UWHNYMGxIUE5FTWZuSlVpd0pPcU8tVEhIZ0h4T1hWQ1VRSGZfeWY5MlpMWjVFM25B?oc=5",
+      "source": "UPSC EPFO news (Google News)",
+      "publishedAt": "2026-12-12",
+      "firstSeen": "2026-12-16T19:11:43+05:30",
+      "publisher": "Career Power",
+      "kind": "admit-card",
+      "alsoIn": 1
+    },
+    {
+      "id": "3c6105f04331dda8",
+      "examId": "upsc-epfo-apfc-2026",
+      "title": "UPSC EPFO APFC 2026: Admit card (Out), Dates, Result, Cutoff",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ERk5iYmRYNXhELWd3Q0NGZGphRmRUb01jNnM1bHVHTHlaejlITE5zWGVOV2ZNNjVoNHhWdjlxRjQyaW5icDZtOUNBUWQybHZJbVZQWElGWjlMaTkyM0tUUnd5UnEydw?oc=5",
+      "source": "UPSC EPFO news (Google News)",
+      "publishedAt": "2026-12-12",
+      "firstSeen": "2026-12-16T19:11:43+05:30",
+      "publisher": "Careers360",
+      "kind": "admit-card",
+      "alsoIn": 1
+    },
+    {
+      "id": "e47a155d610c785a",
+      "examId": "cwc-am-general-2026",
+      "title": "CWC Admit Card 2026 Out, Exam on 29 and 31 December, Assistant Manager and JE Call Letter Link",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90R2VCY1RyX0cwWUkxZDEtcXFVbHBGTlh3Y2NxamRxRzRzdjdJRHd5WnVlcGs1SExobWhvZzYxZ0YtZTJfZG9ObUoybTFUbko5emNHZmdVYmdGLWlHNnBSVw?oc=5",
+      "source": "CWC news (Google News)",
+      "publishedAt": "2026-12-12",
+      "firstSeen": "2026-12-16T19:11:43+05:30",
+      "publisher": "Career Power",
+      "kind": "admit-card",
+      "alsoIn": 1
+    },
+    {
       "id": "da9f42fc0f5c9712",
       "examId": "upsc-epfo-apfc-2026",
       "title": "UPSC EPFO Admit Card 2026 Out, Check APFC Call Letter and Hall Ticket PDF",
@@ -726,7 +834,7 @@
       "firstSeen": "2026-12-12T00:05:46+05:30",
       "publisher": "Moneycontrol.com",
       "kind": "admit-card",
-      "alsoIn": 6
+      "alsoIn": 7
     },
     {
       "id": "259cf6edb63f634e",
@@ -738,7 +846,7 @@
       "firstSeen": "2026-12-12T00:05:46+05:30",
       "publisher": "The Times of India",
       "kind": "admit-card",
-      "alsoIn": 3
+      "alsoIn": 4
     },
     {
       "id": "14a4d29ce7277def",
@@ -1118,7 +1226,7 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "PW",
       "kind": "result",
-      "alsoIn": 12
+      "alsoIn": 13
     },
     {
       "id": "5b6a2f3852de0200",
@@ -1998,7 +2106,7 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "Hindustan Times",
       "kind": "result",
-      "alsoIn": 12
+      "alsoIn": 13
     },
     {
       "id": "77c410fd88914dc6",
@@ -2046,7 +2154,7 @@
       "firstSeen": "2026-11-11T15:17:10+05:30",
       "publisher": "Career Power",
       "kind": "notification",
-      "alsoIn": 30
+      "alsoIn": 31
     },
     {
       "id": "e59cba7045e0a07c",
@@ -2094,7 +2202,7 @@
       "firstSeen": "2026-11-10T15:47:33+05:30",
       "publisher": "Education Times",
       "kind": "admit-card",
-      "alsoIn": 121
+      "alsoIn": 123
     },
     {
       "id": "ebc9090c35be358f",
@@ -2106,7 +2214,7 @@
       "firstSeen": "2026-11-10T15:47:33+05:30",
       "publisher": "NDTV Profit",
       "kind": "admit-card",
-      "alsoIn": 5
+      "alsoIn": 6
     },
     {
       "id": "580045898f513c7d",
@@ -2370,7 +2478,7 @@
       "firstSeen": "2026-11-07T14:39:36+05:30",
       "publisher": "College Mentor",
       "kind": "answer-key",
-      "alsoIn": 3
+      "alsoIn": 4
     },
     {
       "id": "bd548f66b21a09a9",
@@ -2418,7 +2526,7 @@
       "firstSeen": "2026-11-05T15:17:19+05:30",
       "publisher": "The Times of India",
       "kind": "answer-key",
-      "alsoIn": 47
+      "alsoIn": 49
     },
     {
       "id": "937f4a42e9d47e46",
@@ -2490,7 +2598,7 @@
       "firstSeen": "2026-11-15T15:18:27+05:30",
       "publisher": "Jagran Josh",
       "kind": "answer-key",
-      "alsoIn": 16
+      "alsoIn": 17
     },
     {
       "id": "f36e2628e88e958e",
@@ -2874,7 +2982,7 @@
       "firstSeen": "2026-11-03T15:26:47+05:30",
       "publisher": "Jagran Josh",
       "kind": "exam-date",
-      "alsoIn": 36
+      "alsoIn": 38
     },
     {
       "id": "8632c69031c36bde",
@@ -2982,7 +3090,7 @@
       "firstSeen": "2026-10-31T14:15:56+05:30",
       "publisher": "Jagran Josh",
       "kind": "notification",
-      "alsoIn": 22
+      "alsoIn": 23
     },
     {
       "id": "cd131c7f3cbf09be",
@@ -3186,7 +3294,7 @@
       "firstSeen": "2026-10-26T13:33:59+05:30",
       "publisher": "EdexLive",
       "kind": "notification",
-      "alsoIn": 32
+      "alsoIn": 33
     },
     {
       "id": "35c8768885fda087",
