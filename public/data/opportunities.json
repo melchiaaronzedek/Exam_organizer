@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-12-16T19:13:41+05:30",
+  "discoveredAt": "2026-12-17T14:19:00+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,79 @@
     }
   ],
   "discovered": [
+    {
+      "id": "7ca6d0d53d00ee9e",
+      "org": "TNPSC",
+      "post": "TNPSC Group 2 Salary , -wise In Hand Salary, Allowance - Adda247",
+      "title": "TNPSC Group 2 Salary 2027, Post-wise In Hand Salary, Allowance - Adda247",
+      "track": "state",
+      "sector": "state",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Gc1FKUjdDRkktcmp3Qngza1l0Y2lnRTh3N2d2V3c5NFhHc1pPdzRiR0Y4MG10bUZKeW5Ya0FSTU9lQ2Fod0U4SVpTQjlIX09KZExnV2hXNmZSaXlhQlNLLVFVQUk?oc=5",
+      "source": "News · TNPSC",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: group 2",
+        "state"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-14",
+      "firstSeen": "2026-12-17T14:19:00+05:30",
+      "curated": false
+    },
+    {
+      "id": "17556920b3f02b27",
+      "org": "IICA Consultant",
+      "post": "IICA Consultant",
+      "title": "IICA Consultant Recruitment 2026 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/iica-consultant-recruitment-2026-3091465",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: consultant"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-17",
+      "firstSeen": "2026-12-17T14:19:00+05:30",
+      "curated": false
+    },
+    {
+      "id": "fc07a43d780bcfe6",
+      "org": "DHFWS Jalpaiguri",
+      "post": "DHFWS Jalpaiguri – 38 Pharmacist, Medical Officer and More",
+      "title": "DHFWS Jalpaiguri Recruitment 2026 – Apply Online for 38 Pharmacist, Medical Officer and More Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/dhfws-jalpaiguri-recruitment-2026-apply-online-for-38-pharmacist-medical-officer-and-more-posts-3091435",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-17",
+      "firstSeen": "2026-12-17T14:19:00+05:30",
+      "curated": false
+    },
     {
       "id": "d356449044d95c60",
       "org": "NABARD",
@@ -11248,132 +11321,10 @@
       "publishedAt": "2026-10-17",
       "firstSeen": "2026-10-18T12:56:28+05:30",
       "curated": false
-    },
-    {
-      "id": "655e71f89a249ef3",
-      "org": "UIDAI Assistant Account Officer",
-      "post": "UIDAI Assistant Account Officer",
-      "title": "UIDAI Assistant Account Officer Recruitment 2026 – Apply Online",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/uidai-assistant-account-officer-recruitment-2026-apply-online-3074351",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-17",
-      "firstSeen": "2026-10-18T12:56:28+05:30",
-      "curated": false
-    },
-    {
-      "id": "f32c1bdbfd6cbbed",
-      "org": "Hanumakonda District",
-      "post": "Hanumakonda District – Apply Offline 8 Multi Purpose Worker, Ayush Medical Officer and More",
-      "title": "Hanumakonda District Recruitment 2026 – Apply Offline for 8 Multi Purpose Worker, Ayush Medical Officer and More Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/hanumakonda-district-recruitment-2026-apply-offline-for-8-multi-purpose-worker-ayush-medical-officer-and-more-posts-3074349",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-17",
-      "firstSeen": "2026-10-18T12:56:28+05:30",
-      "curated": false
-    },
-    {
-      "id": "63e82a390bcedcf0",
-      "org": "Department",
-      "post": "Department of Financial Service Presiding Officer – Apply Offline 20",
-      "title": "Department of Financial Service Presiding Officer Recruitment 2026 – Apply Offline for 20 Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/department-of-financial-service-presiding-officer-recruitment-2026-apply-offline-for-20-posts-3074324",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-17",
-      "firstSeen": "2026-10-18T12:56:28+05:30",
-      "curated": false
     }
   ],
   "discoverBaseline": false,
   "portal": [
-    {
-      "org": "Mission Sustainability",
-      "post": "Growth Marketing Associate (on-site)",
-      "title": "Growth Marketing Associate (on-site)",
-      "sector": "private",
-      "track": "private",
-      "eligibility": "Fresher OK — the listing says entry level",
-      "experienceText": "entry level",
-      "experienceMinYears": 0.0,
-      "experienceSource": "listing",
-      "experienceNote": "Fresher OK — the listing says entry level",
-      "checkedVia": "page",
-      "pay": "₹24 LPA",
-      "payLakh": 24.0,
-      "payMinLakh": 24.0,
-      "payMaxLakh": 24.0,
-      "payStated": true,
-      "trust": "unverified",
-      "trustWhy": null,
-      "website": null,
-      "checked": true,
-      "locations": [
-        "Gandhinagar",
-        "Gujarat",
-        "India"
-      ],
-      "link": "https://in.linkedin.com/jobs/view/growth-marketing-associate-on-site-at-mission-sustainability-4489708602",
-      "source": "LinkedIn",
-      "sourceType": "portal",
-      "fit": 75,
-      "fitWhy": [
-        "role: marketing",
-        "private",
-        "pay ₹24 LPA",
-        "employer not in the known list",
-        "fresher OK",
-        "listing opened and checked"
-      ],
-      "status": "open",
-      "postedAt": "2026-11-16",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "curated": false,
-      "kind": "portal",
-      "summary": "About us Mission Sustainability is a bootstrapped sustainability company based in Gandhinagar. We are also building Made for Planet (madeforplanet.com), a marketplace for sustainable products that lists about a lakh products from 4,800+ brands. We believe sustainability is an industry as big as any other, and it",
-      "id": "portal-1f36d660f7ec",
-      "firstSeen": "2026-11-16T15:37:54+05:30",
-      "lastSeen": "2026-11-16T15:37:54+05:30"
-    },
     {
       "org": "GoatLabs Technologies",
       "post": "Digital Marketing Executive",
@@ -11470,7 +11421,7 @@
       "summary": "Truva - Valuation Analyst 0 - 3 yrs 16-18 LPA Mumbai/Bangalore Posted 1 day ago Valuation Data Analytics Market Research + 1 Posted 1 day ago",
       "id": "portal-bff8fde38b29",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-16T19:13:47+05:30"
+      "lastSeen": "2026-12-17T14:19:06+05:30"
     },
     {
       "org": "Sanjay Saraf Educational Institute Pvt Ltd (SSEI)",
@@ -11522,55 +11473,6 @@
       "lastSeen": "2026-12-13T22:05:42+05:30"
     },
     {
-      "org": "Acura Solutions.",
-      "post": "Business Analyst",
-      "title": "Business Analyst",
-      "sector": "private",
-      "track": "private",
-      "eligibility": "Fresher OK — the listing says 0 Yrs",
-      "experienceText": "0 Yrs",
-      "experienceMinYears": 0.0,
-      "experienceSource": "listing",
-      "experienceNote": "Fresher OK — the listing says 0 Yrs",
-      "checkedVia": null,
-      "pay": "₹10–16 LPA",
-      "payLakh": 10.0,
-      "payMinLakh": 10.0,
-      "payMaxLakh": 16.0,
-      "payStated": true,
-      "trust": "unverified",
-      "trustWhy": null,
-      "website": null,
-      "checked": false,
-      "locations": [
-        "Thane",
-        "Mumbai City",
-        "Navi Mumbai"
-      ],
-      "link": "https://www.shine.com/jobs/business-analyst/acura-solutions/20000931",
-      "source": "Shine",
-      "sourceType": "portal",
-      "fit": 75,
-      "fitWhy": [
-        "role: business analyst",
-        "private",
-        "pay ₹10–16 LPA",
-        "employer not in the known list",
-        "fresher OK"
-      ],
-      "status": "open",
-      "postedAt": null,
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "curated": false,
-      "kind": "portal",
-      "summary": null,
-      "id": "portal-2cf89e0571ea",
-      "firstSeen": "2026-11-16T15:37:54+05:30",
-      "lastSeen": "2026-11-18T16:10:03+05:30"
-    },
-    {
       "org": "Intrepo",
       "post": "Associate Product Manager",
       "title": "Associate Product Manager",
@@ -11604,7 +11506,7 @@
         "employer not in the known list",
         "fresher OK"
       ],
-      "status": "open",
+      "status": "closed",
       "postedAt": null,
       "applyCloses": "2026-12-16",
       "examDate": null,
@@ -11712,7 +11614,7 @@
       "summary": null,
       "id": "portal-5ea5f57bc265",
       "firstSeen": "2026-12-14T23:27:38+05:30",
-      "lastSeen": "2026-12-16T19:13:47+05:30"
+      "lastSeen": "2026-12-17T14:19:06+05:30"
     },
     {
       "org": "nuvama group",
@@ -11761,7 +11663,7 @@
       "summary": null,
       "id": "portal-e133ac919231",
       "firstSeen": "2026-12-10T22:50:00+05:30",
-      "lastSeen": "2026-12-16T19:13:47+05:30"
+      "lastSeen": "2026-12-17T14:19:06+05:30"
     },
     {
       "org": "The Indian Hotels Company Limited (IHCL)",
@@ -12057,7 +11959,7 @@
       "summary": null,
       "id": "portal-ec7a817dd7ae",
       "firstSeen": "2026-12-04T09:03:22+05:30",
-      "lastSeen": "2026-12-16T19:13:47+05:30"
+      "lastSeen": "2026-12-17T14:19:06+05:30"
     },
     {
       "org": "Genpact",
@@ -12744,7 +12646,7 @@
       "lastSeen": "2026-11-18T16:10:03+05:30"
     }
   ],
-  "portalAt": "2026-12-16T19:13:47+05:30",
+  "portalAt": "2026-12-17T14:19:06+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -12759,19 +12661,19 @@
     },
     {
       "name": "Glassdoor",
-      "ok": false,
-      "fetched": 0,
-      "errors": 2,
+      "ok": true,
+      "fetched": 30,
+      "errors": 1,
       "error": "blocked (cloudflare: just a moment)",
-      "state": "blocked",
-      "reason": "cloudflare: just a momen",
-      "scanned": 0
+      "state": "partial",
+      "reason": "some queries failed",
+      "scanned": 30
     },
     {
       "name": "Naukri",
       "ok": false,
       "fetched": 0,
-      "errors": 7,
+      "errors": 5,
       "error": "blocked (recaptcha) — 406 Client Error: Not Acceptable for url: https://www.naukri",
       "state": "blocked",
       "reason": "recaptcha",
@@ -12780,32 +12682,32 @@
     {
       "name": "Foundit",
       "ok": true,
-      "fetched": 313,
+      "fetched": 316,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 313
+      "scanned": 316
     },
     {
       "name": "Unstop",
       "ok": true,
-      "fetched": 359,
+      "fetched": 355,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 359
+      "scanned": 355
     },
     {
       "name": "LinkedIn",
       "ok": true,
-      "fetched": 40,
-      "errors": 6,
+      "fetched": 60,
+      "errors": 4,
       "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
       "state": "partial",
       "reason": "some queries failed",
-      "scanned": 40
+      "scanned": 60
     },
     {
       "name": "Internshala",
@@ -12831,7 +12733,7 @@
       "name": "TimesJobs",
       "ok": false,
       "fetched": 0,
-      "errors": 2,
+      "errors": 7,
       "error": "blocked (listing loads client-side)",
       "state": "blocked",
       "reason": "listing loads client-sid",
@@ -12849,13 +12751,13 @@
     },
     {
       "name": "Freshersworld",
-      "ok": false,
-      "fetched": 0,
-      "errors": 6,
-      "error": "blocked (http 403)",
-      "state": "blocked",
-      "reason": "http 403",
-      "scanned": 0
+      "ok": true,
+      "fetched": 120,
+      "errors": 0,
+      "error": null,
+      "state": "ok",
+      "reason": null,
+      "scanned": 120
     },
     {
       "name": "Adzuna",
