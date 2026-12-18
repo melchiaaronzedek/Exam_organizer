@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-12-17T14:19:00+05:30",
+  "discoveredAt": "2026-12-18T14:13:17+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,179 @@
     }
   ],
   "discovered": [
+    {
+      "id": "79964e9a6c0eea53",
+      "org": "KEA",
+      "post": "KEA : Revised released 1,386 Agriculture Officer and Assistant ; ap - The Times of India",
+      "title": "KEA recruitment 2026: Revised notification released for 1,386 Agriculture Officer and Assistant posts; ap - The Times of India",
+      "track": "agri",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOX0R5Z0ljLVY3d1BlVUJnd3pXb2dqOEtVdzAyVWZrOTllQ21PcVN3QXM0YVBoRi1sOFFLWmtDNlFUSGFoQjZHLXFZZGZEelVpZXlSMF9weE5PakRVZWFqazRIUU1LRWhPaWQ5czNXbUJnU0g5NW9GaUtISFF5QWQwMGZHd2dhb3ZiQ0ZtYkxFWl9DUGUxaUJGR01PUFAxMzV2eTI2T0tDZlJQQ0lMaTJJT2YwT3NSYUZyZzR6LWl0ZnpndGxHTGxzOTlOcHFlRjhrS3JWNzdPTlF3WXdzNGFLdmtmQXpKZ1Q1UEhMMGNPS0VleENpR2l1V1VtWVRCOHJ6V1RZRzlubmZ3eG5PMEQ5cW9BQTlEcENQQUp0cVdwenhpRHfSAagCQVVfeXFMTmZWdWxTWXdHaGRDTENNZWtmenltZGxmREh5MkRrUGlOdHBoZW83d0I2VEVqSWZ3eEsyYkpoa0JWMzB2Qk9QQ3RLNFVGMjVIc19rV1NYWlRYenI5SENrNVd6WWtpOENqbkVGLWZESzBRd3BYWXdEWm1oYjAzSG56QURfVkZQNVp4SEdpX0JsaUlJVXBSb0tFM0VyaklnLTNsLUdUcG5wajJfZmI2VTV5UnZhc1RmZjhBenJUOXU4ZjFTNjNKQmRydGVscXpDR1hBbVhrWTlUbFRHcnNZX2JJSTRreEhnUzh0b2FZdkZucGZ4djNBY0d0dzhLRjFTWWdBYVh2cHJiQ2djY3VhZ0hnNHZlbXRuQzc2Q3pyNVNBenBhT2FWUzdMYmE?oc=5",
+      "source": "News · NABARD / agriculture officer",
+      "sourceType": "news",
+      "fit": 60,
+      "fitWhy": [
+        "role: officer",
+        "agriculture degree"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-18",
+      "firstSeen": "2026-12-18T14:13:17+05:30",
+      "curated": false
+    },
+    {
+      "id": "6427a0f3fb4b941e",
+      "org": "KEA AO AAO",
+      "post": "KEA AO AAO -27: Agriculture Officer & Assistant Agriculture Officer - Careers360",
+      "title": "KEA AO AAO Recruitment 2026-27: Apply Online for Agriculture Officer & Assistant Agriculture Officer Posts - Careers360",
+      "track": "agri",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCNVdjUWpneFBhNllRS1RlOWVQR043ajJsVDlqenFkT2tLUlNxdHhxVEV4QzA4dWZsOWVsc1ZZcEZwLXdKZ09CczVSRmhjSjY1Nm9zYTM1WHhUaFFQaURQWDVwOEtEUEVlVnM3S2hnZUNyc2ls?oc=5",
+      "source": "News · NABARD / agriculture officer",
+      "sourceType": "news",
+      "fit": 60,
+      "fitWhy": [
+        "role: officer",
+        "agriculture degree"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-18",
+      "firstSeen": "2026-12-18T14:13:17+05:30",
+      "curated": false
+    },
+    {
+      "id": "fe1e14010cb203c6",
+      "org": "BHEL",
+      "post": "BHEL – 2 Lead Consultant, Senior Consultant",
+      "title": "BHEL Recruitment 2026 – Apply Online for 2 Lead Consultant, Senior Consultant Posts",
+      "track": "general",
+      "sector": "psu",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/bhel-recruitment-2026-lead-consultant-sr-consultant-3091908",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 55,
+      "fitWhy": [
+        "role: consultant",
+        "psu"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-18",
+      "firstSeen": "2026-12-18T14:13:17+05:30",
+      "curated": false
+    },
+    {
+      "id": "287014bc0e178aae",
+      "org": "AIASL Chief Human Resources Officer",
+      "post": "AIASL Chief Human Resources Officer",
+      "title": "AIASL Chief Human Resources Officer Recruitment 2026 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/aiasl-chief-human-resources-officer-recruitment-2026-3091892",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-18",
+      "firstSeen": "2026-12-18T14:13:17+05:30",
+      "curated": false
+    },
+    {
+      "id": "7aa10e72e5f57be7",
+      "org": "Bihar SCB",
+      "post": "Bihar SCB – 5 Chief Technology Officer, Risk Management Officer and More",
+      "title": "Bihar SCB Recruitment 2026 – Apply Online for 5 Chief Technology Officer, Risk Management Officer and More Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/bihar-scb-recruitment-2026-chief-technology-officer-3091883",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 60,
+      "fitWhy": [
+        "role: officer",
+        "MBA eligible"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-18",
+      "firstSeen": "2026-12-18T14:13:17+05:30",
+      "curated": false
+    },
+    {
+      "id": "140c2253da006258",
+      "org": "KSLSA",
+      "post": "KSLSA Section Officer Eligible Candidates List - Download RPC & Kalyana Karnataka PDF",
+      "title": "KSLSA Section Officer Eligible Candidates List 2026 Out - Download RPC & Kalyana Karnataka PDF",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/kslsa-section-officer-eligible-candidates-list-2026-3091880",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 50,
+      "fitWhy": [
+        "role: officer",
+        "South / all-India"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-18",
+      "firstSeen": "2026-12-18T14:13:17+05:30",
+      "curated": false
+    },
+    {
+      "id": "782d364744b870bb",
+      "org": "ICMR-NIRWoH",
+      "post": "ICMR-NIRWoH – Junior Consultant / Consultant / Senior Consultant - Information Technology",
+      "title": "ICMR-NIRWoH Recruitment 2026 – Apply Online for Junior Consultant / Consultant / Senior Consultant - Information Technology Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/icmr-nirwoh-junior-consultant-recruitment-2026-3091855",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: consultant"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-18",
+      "firstSeen": "2026-12-18T14:13:17+05:30",
+      "curated": false
+    },
     {
       "id": "7ca6d0d53d00ee9e",
       "org": "TNPSC",
@@ -11148,179 +11321,6 @@
       "publishedAt": "2026-10-16",
       "firstSeen": "2026-10-19T13:34:44+05:30",
       "curated": false
-    },
-    {
-      "id": "587cbd59ca0c8dd6",
-      "org": "EIL",
-      "post": "EIL – 109 Associate Engineer, Associate Officer",
-      "title": "EIL Recruitment 2026 – Apply Online for 109 Associate Engineer, Associate Officer Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/eil-recruitment-2026-associate-engineer-and-associate-officer-3074393",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-19",
-      "firstSeen": "2026-10-19T13:34:44+05:30",
-      "curated": false
-    },
-    {
-      "id": "cbc091f7b2b90957",
-      "org": "I4IC",
-      "post": "I4IC Accounts Officer – Apply Offline",
-      "title": "I4IC Accounts Officer Recruitment 2026 – Apply Offline",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/i4ic-accounts-officer-recruitment-2026-3074386",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-18",
-      "firstSeen": "2026-10-19T13:34:44+05:30",
-      "curated": false
-    },
-    {
-      "id": "8fdeff5adf6fad9d",
-      "org": "SBI",
-      "post": "SBI – 6 GM & Chief AI Officer, DGM and More",
-      "title": "SBI Recruitment 2026 – Apply Online for 6 GM & Chief AI Officer, DGM and More Posts",
-      "track": "general",
-      "sector": "bank",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/sbi-recruitment-2026-gm-chief-ai-officer-dgm-3074384",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 55,
-      "fitWhy": [
-        "role: officer",
-        "bank"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-18",
-      "firstSeen": "2026-10-19T13:34:44+05:30",
-      "curated": false
-    },
-    {
-      "id": "251679ae06be080a",
-      "org": "IBPS",
-      "post": "IBPS SO Mains Exam Date (1043 ), Check Mains Exam Schedule - Adda247",
-      "title": "IBPS SO 2026 Mains Exam Date Out (1043 Vacancies), Check Mains Exam Schedule - Adda247",
-      "track": "marketing",
-      "sector": "bank",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zTWpuQWZrNHdVeEo0VXBmUGZPRFZRc0NYWk42WmVMeURVT19ZZjd6Wmd0TGh0OTRUc2VEdW9uZ2R5R0k4Mzd1TXpVUkFrQ01FUXhWdA?oc=5",
-      "source": "News · marketing officer PSU",
-      "sourceType": "news",
-      "fit": 55,
-      "fitWhy": [
-        "role: marketing",
-        "bank"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-15",
-      "firstSeen": "2026-10-18T12:56:28+05:30",
-      "curated": false
-    },
-    {
-      "id": "f322c1a24ee09f81",
-      "org": "IBPS SO",
-      "post": "IBPS SO , Last Date to Extended 1,035 IT Officer, Agricultural Field Officer - Bankersadda",
-      "title": "IBPS SO Recruitment 2026, Last Date to Extended for 1,035 IT Officer, Agricultural Field Officer Posts - Bankersadda",
-      "track": "marketing",
-      "sector": "bank",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UZExuYS1hTk9aVlRoNWZHdG1lcGV6dWl2Y2l4YU5NcXZUMGhEYzY2ZUhUeWJGcFY5VDR6cGxqMTFnOGViUWF5MzdyampJb2xEcWtjcFRZakN3a01Feko1YTJvUUxfQ0RoYUE?oc=5",
-      "source": "News · marketing officer PSU",
-      "sourceType": "news",
-      "fit": 75,
-      "fitWhy": [
-        "role: marketing",
-        "agriculture degree",
-        "bank"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-15",
-      "firstSeen": "2026-10-18T12:56:28+05:30",
-      "curated": false
-    },
-    {
-      "id": "509aeee2a61e8b72",
-      "org": "SEBI",
-      "post": "SEBI Grade A : , Details, EIigibility and Exam Date - Adda247",
-      "title": "SEBI Grade A 2026: Notification, Vacancy Details, EIigibility and Exam Date - Adda247",
-      "track": "general",
-      "sector": "regulator",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIQXE2RUVuM1FPWUp0c3pBSXZ5MVFubjRTel93SDJrVllZT3dHM1Q5aWRXcGNJYlJCM3FfZW43TXNqck81N3V2TXNsNU40b0N3WGV6SFVaY2lUUDA?oc=5",
-      "source": "News · grade A regulator",
-      "sourceType": "news",
-      "fit": 55,
-      "fitWhy": [
-        "role: grade a",
-        "regulator"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-15",
-      "firstSeen": "2026-10-18T12:56:28+05:30",
-      "curated": false
-    },
-    {
-      "id": "b2d392e5f7a4785f",
-      "org": "JMI Consultant",
-      "post": "JMI Consultant",
-      "title": "JMI Consultant Recruitment 2026 – Apply Online",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/jmi-consultant-recruitment-2026-apply-online-3074369",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: consultant"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-17",
-      "firstSeen": "2026-10-18T12:56:28+05:30",
-      "curated": false
     }
   ],
   "discoverBaseline": false,
@@ -11421,7 +11421,7 @@
       "summary": "Truva - Valuation Analyst 0 - 3 yrs 16-18 LPA Mumbai/Bangalore Posted 1 day ago Valuation Data Analytics Market Research + 1 Posted 1 day ago",
       "id": "portal-bff8fde38b29",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-17T14:19:06+05:30"
+      "lastSeen": "2026-12-18T14:13:23+05:30"
     },
     {
       "org": "Sanjay Saraf Educational Institute Pvt Ltd (SSEI)",
@@ -11568,6 +11568,56 @@
       "lastSeen": "2026-12-12T22:46:54+05:30"
     },
     {
+      "org": "Bajaj Finserv",
+      "post": "Management Trainee",
+      "title": "Management Trainee",
+      "sector": "private",
+      "track": "private",
+      "eligibility": "Fresher OK — the listing says entry level",
+      "experienceText": "entry level",
+      "experienceMinYears": 0.0,
+      "experienceSource": "listing",
+      "experienceNote": "Fresher OK — the listing says entry level",
+      "checkedVia": null,
+      "pay": null,
+      "payLakh": null,
+      "payMinLakh": null,
+      "payMaxLakh": null,
+      "payStated": false,
+      "trust": "verified",
+      "trustWhy": "bajaj",
+      "website": null,
+      "checked": false,
+      "locations": [
+        "Bulandshahr",
+        "Uttar Pradesh",
+        "India"
+      ],
+      "link": "https://in.linkedin.com/jobs/view/management-trainee-at-bajaj-finserv-4503716877",
+      "source": "LinkedIn",
+      "sourceType": "portal",
+      "fit": 70,
+      "fitWhy": [
+        "role: management trainee",
+        "MBA eligible",
+        "private",
+        "pay not listed",
+        "verified employer",
+        "fresher OK"
+      ],
+      "status": "open",
+      "postedAt": "2026-12-17",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "curated": false,
+      "kind": "portal",
+      "summary": null,
+      "id": "portal-f9e564acb70d",
+      "firstSeen": "2026-12-18T14:13:23+05:30",
+      "lastSeen": "2026-12-18T14:13:23+05:30"
+    },
+    {
       "org": "acer biomedicals llp",
       "post": "Management Trainee Females only",
       "title": "Management Trainee Females only",
@@ -11614,7 +11664,7 @@
       "summary": null,
       "id": "portal-5ea5f57bc265",
       "firstSeen": "2026-12-14T23:27:38+05:30",
-      "lastSeen": "2026-12-17T14:19:06+05:30"
+      "lastSeen": "2026-12-18T14:13:23+05:30"
     },
     {
       "org": "nuvama group",
@@ -11663,7 +11713,7 @@
       "summary": null,
       "id": "portal-e133ac919231",
       "firstSeen": "2026-12-10T22:50:00+05:30",
-      "lastSeen": "2026-12-17T14:19:06+05:30"
+      "lastSeen": "2026-12-18T14:13:23+05:30"
     },
     {
       "org": "The Indian Hotels Company Limited (IHCL)",
@@ -11959,7 +12009,7 @@
       "summary": null,
       "id": "portal-ec7a817dd7ae",
       "firstSeen": "2026-12-04T09:03:22+05:30",
-      "lastSeen": "2026-12-17T14:19:06+05:30"
+      "lastSeen": "2026-12-18T14:13:23+05:30"
     },
     {
       "org": "Genpact",
@@ -12048,7 +12098,7 @@
         "verified employer",
         "fresher programme by title"
       ],
-      "status": "open",
+      "status": "closed",
       "postedAt": null,
       "applyCloses": "2026-12-17",
       "examDate": null,
@@ -12596,57 +12646,9 @@
       "id": "portal-03de661452ed",
       "firstSeen": "2026-11-18T16:10:03+05:30",
       "lastSeen": "2026-12-16T03:33:55+05:30"
-    },
-    {
-      "org": "dentsu",
-      "post": "Graduate Trainee- ORM",
-      "title": "Graduate Trainee- ORM",
-      "sector": "private",
-      "track": "private",
-      "eligibility": "Fresher OK — the listing says entry level",
-      "experienceText": "entry level",
-      "experienceMinYears": 0.0,
-      "experienceSource": "listing",
-      "experienceNote": "Fresher OK — the listing says entry level",
-      "checkedVia": "page",
-      "pay": null,
-      "payLakh": null,
-      "payMinLakh": null,
-      "payMaxLakh": null,
-      "payStated": false,
-      "trust": "verified",
-      "trustWhy": "dentsu",
-      "website": null,
-      "checked": true,
-      "locations": [
-        "Mumbai Metropolitan Region"
-      ],
-      "link": "https://in.linkedin.com/jobs/view/graduate-trainee-orm-at-dentsu-4490415500",
-      "source": "LinkedIn",
-      "sourceType": "portal",
-      "fit": 25,
-      "fitWhy": [
-        "graduate eligible",
-        "private",
-        "pay not listed",
-        "verified employer",
-        "fresher OK",
-        "listing opened and checked"
-      ],
-      "status": "open",
-      "postedAt": "2026-11-17",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "curated": false,
-      "kind": "portal",
-      "summary": "Job Description Summary We are looking for a proactive Graduate Trainee – Online Reputation Management (ORM) to monitor and manage brand conversations across social media and digital platforms. This role is ideal for fresh graduates passionate about digital media, customer engagement, and brand reputation, offering",
-      "id": "portal-e8337acd1772",
-      "firstSeen": "2026-11-17T16:34:08+05:30",
-      "lastSeen": "2026-11-18T16:10:03+05:30"
     }
   ],
-  "portalAt": "2026-12-17T14:19:06+05:30",
+  "portalAt": "2026-12-18T14:13:23+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -12664,7 +12666,7 @@
       "ok": true,
       "fetched": 30,
       "errors": 1,
-      "error": "blocked (cloudflare: just a moment)",
+      "error": "blocked (reader: no job links)",
       "state": "partial",
       "reason": "some queries failed",
       "scanned": 30
@@ -12673,7 +12675,7 @@
       "name": "Naukri",
       "ok": false,
       "fetched": 0,
-      "errors": 5,
+      "errors": 7,
       "error": "blocked (recaptcha) — 406 Client Error: Not Acceptable for url: https://www.naukri",
       "state": "blocked",
       "reason": "recaptcha",
@@ -12682,32 +12684,32 @@
     {
       "name": "Foundit",
       "ok": true,
-      "fetched": 316,
+      "fetched": 317,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 316
+      "scanned": 317
     },
     {
       "name": "Unstop",
       "ok": true,
-      "fetched": 355,
+      "fetched": 357,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 355
+      "scanned": 357
     },
     {
       "name": "LinkedIn",
       "ok": true,
-      "fetched": 60,
-      "errors": 4,
+      "fetched": 50,
+      "errors": 5,
       "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
       "state": "partial",
       "reason": "some queries failed",
-      "scanned": 60
+      "scanned": 50
     },
     {
       "name": "Internshala",
@@ -12733,7 +12735,7 @@
       "name": "TimesJobs",
       "ok": false,
       "fetched": 0,
-      "errors": 7,
+      "errors": 8,
       "error": "blocked (listing loads client-side)",
       "state": "blocked",
       "reason": "listing loads client-sid",
@@ -12751,13 +12753,13 @@
     },
     {
       "name": "Freshersworld",
-      "ok": true,
-      "fetched": 120,
-      "errors": 0,
-      "error": null,
-      "state": "ok",
-      "reason": null,
-      "scanned": 120
+      "ok": false,
+      "fetched": 0,
+      "errors": 6,
+      "error": "blocked (http 403)",
+      "state": "blocked",
+      "reason": "http 403",
+      "scanned": 0
     },
     {
       "name": "Adzuna",
