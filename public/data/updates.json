@@ -1,7 +1,98 @@
 {
-  "updatedAt": "2026-12-19T13:56:27+05:30",
+  "updatedAt": "2026-12-20T14:10:28+05:30",
   "baseline": false,
   "updates": [
+    {
+      "id": "47b93a3159a70187",
+      "examId": "pfrda-grade-a-2026",
+      "title": "Recruitment of Grade A (Assistant...",
+      "url": "https://www.pfrda.org.in/en/web/pfrda/w/recruitment-of-grade-a-assistant-manager-2026-information-handout-for-phase-ii",
+      "source": "PFRDA careers",
+      "publishedAt": null,
+      "firstSeen": "2026-12-20T14:10:28+05:30",
+      "kind": "other",
+      "alsoIn": 2
+    },
+    {
+      "id": "13acfef36570b105",
+      "examId": "iocl-marketing-officer-2026",
+      "title": "City Gas Distribution(CGD)",
+      "url": "https://iocl.com/pages/cgd",
+      "source": "IOCL careers",
+      "publishedAt": null,
+      "firstSeen": "2026-12-20T14:10:28+05:30",
+      "kind": "other",
+      "alsoIn": 1
+    },
+    {
+      "id": "9326e128a59d1778",
+      "examId": "iocl-marketing-officer-2026",
+      "title": "Chief Vigilance Officer",
+      "url": "https://iocl.com/pages/Vigilance",
+      "source": "IOCL careers",
+      "publishedAt": null,
+      "firstSeen": "2026-12-20T14:10:28+05:30",
+      "kind": "other",
+      "alsoIn": 1
+    },
+    {
+      "id": "991cce0ff8f1d0c9",
+      "examId": "iocl-marketing-officer-2026",
+      "title": "Application for New CGD Customer connectivity",
+      "url": "https://iocl.com/pages/Application-for-New-CGD-Customer-connectivity",
+      "source": "IOCL careers",
+      "publishedAt": null,
+      "firstSeen": "2026-12-20T14:10:28+05:30",
+      "kind": "other",
+      "alsoIn": 1
+    },
+    {
+      "id": "e9b205b60e6f9ac8",
+      "examId": "iocl-marketing-officer-2026",
+      "title": "Nodal Officer",
+      "url": "https://iocl.com/nodal-officer",
+      "source": "IOCL careers",
+      "publishedAt": null,
+      "firstSeen": "2026-12-20T14:10:28+05:30",
+      "kind": "other",
+      "alsoIn": 1
+    },
+    {
+      "id": "a001625c9ce465f3",
+      "examId": "upsc-epfo-apfc-2026",
+      "title": "UPSC EPFO APFC Admit Card 2026 Out, Download e-Admit Card for 20 Dec Exam",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RVFViS3g0MXVSelFKTG1GSVNobVRJX3lhNE42VUNTdHJMTUw3cXRWYTNFZzRLaU1LR3lnS2hZTEFpQnRiR0lvMzdsM21EcVZYLVFCNko5TnFLWUhPQmVZNmw3OUJxYldiS3NvdlMxSW1TUWRz?oc=5",
+      "source": "UPSC EPFO news (Google News)",
+      "publishedAt": "2026-12-20",
+      "firstSeen": "2026-12-20T14:10:28+05:30",
+      "publisher": "Adda247",
+      "kind": "admit-card",
+      "alsoIn": 1
+    },
+    {
+      "id": "e4426b5047bd7c2a",
+      "examId": "upsc-epfo-apfc-2026",
+      "title": "UPSC EPFO APFC Answer Key 2026: PDF, Response Sheet and Objection Status",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xb3hLMHJxdkp4cTBObkdwbUpJUEdpOXRDbXFtWG5xaVg2RnhyMmdtTXk3b1JuaFRCUkpsQ01tMy0wRVFhTDU1T2k1WXpNamlaS3R2c3EtOEpxZmQ5WDg0ME9pQ19ad3lDVnpKTnB3?oc=5",
+      "source": "UPSC EPFO news (Google News)",
+      "publishedAt": "2026-12-20",
+      "firstSeen": "2026-12-20T14:10:28+05:30",
+      "publisher": "PW",
+      "kind": "answer-key",
+      "alsoIn": 1
+    },
+    {
+      "id": "44307723c1fdc55d",
+      "examId": "upsc-epfo-apfc-2026",
+      "title": "UPSC EPFO APFC Expected Cutoff 2026: Category-wise Marks and Qualifying Score",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nS1BaZ19pM0FuNTJ2N3Vka1BWMW9zM3F2Znc5UEE0cUNpNWNOaFZVREVoVG94MWtpRDRPMTE3TGR6U0REVzhSYTYyMFlUcTd4YmVmUEE0dlZ0VGJBN2d3U3R2VjJDWGplYTJhVUtLOW9ucUk4?oc=5",
+      "source": "UPSC EPFO news (Google News)",
+      "publishedAt": "2026-12-20",
+      "firstSeen": "2026-12-20T14:10:28+05:30",
+      "publisher": "PW",
+      "kind": "cut-off",
+      "alsoIn": 1
+    },
     {
       "id": "926b95d02f4c9297",
       "examId": "iocl-marketing-officer-2026",
@@ -47,15 +138,16 @@
       "alsoIn": 2
     },
     {
-      "id": "0c049c5288a83106",
-      "examId": "pfrda-grade-a-2026",
-      "title": "Recruitment of Grade A (Assistant...",
-      "url": "http://ibpsreg.ibps.in/pfrdajul26/oecla_nov26/login.php?appid=4e5b9d7c7360448fd110dbb610d4b684",
-      "source": "PFRDA careers",
-      "publishedAt": null,
-      "firstSeen": "2026-12-19T13:56:27+05:30",
-      "kind": "other",
-      "alsoIn": 2
+      "id": "2a10bba0bc7dd9a5",
+      "examId": "appsc-group1-2026",
+      "title": "APPSC Hostel Welfare Officer Exam Date 2026, Check Schedule for 97 Grade 2 Post",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUWJqUjc2Nm1SMnNLa3UwTzhJYnlxWUNJaHhtMEZkanVpRDF0b210M09JaVlleXhXRi04T0ZHQWhDd3lJOXkzcHlhT2k0d0JlNkFUU1dWV2YxUlhWTTRKNGo1cXFqQjNCLWc5a3hleExBbDdaeHdqSXJIZjNQbTJ3X3ZYaw?oc=5",
+      "source": "APPSC exam news (Google News)",
+      "publishedAt": "2026-12-19",
+      "firstSeen": "2026-12-20T14:10:28+05:30",
+      "publisher": "Career Power",
+      "kind": "exam-date",
+      "alsoIn": 1
     },
     {
       "id": "31485bc17297748d",
@@ -435,7 +527,7 @@
       "firstSeen": "2026-12-13T22:03:44+05:30",
       "publisher": "The Times of India",
       "kind": "admit-card",
-      "alsoIn": 7
+      "alsoIn": 8
     },
     {
       "id": "2434971a0cb1b434",
@@ -459,7 +551,7 @@
       "firstSeen": "2026-12-13T22:03:44+05:30",
       "publisher": "Jagran Josh",
       "kind": "admit-card",
-      "alsoIn": 8
+      "alsoIn": 9
     },
     {
       "id": "0e6625a459f9e817",
@@ -833,7 +925,7 @@
       "firstSeen": "2026-12-14T23:25:37+05:30",
       "publisher": "Jagran Josh",
       "kind": "notification",
-      "alsoIn": 3
+      "alsoIn": 4
     },
     {
       "id": "c0c50f6fe42823ae",
@@ -929,7 +1021,7 @@
       "firstSeen": "2026-12-12T00:05:46+05:30",
       "publisher": "Moneycontrol.com",
       "kind": "admit-card",
-      "alsoIn": 10
+      "alsoIn": 11
     },
     {
       "id": "259cf6edb63f634e",
@@ -941,7 +1033,7 @@
       "firstSeen": "2026-12-12T00:05:46+05:30",
       "publisher": "The Times of India",
       "kind": "admit-card",
-      "alsoIn": 7
+      "alsoIn": 8
     },
     {
       "id": "14a4d29ce7277def",
@@ -1333,7 +1425,7 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "PW",
       "kind": "result",
-      "alsoIn": 16
+      "alsoIn": 17
     },
     {
       "id": "5b6a2f3852de0200",
@@ -1706,50 +1798,6 @@
       "alsoIn": 1
     },
     {
-      "id": "13acfef36570b105",
-      "examId": "iocl-marketing-officer-2026",
-      "title": "City Gas Distribution(CGD)",
-      "url": "https://iocl.com/pages/cgd",
-      "source": "IOCL careers",
-      "publishedAt": null,
-      "firstSeen": "2026-11-19T16:11:44+05:30",
-      "kind": "other",
-      "alsoIn": 1
-    },
-    {
-      "id": "9326e128a59d1778",
-      "examId": "iocl-marketing-officer-2026",
-      "title": "Chief Vigilance Officer",
-      "url": "https://iocl.com/pages/Vigilance",
-      "source": "IOCL careers",
-      "publishedAt": null,
-      "firstSeen": "2026-11-19T16:11:44+05:30",
-      "kind": "other",
-      "alsoIn": 1
-    },
-    {
-      "id": "991cce0ff8f1d0c9",
-      "examId": "iocl-marketing-officer-2026",
-      "title": "Application for New CGD Customer connectivity",
-      "url": "https://iocl.com/pages/Application-for-New-CGD-Customer-connectivity",
-      "source": "IOCL careers",
-      "publishedAt": null,
-      "firstSeen": "2026-11-19T16:11:44+05:30",
-      "kind": "other",
-      "alsoIn": 1
-    },
-    {
-      "id": "e9b205b60e6f9ac8",
-      "examId": "iocl-marketing-officer-2026",
-      "title": "Nodal Officer",
-      "url": "https://iocl.com/nodal-officer",
-      "source": "IOCL careers",
-      "publishedAt": null,
-      "firstSeen": "2026-11-19T16:11:44+05:30",
-      "kind": "other",
-      "alsoIn": 1
-    },
-    {
       "id": "5718f6a341430270",
       "examId": "ssc-cgl-2026",
       "title": "SSC CGL Tier 1 Result 2026 Soon, Check Steps to Download",
@@ -2011,7 +2059,7 @@
       "firstSeen": "2026-11-16T15:35:46+05:30",
       "publisher": "Adda247",
       "kind": "cut-off",
-      "alsoIn": 32
+      "alsoIn": 33
     },
     {
       "id": "79d3780612ffde62",
@@ -2083,7 +2131,7 @@
       "firstSeen": "2026-11-12T15:40:06+05:30",
       "publisher": "Education Times",
       "kind": "result",
-      "alsoIn": 2
+      "alsoIn": 3
     },
     {
       "id": "faa0987318d8aa74",
@@ -2191,7 +2239,7 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "Hindustan Times",
       "kind": "result",
-      "alsoIn": 16
+      "alsoIn": 17
     },
     {
       "id": "77c410fd88914dc6",
@@ -2239,7 +2287,7 @@
       "firstSeen": "2026-11-11T15:17:10+05:30",
       "publisher": "Career Power",
       "kind": "notification",
-      "alsoIn": 34
+      "alsoIn": 35
     },
     {
       "id": "e59cba7045e0a07c",
@@ -2299,7 +2347,7 @@
       "firstSeen": "2026-11-10T15:47:33+05:30",
       "publisher": "Education Times",
       "kind": "admit-card",
-      "alsoIn": 132
+      "alsoIn": 137
     },
     {
       "id": "ebc9090c35be358f",
@@ -2311,7 +2359,7 @@
       "firstSeen": "2026-11-10T15:47:33+05:30",
       "publisher": "NDTV Profit",
       "kind": "admit-card",
-      "alsoIn": 9
+      "alsoIn": 10
     },
     {
       "id": "580045898f513c7d",
@@ -2575,7 +2623,7 @@
       "firstSeen": "2026-11-07T14:39:36+05:30",
       "publisher": "College Mentor",
       "kind": "answer-key",
-      "alsoIn": 7
+      "alsoIn": 8
     },
     {
       "id": "bd548f66b21a09a9",
@@ -2623,7 +2671,7 @@
       "firstSeen": "2026-11-05T15:17:19+05:30",
       "publisher": "The Times of India",
       "kind": "answer-key",
-      "alsoIn": 55
+      "alsoIn": 58
     },
     {
       "id": "937f4a42e9d47e46",
@@ -2671,7 +2719,7 @@
       "firstSeen": "2026-11-05T15:17:19+05:30",
       "publisher": "Education Times",
       "kind": "answer-key",
-      "alsoIn": 21
+      "alsoIn": 22
     },
     {
       "id": "1167ab9a721d953e",
@@ -2695,7 +2743,7 @@
       "firstSeen": "2026-11-15T15:18:27+05:30",
       "publisher": "Jagran Josh",
       "kind": "answer-key",
-      "alsoIn": 20
+      "alsoIn": 21
     },
     {
       "id": "f36e2628e88e958e",
@@ -3079,7 +3127,7 @@
       "firstSeen": "2026-11-03T15:26:47+05:30",
       "publisher": "Jagran Josh",
       "kind": "exam-date",
-      "alsoIn": 44
+      "alsoIn": 46
     },
     {
       "id": "8632c69031c36bde",
@@ -3187,7 +3235,7 @@
       "firstSeen": "2026-10-31T14:15:56+05:30",
       "publisher": "Jagran Josh",
       "kind": "notification",
-      "alsoIn": 26
+      "alsoIn": 27
     },
     {
       "id": "cd131c7f3cbf09be",
@@ -3403,7 +3451,7 @@
       "firstSeen": "2026-10-26T13:33:59+05:30",
       "publisher": "EdexLive",
       "kind": "notification",
-      "alsoIn": 36
+      "alsoIn": 37
     },
     {
       "id": "35c8768885fda087",
@@ -3639,33 +3687,9 @@
       "title": "AAI Admit Card 2026 Out, Download Manager & Junior Executive Hall Ticket",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UTExLNF9IZzFtbEY3bDJXNG1UNFFIZXQ1VmxoSlJoNHdkdURGWUZWNWQ1Q2syYmVyYVc4eGYyWlREa0tmRkUxT0dZdU5ob0lJMDNDOWFWNXlMa3Y1U2lDYWRSOXljY2ZDeE5iUkJ3?oc=5",
       "source": "AAI news (Google News)",
-      "publishedAt": "2026-10-20",
-      "firstSeen": "2026-10-20T13:23:14+05:30",
+      "publishedAt": "2026-10-21",
+      "firstSeen": "2026-12-20T14:10:28+05:30",
       "publisher": "Adda247",
-      "kind": "admit-card",
-      "alsoIn": 1
-    },
-    {
-      "id": "2387b04e070b4a92",
-      "examId": "lic-hfl-mt-2026",
-      "title": "LIC HFL Apprentice Recruitment 2026: 232 Vacancies Open For Graduates, Apply By November 1",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHB4cXM2N0ZJQ3FkYTFFRVl3R0l2SENYVkRpaHFxc1F4WHhsTFZweXUyQ0JleDk1VDk2TnNjcS14MGJXdktWMmhGeHBXb0FSN0M1YmJHNi1ycGdKNTR4TUdKUUlMVkIzRjNvVWJHcGhCQ25qQl96X1V2MHNoVm1hVVA2a3pWVzFRNXBsSnZPSEFGVE5nSFh3b0NiN1UySW9vYjZiNHRsQTlfVEw5RzFvOHVwTXRTTGJB?oc=5",
-      "source": "LIC HFL news (Google News)",
-      "publishedAt": "2026-10-20",
-      "firstSeen": "2026-10-22T13:23:55+05:30",
-      "publisher": "PUNE PULSE",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "ed986bad526aab49",
-      "examId": "ssc-cgl-2026",
-      "title": "SSC CGL Admit Card 2026 Out For 23 October, Download Link @ssc.gov.in",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15UFlsTkFSUTZId3VBQVVYRW9jSE1LZTE2MUJReElkdDVjNDhQc3V6RHBhV1JDR3VSU2dCczlqdDF3eWhzR3hlY3o2S1RmYUxoWmRMdGF4OGY0Y0JiaWpfWjJnMk56bC02?oc=5",
-      "source": "SSC news (Google News)",
-      "publishedAt": "2026-10-20",
-      "firstSeen": "2026-10-23T13:22:59+05:30",
-      "publisher": "PW",
       "kind": "admit-card",
       "alsoIn": 1
     }

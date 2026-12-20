@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-12-19T13:58:42+05:30",
+  "discoveredAt": "2026-12-20T14:12:29+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,104 @@
     }
   ],
   "discovered": [
+    {
+      "id": "200601789dbe0ee0",
+      "org": "AFMS SSC Medical Officer",
+      "post": "AFMS SSC Medical Officer : 120 , from November 9 - PW",
+      "title": "AFMS SSC Medical Officer Recruitment 2026: 120 Posts, Apply Online from November 9 - PW",
+      "track": "general",
+      "sector": "central",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcUNkMElia0plZnV0ZXVzeXU4WEZCSlNRdlhRZXh4WlYyWmdTUC1DSG55MWNhUFZkamVnaDJXaXpRcUdHb1NzUVF4Q2F5X0E4YnpkaXJLc2lYVnN5THR3WGtEbF9YcUdDVTZldFdyeWJkLWZsZjhJdlJYUjZUdzNFM0tSdjVqQWdZQlJBX2I2dERLSHc?oc=5",
+      "source": "News · UPSC / SSC recruitment",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: officer",
+        "central"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-17",
+      "firstSeen": "2026-12-20T14:12:29+05:30",
+      "curated": false
+    },
+    {
+      "id": "5beba48f06e803ea",
+      "org": "IPPB",
+      "post": "IPPB 285 Junior Associates and Assistant Managers , Check Application Window - Adda247",
+      "title": "IPPB Recruitment 2026 Notification Out For 285 Junior Associates and Assistant Managers Posts, Check Application Window - Adda247",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1cW4yYm1leEE4MkRrSXEyS3BxZHI2bWJiMlBiczJyVWMzX18tNnl0bkRweGNoX0VXSFFveWVzM1JlX001dTdSMkNzRWlXQS1tazhCaDFhcnV2TUQ3anlYemgzczdMcUhU?oc=5",
+      "source": "News · UPSC / SSC recruitment",
+      "sourceType": "news",
+      "fit": 40,
+      "fitWhy": [
+        "role: assistant manager"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-19",
+      "firstSeen": "2026-12-20T14:12:29+05:30",
+      "curated": false
+    },
+    {
+      "id": "df3c7d0ecab5778c",
+      "org": "NCPCR",
+      "post": "NCPCR – Apply Offline 6 Young Professional, Junior Consultant and More",
+      "title": "NCPCR Recruitment 2026 – Apply Offline for 6 Young Professional, Junior Consultant and More Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/ncpcr-recruitment-2026-young-professional-junior-consultant-3092358",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: young professional"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-20",
+      "firstSeen": "2026-12-20T14:12:29+05:30",
+      "curated": false
+    },
+    {
+      "id": "013a2c26bb985c33",
+      "org": "AIC STPINEXT Chief Operating Officer",
+      "post": "AIC STPINEXT Chief Operating Officer",
+      "title": "AIC STPINEXT Chief Operating Officer Recruitment 2026 – Apply Online",
+      "track": "general",
+      "sector": "insurance",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/aic-stpinext-chief-operating-officer-coo-recruitment-2026-3092348",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 55,
+      "fitWhy": [
+        "role: officer",
+        "insurance"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-19",
+      "firstSeen": "2026-12-20T14:12:29+05:30",
+      "curated": false
+    },
     {
       "id": "a4e57b2a6e725f9f",
       "org": "EMPLOYMENT",
@@ -11225,102 +11323,6 @@
       "publishedAt": "2026-10-23",
       "firstSeen": "2026-10-23T13:24:58+05:30",
       "curated": false
-    },
-    {
-      "id": "470c06e3c33cddac",
-      "org": "CWC",
-      "post": "CWC – 327 Assistant Manager, Junior Executive",
-      "title": "CWC Recruitment 2026 – Apply Online for 327 Assistant Manager, Junior Executive Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/cwc-recruitment-2026-apply-online-for-327-assistant-manager-junior-executive-posts-3074247",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: assistant manager"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-22",
-      "firstSeen": "2026-10-22T13:25:58+05:30",
-      "curated": false
-    },
-    {
-      "id": "5e848668870cdc1d",
-      "org": "ORGI",
-      "post": "ORGI – Apply Offline 26 Assistant Registrar General, Research Officer and More",
-      "title": "ORGI Recruitment 2026 – Apply Offline for 26 Assistant Registrar General, Research Officer and More Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/orgi-recruitment-2026-apply-offline-for-26-assistant-registrar-general-research-officer-and-more-posts-3074962",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-22",
-      "firstSeen": "2026-10-22T13:25:58+05:30",
-      "curated": false
-    },
-    {
-      "id": "84280ca3345ba879",
-      "org": "HBCH MPMMCC Visiting Consultant",
-      "post": "HBCH MPMMCC Visiting Consultant",
-      "title": "HBCH MPMMCC Visiting Consultant Recruitment 2026 – Apply Online",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/hbch-mpmmcc-visiting-consultant-recruitment-2026-apply-online-3074953",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: consultant"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-22",
-      "firstSeen": "2026-10-22T13:25:58+05:30",
-      "curated": false
-    },
-    {
-      "id": "ddbc8ff765b46889",
-      "org": "TMC",
-      "post": "TMC MPMMCC Ad-hoc Medical Officer",
-      "title": "TMC MPMMCC Ad-hoc Medical Officer Recruitment 2026 – Apply Online",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/tmc-mpmmcc-ad-hoc-medical-officer-recruitment-2026-apply-online-3074948",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-22",
-      "firstSeen": "2026-10-22T13:25:58+05:30",
-      "curated": false
     }
   ],
   "discoverBaseline": false,
@@ -11421,7 +11423,7 @@
       "summary": "Truva - Valuation Analyst 0 - 3 yrs 16-18 LPA Mumbai/Bangalore Posted 1 day ago Valuation Data Analytics Market Research + 1 Posted 1 day ago",
       "id": "portal-bff8fde38b29",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-19T13:58:50+05:30"
+      "lastSeen": "2026-12-20T14:12:35+05:30"
     },
     {
       "org": "Sanjay Saraf Educational Institute Pvt Ltd (SSEI)",
@@ -11715,7 +11717,7 @@
       "summary": null,
       "id": "portal-5ea5f57bc265",
       "firstSeen": "2026-12-14T23:27:38+05:30",
-      "lastSeen": "2026-12-19T13:58:50+05:30"
+      "lastSeen": "2026-12-20T14:12:35+05:30"
     },
     {
       "org": "nuvama group",
@@ -11764,7 +11766,7 @@
       "summary": null,
       "id": "portal-e133ac919231",
       "firstSeen": "2026-12-10T22:50:00+05:30",
-      "lastSeen": "2026-12-19T13:58:50+05:30"
+      "lastSeen": "2026-12-20T14:12:35+05:30"
     },
     {
       "org": "The Indian Hotels Company Limited (IHCL)",
@@ -12060,7 +12062,7 @@
       "summary": null,
       "id": "portal-ec7a817dd7ae",
       "firstSeen": "2026-12-04T09:03:22+05:30",
-      "lastSeen": "2026-12-19T13:58:50+05:30"
+      "lastSeen": "2026-12-20T14:12:35+05:30"
     },
     {
       "org": "Genpact",
@@ -12601,7 +12603,7 @@
       "lastSeen": "2026-12-06T16:18:00+05:30"
     }
   ],
-  "portalAt": "2026-12-19T13:58:50+05:30",
+  "portalAt": "2026-12-20T14:12:35+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -12619,16 +12621,16 @@
       "ok": false,
       "fetched": 0,
       "errors": 2,
-      "error": "blocked (cloudflare: just a moment)",
+      "error": "blocked (reader: no job links)",
       "state": "blocked",
-      "reason": "cloudflare: just a momen",
+      "reason": "reader: no job links",
       "scanned": 0
     },
     {
       "name": "Naukri",
       "ok": false,
       "fetched": 0,
-      "errors": 4,
+      "errors": 7,
       "error": "blocked (recaptcha) — 406 Client Error: Not Acceptable for url: https://www.naukri",
       "state": "blocked",
       "reason": "recaptcha",
@@ -12637,32 +12639,32 @@
     {
       "name": "Foundit",
       "ok": true,
-      "fetched": 315,
+      "fetched": 318,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 315
+      "scanned": 318
     },
     {
       "name": "Unstop",
       "ok": true,
-      "fetched": 358,
+      "fetched": 352,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 358
+      "scanned": 352
     },
     {
       "name": "LinkedIn",
       "ok": true,
-      "fetched": 100,
-      "errors": 0,
-      "error": null,
-      "state": "ok",
-      "reason": null,
-      "scanned": 100
+      "fetched": 60,
+      "errors": 4,
+      "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
+      "state": "partial",
+      "reason": "some queries failed",
+      "scanned": 60
     },
     {
       "name": "Internshala",
@@ -12688,7 +12690,7 @@
       "name": "TimesJobs",
       "ok": false,
       "fetched": 0,
-      "errors": 5,
+      "errors": 8,
       "error": "blocked (listing loads client-side)",
       "state": "blocked",
       "reason": "listing loads client-sid",
