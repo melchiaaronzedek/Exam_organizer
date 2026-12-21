@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-12-20T14:12:29+05:30",
+  "discoveredAt": "2026-12-21T15:03:18+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,104 @@
     }
   ],
   "discovered": [
+    {
+      "id": "ffadc8369d51127f",
+      "org": "Michael",
+      "post": "Michael Coleman - Chief Marketing Officer, Credit One Bank - yespress.io",
+      "title": "Michael Coleman - Chief Marketing Officer, Credit One Bank - yespress.io",
+      "track": "marketing",
+      "sector": "bank",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ESEdzd2hidUdrbUNYOWZMZVZ0YnB4UlpKbXFFemljVUNMV012WW5lZ3JKN2xhYU1FQWdQamtqc0EwOHBxYTA5WVRaYw?oc=5",
+      "source": "News · marketing officer PSU",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: marketing officer",
+        "bank"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-13",
+      "firstSeen": "2026-12-21T15:03:18+05:30",
+      "curated": false
+    },
+    {
+      "id": "5c9c2fe7261c6b1d",
+      "org": "NABARD Grade A",
+      "post": "NABARD Grade A -27 158 , Apply from 23 Dec - Career Power",
+      "title": "NABARD Grade A Recruitment Notification 2026-27 Out for 158 Vacancies, Apply from 23 Dec - Career Power",
+      "track": "general",
+      "sector": "regulator",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBldUt0YUJUNlRLRVJSanhWc3l1alljeHFOQjhTUUZOQjlpODZUd2NjOVpIWGk5VmFtX2s1QjVoZGs2RU5JaTdWZTZwdkJsc3pjaHBmTjVkVHJGUQ?oc=5",
+      "source": "News · grade A regulator",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: grade a",
+        "regulator"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-21",
+      "firstSeen": "2026-12-21T15:03:18+05:30",
+      "curated": false
+    },
+    {
+      "id": "19f6b8cfeeec257e",
+      "org": "Tahsildar Tumsar",
+      "post": "Tahsildar Tumsar – 14 Mahasul Sevak",
+      "title": "Tahsildar Tumsar Recruitment 2026 – Apply Online for 14 Mahasul Sevak Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/tahsildar-tumsar-recruitment-2026-mahasul-sevak-3092465",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: tahsildar"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-21",
+      "firstSeen": "2026-12-21T15:03:18+05:30",
+      "curated": false
+    },
+    {
+      "id": "5de1f07d76b54a96",
+      "org": "Kerala",
+      "post": "Kerala High Court Junior Technical Officer",
+      "title": "Kerala High Court Junior Technical Officer Recruitment 2026 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/kerala-high-court-junior-technical-officer-recruitment-2026-3092443",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-21",
+      "firstSeen": "2026-12-21T15:03:18+05:30",
+      "curated": false
+    },
     {
       "id": "200601789dbe0ee0",
       "org": "AFMS SSC Medical Officer",
@@ -11225,104 +11323,6 @@
       "publishedAt": "2026-10-24",
       "firstSeen": "2026-10-24T13:05:52+05:30",
       "curated": false
-    },
-    {
-      "id": "8020968834538591",
-      "org": "NCDC",
-      "post": "NCDC – Apply Offline 30 Public Health Specialist, Technical Officer and More",
-      "title": "NCDC Recruitment 2026 Notification Out – Apply Offline for 30 Public Health Specialist, Technical Officer and More Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/ncdc-recruitment-2026-30-contractual-posts-3075560",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-24",
-      "firstSeen": "2026-10-24T13:05:52+05:30",
-      "curated": false
-    },
-    {
-      "id": "558ea474484f6155",
-      "org": "RBI",
-      "post": "RBI Calendar , Grade B In February & Grade A In July - Bankersadda",
-      "title": "RBI Calendar 2027 Out, Grade B Notification In February & Grade A In July - Bankersadda",
-      "track": "general",
-      "sector": "regulator",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXQU1CcjU0T0thaTN4Um9MR3RXUlE0LUdMbUh2bERCWWpkcEVERml2S2QzT2dLMGR1MXY5SmNFS3RiNWx5R1drNjB0WWlrMWxPM1JFb1hqRTBKdw?oc=5",
-      "source": "News · grade A regulator",
-      "sourceType": "news",
-      "fit": 55,
-      "fitWhy": [
-        "role: grade a",
-        "regulator"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-23",
-      "firstSeen": "2026-10-23T13:24:58+05:30",
-      "curated": false
-    },
-    {
-      "id": "621e15170b5a238f",
-      "org": "Rajanna Sircilla District",
-      "post": "Rajanna Sircilla District – Apply Offline 6 Dietician, Ayush Medical Officer and More",
-      "title": "Rajanna Sircilla District Recruitment 2026 – Apply Offline for 6 Dietician, Ayush Medical Officer and More Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/rajanna-sircilla-district-recruitment-2026-apply-offline-for-6-dietician-ayush-medical-officer-and-more-posts-3075326",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-23",
-      "firstSeen": "2026-10-23T13:24:58+05:30",
-      "curated": false
-    },
-    {
-      "id": "91f5e44fe428cee9",
-      "org": "RBI",
-      "post": "RBI Exam Calendar Released - Check Grade A & Grade B Exam Schedule at rbi.org.in",
-      "title": "RBI Exam Calendar 2027 Released - Check Grade A & Grade B Exam Schedule at rbi.org.in",
-      "track": "general",
-      "sector": "regulator",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/rbi-exam-calendar-2027-3075321",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 55,
-      "fitWhy": [
-        "role: grade a",
-        "regulator"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-23",
-      "firstSeen": "2026-10-23T13:24:58+05:30",
-      "curated": false
     }
   ],
   "discoverBaseline": false,
@@ -11423,7 +11423,7 @@
       "summary": "Truva - Valuation Analyst 0 - 3 yrs 16-18 LPA Mumbai/Bangalore Posted 1 day ago Valuation Data Analytics Market Research + 1 Posted 1 day ago",
       "id": "portal-bff8fde38b29",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-20T14:12:35+05:30"
+      "lastSeen": "2026-12-21T15:03:24+05:30"
     },
     {
       "org": "Sanjay Saraf Educational Institute Pvt Ltd (SSEI)",
@@ -11570,6 +11570,55 @@
       "lastSeen": "2026-12-12T22:46:54+05:30"
     },
     {
+      "org": "Wipro Limited",
+      "post": "Management Trainee",
+      "title": "Management Trainee",
+      "sector": "private",
+      "track": "private",
+      "eligibility": "Fresher programme by its title — years of experience not stated in the listing",
+      "experienceText": "not stated",
+      "experienceMinYears": 0.0,
+      "experienceSource": "title",
+      "experienceNote": "Fresher programme by its title — years of experience not stated in the listing",
+      "checkedVia": null,
+      "pay": null,
+      "payLakh": null,
+      "payMinLakh": null,
+      "payMaxLakh": null,
+      "payStated": false,
+      "trust": "verified",
+      "trustWhy": "wipro",
+      "website": null,
+      "checked": false,
+      "locations": [
+        "Bangalore"
+      ],
+      "link": "https://unstop.com/jobs/management-trainee-wipro-limited-1875537",
+      "source": "Unstop",
+      "sourceType": "portal",
+      "fit": 70,
+      "fitWhy": [
+        "role: management trainee",
+        "MBA eligible",
+        "private",
+        "South / all-India",
+        "pay not listed",
+        "verified employer",
+        "fresher programme by title"
+      ],
+      "status": "open",
+      "postedAt": null,
+      "applyCloses": "2027-01-03",
+      "examDate": null,
+      "examDateType": "tba",
+      "curated": false,
+      "kind": "portal",
+      "summary": "Wipro is hiring for the Role of Management Trainee! Responsibilities of the Candidate: Support cash management and operational transformation initiatives. Assist cross-functional teams with analysis, documentation, and process tracking. Coordinate with internal stakeholders to meet operational and client targets. <l",
+      "id": "portal-b67088bfe289",
+      "firstSeen": "2026-12-21T15:03:24+05:30",
+      "lastSeen": "2026-12-21T15:03:24+05:30"
+    },
+    {
       "org": "Exide Industries Limited",
       "post": "Management Trainee Human Resources",
       "title": "Management Trainee Human Resources",
@@ -11618,7 +11667,7 @@
       "summary": "Job Summary We are looking for a motivated and enthusiastic HR Management Trainee (Batch of 2026 / 2027) to join our Human Resources team. The candidate will receive hands-on training and practical exposure to various HR functions, including recruitment, onboarding, employee engagement, HR operations, attendance",
       "id": "portal-e35e0331da66",
       "firstSeen": "2026-12-19T13:58:50+05:30",
-      "lastSeen": "2026-12-19T13:58:50+05:30"
+      "lastSeen": "2026-12-21T15:03:24+05:30"
     },
     {
       "org": "Bajaj Finserv",
@@ -11668,7 +11717,7 @@
       "summary": null,
       "id": "portal-f9e564acb70d",
       "firstSeen": "2026-12-18T14:13:23+05:30",
-      "lastSeen": "2026-12-19T13:58:50+05:30"
+      "lastSeen": "2026-12-21T15:03:24+05:30"
     },
     {
       "org": "acer biomedicals llp",
@@ -11717,7 +11766,7 @@
       "summary": null,
       "id": "portal-5ea5f57bc265",
       "firstSeen": "2026-12-14T23:27:38+05:30",
-      "lastSeen": "2026-12-20T14:12:35+05:30"
+      "lastSeen": "2026-12-21T15:03:24+05:30"
     },
     {
       "org": "nuvama group",
@@ -11766,7 +11815,7 @@
       "summary": null,
       "id": "portal-e133ac919231",
       "firstSeen": "2026-12-10T22:50:00+05:30",
-      "lastSeen": "2026-12-20T14:12:35+05:30"
+      "lastSeen": "2026-12-21T15:03:24+05:30"
     },
     {
       "org": "The Indian Hotels Company Limited (IHCL)",
@@ -12062,7 +12111,7 @@
       "summary": null,
       "id": "portal-ec7a817dd7ae",
       "firstSeen": "2026-12-04T09:03:22+05:30",
-      "lastSeen": "2026-12-20T14:12:35+05:30"
+      "lastSeen": "2026-12-21T15:03:24+05:30"
     },
     {
       "org": "Genpact",
@@ -12553,57 +12602,9 @@
       "id": "portal-1e436ccbbabd",
       "firstSeen": "2026-11-21T15:39:14+05:30",
       "lastSeen": "2026-11-24T18:23:51+05:30"
-    },
-    {
-      "org": "Kotak Securities",
-      "post": "Management Trainee-Digital Banking-Net & Mobile Banking HO Team",
-      "title": "Management Trainee-Digital Banking-Net & Mobile Banking HO Team",
-      "sector": "private",
-      "track": "private",
-      "eligibility": "Fresher programme by its title — years of experience not stated in the listing",
-      "experienceText": "not stated",
-      "experienceMinYears": 0.0,
-      "experienceSource": "title",
-      "experienceNote": "Fresher programme by its title — years of experience not stated in the listing",
-      "checkedVia": null,
-      "pay": null,
-      "payLakh": null,
-      "payMinLakh": null,
-      "payMaxLakh": null,
-      "payStated": false,
-      "trust": "verified",
-      "trustWhy": "kotak",
-      "website": null,
-      "checked": false,
-      "locations": [
-        "India"
-      ],
-      "link": "https://www.foundit.in/job/management-trainee-digital-banking-net-mobile-banking-ho-team-kotak-securities-india-69106189",
-      "source": "Foundit",
-      "sourceType": "portal",
-      "fit": 60,
-      "fitWhy": [
-        "role: management trainee",
-        "MBA eligible",
-        "private",
-        "pay not listed",
-        "verified employer",
-        "fresher programme by title"
-      ],
-      "status": "open",
-      "postedAt": "2026-10-19",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "curated": false,
-      "kind": "portal",
-      "summary": null,
-      "id": "portal-ff31c8e8a5e7",
-      "firstSeen": "2026-11-20T15:54:37+05:30",
-      "lastSeen": "2026-12-06T16:18:00+05:30"
     }
   ],
-  "portalAt": "2026-12-20T14:12:35+05:30",
+  "portalAt": "2026-12-21T15:03:24+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -12618,19 +12619,19 @@
     },
     {
       "name": "Glassdoor",
-      "ok": false,
-      "fetched": 0,
-      "errors": 2,
-      "error": "blocked (reader: no job links)",
-      "state": "blocked",
-      "reason": "reader: no job links",
-      "scanned": 0
+      "ok": true,
+      "fetched": 30,
+      "errors": 1,
+      "error": "blocked (cloudflare: just a moment)",
+      "state": "partial",
+      "reason": "some queries failed",
+      "scanned": 30
     },
     {
       "name": "Naukri",
       "ok": false,
       "fetched": 0,
-      "errors": 7,
+      "errors": 3,
       "error": "blocked (recaptcha) — 406 Client Error: Not Acceptable for url: https://www.naukri",
       "state": "blocked",
       "reason": "recaptcha",
@@ -12639,32 +12640,32 @@
     {
       "name": "Foundit",
       "ok": true,
-      "fetched": 318,
+      "fetched": 313,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 318
+      "scanned": 313
     },
     {
       "name": "Unstop",
       "ok": true,
-      "fetched": 352,
+      "fetched": 355,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 352
+      "scanned": 355
     },
     {
       "name": "LinkedIn",
       "ok": true,
-      "fetched": 60,
-      "errors": 4,
+      "fetched": 90,
+      "errors": 1,
       "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
       "state": "partial",
       "reason": "some queries failed",
-      "scanned": 60
+      "scanned": 90
     },
     {
       "name": "Internshala",
@@ -12690,7 +12691,7 @@
       "name": "TimesJobs",
       "ok": false,
       "fetched": 0,
-      "errors": 8,
+      "errors": 4,
       "error": "blocked (listing loads client-side)",
       "state": "blocked",
       "reason": "listing loads client-sid",
