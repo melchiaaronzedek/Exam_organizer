@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-12-21T15:03:18+05:30",
+  "discoveredAt": "2026-12-22T14:58:49+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,225 @@
     }
   ],
   "discovered": [
+    {
+      "id": "839577146ecdb81d",
+      "org": "EXIM",
+      "post": "EXIM Bank Exam Date , Check Exam Schedule MT and Manager - Adda247",
+      "title": "EXIM Bank Exam Date 2026, Check Exam Schedule for MT and Manager Posts - Adda247",
+      "track": "marketing",
+      "sector": "regulator",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01QTZYNmJ1VnJOV04zZWtHbkdGTnh0RDNWLTB6VmVhcTBULS1BU2NGNDl0ZDB0LTRDdGtNTEo1Nm9GNXlHSG9Yd1RRdWlvM3NsNnppeTJVclJNX3FKYmE5M000dXpNNGg3V0FMa04tUnRpSFU?oc=5",
+      "source": "News · management trainee MBA",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: marketing",
+        "regulator"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-19",
+      "firstSeen": "2026-12-22T14:58:49+05:30",
+      "curated": false
+    },
+    {
+      "id": "74bec1dad2c69a13",
+      "org": "Maha",
+      "post": "Maha Madain - yespress.io",
+      "title": "Maha Madain - yespress.io",
+      "track": "marketing",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE45OGpEUENRMzhUWmpHTS1LYTNKU1VnY3J5SHZVMVFkcDZ5amkwdXNYRElnZ0pXOUtCRThUc184M2d0aHVXZ0E?oc=5",
+      "source": "News · marketing officer PSU",
+      "sourceType": "news",
+      "fit": 40,
+      "fitWhy": [
+        "role: marketing"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-11",
+      "firstSeen": "2026-12-22T14:58:49+05:30",
+      "curated": false
+    },
+    {
+      "id": "b7b60a1258fa056b",
+      "org": "Lewis",
+      "post": "Lewis Chang - Chief Marketing Officer, Axos Financial - yespress.io",
+      "title": "Lewis Chang - Chief Marketing Officer, Axos Financial - yespress.io",
+      "track": "marketing",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBTVjlaT0FjRFNFTEVXZ2dfQmt1U09EaW44UkZvdHo0Ql9wQnhZdXRIY3N1cHJwVHhEdEZiZlN5bHhMTnJ0RWc?oc=5",
+      "source": "News · marketing officer PSU",
+      "sourceType": "news",
+      "fit": 40,
+      "fitWhy": [
+        "role: marketing officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-13",
+      "firstSeen": "2026-12-22T14:58:49+05:30",
+      "curated": false
+    },
+    {
+      "id": "65828295f8842c28",
+      "org": "NABARD",
+      "post": "NABARD : 158 Grade A Assistant Manager - Sakshi Education",
+      "title": "NABARD Recruitment 2026: 158 Grade A Assistant Manager Vacancies - Sakshi Education",
+      "track": "general",
+      "sector": "regulator",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaC1oN3FDdG5TYVEwd3ZxekRTRnJwVDRvdTRTcHVvS0NVV0xtVE0xNnhuVng3Q2VkQXhKWVlmRWdac2xpNUpjeXRXT2U5bjVlNDJMdnBlOGkwd0lCUHhmdUt1dks4R3R5UXlwR2xpa0RCMGg1TU5oUERWT2tpNnEyZDdacHdSSlk2RzFYck5DM2VKaEVwT3YzZ0hGeWhBUVN0NWFrb0VDMEplcFViREt5S3RDMklxUEd6c0VzWFJESkVzWk5FQTdJdjE3WnYwNkdnaUxWY184dGZzZTRfckhPNDVQTU4?oc=5",
+      "source": "News · grade A regulator",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: assistant manager",
+        "regulator"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-21",
+      "firstSeen": "2026-12-22T14:58:49+05:30",
+      "curated": false
+    },
+    {
+      "id": "5b124deaed8e8a64",
+      "org": "RBI",
+      "post": "RBI Calendar @rbi.org.in, Grade a, Grade B and Other - Adda247",
+      "title": "RBI Calendar 2027 Out @rbi.org.in, For Grade a, Grade B and Other Posts - Adda247",
+      "track": "general",
+      "sector": "regulator",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPYjNQZjkzZ0dBOC0xS00zdHpoZ1RkY19DM3BOT3d4TnJSTkprOURMNVQyT1VURE1leGhpdHV0S1l1WWRBeGZFRmx6RlpCaWVpaC1kTGRQU292N2tQaWhTU01LRTJCUmx2MmwwVXBjdUpaNTRZ?oc=5",
+      "source": "News · grade A regulator",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: grade a",
+        "regulator"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-01",
+      "firstSeen": "2026-12-22T14:58:49+05:30",
+      "curated": false
+    },
+    {
+      "id": "8aa74d23b20f6aaa",
+      "org": "TANFINET",
+      "post": "TANFINET – Apply Offline 2 Deputy Manager, Chief Operating Officer",
+      "title": "TANFINET Recruitment 2026 – Apply Offline for 2 Deputy Manager, Chief Operating Officer Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/tanfinet-recruitment-2026-deputy-manager-and-chief-operating-officer-3093005",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-22",
+      "firstSeen": "2026-12-22T14:58:49+05:30",
+      "curated": false
+    },
+    {
+      "id": "9d4d543930ce3877",
+      "org": "Allahabad",
+      "post": "Allahabad High Court Officer on Special Duty – Apply Offline",
+      "title": "Allahabad High Court Officer on Special Duty Recruitment 2026 – Apply Offline",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/allahabad-high-court-officer-on-special-duty-recruitment-2026-3092983",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-22",
+      "firstSeen": "2026-12-22T14:58:49+05:30",
+      "curated": false
+    },
+    {
+      "id": "5453c2ed855f8159",
+      "org": "Dr YSP UHF Young Professional I",
+      "post": "Dr YSP UHF Young Professional I – Apply Offline",
+      "title": "Dr YSP UHF Young Professional I Recruitment 2026 – Apply Offline",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/dr-ysp-uhf-young-professional-i-yp-i-recruitment-2026-3092972",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: young professional"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-22",
+      "firstSeen": "2026-12-22T14:58:49+05:30",
+      "curated": false
+    },
+    {
+      "id": "d120fecf5334ab31",
+      "org": "Sikkim",
+      "post": "Sikkim High Court Senior Technical Officer – Apply Offline",
+      "title": "Sikkim High Court Senior Technical Officer Recruitment 2026 – Apply Offline",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/sikkim-high-court-senior-technical-officer-recruitment-2026-3092953",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-22",
+      "firstSeen": "2026-12-22T14:58:49+05:30",
+      "curated": false
+    },
     {
       "id": "ffadc8369d51127f",
       "org": "Michael",
@@ -11104,225 +11323,6 @@
       "publishedAt": "2026-10-26",
       "firstSeen": "2026-10-26T13:35:58+05:30",
       "curated": false
-    },
-    {
-      "id": "bd4a63a377ebafcd",
-      "org": "RailTel Consultant Engineer",
-      "post": "RailTel Consultant Engineer – Apply Offline",
-      "title": "RailTel Consultant Engineer Recruitment 2026 – Apply Offline",
-      "track": "general",
-      "sector": "psu",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/railtel-consultant-engineer-recruitment-2026-apply-offline-3075698",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 55,
-      "fitWhy": [
-        "role: consultant",
-        "psu"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-26",
-      "firstSeen": "2026-10-26T13:35:58+05:30",
-      "curated": false
-    },
-    {
-      "id": "7ea1879a9d21c9d1",
-      "org": "Pawan Hans",
-      "post": "Pawan Hans – Head, Senior Consultant and More",
-      "title": "Pawan Hans Recruitment 2026 – Apply Online for Head, Senior Consultant and More Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/pawan-hans-recruitment-2026-apply-online-for-head-senior-consultant-and-more-posts-3075695",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: consultant"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-26",
-      "firstSeen": "2026-10-26T13:35:58+05:30",
-      "curated": false
-    },
-    {
-      "id": "12e9dca5af7b7e0a",
-      "org": "NCRTC",
-      "post": "NCRTC – General Manager, Assistant Manager and More",
-      "title": "NCRTC Recruitment 2026 – Apply Online for General Manager, Assistant Manager and More Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/ncrtc-various-manager-recruitment-2026-3075693",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: assistant manager"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-26",
-      "firstSeen": "2026-10-26T13:35:58+05:30",
-      "curated": false
-    },
-    {
-      "id": "94605b7a7c935862",
-      "org": "RBI",
-      "post": "RBI Grade A : , Eligibility, Salary, and Selection Process - Adda247",
-      "title": "RBI Grade A 2027: Notification, Eligibility, Salary, and Selection Process - Adda247",
-      "track": "general",
-      "sector": "regulator",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzdGFXZml2T0lpNmJlUjByWVUtcFhXbHFCYUJIa1lhclB4ZlNzdmY4MGxoMW1lVWU5WG9lYlpWWGtMVFhkbW1CYmV1Uy1ER0ZFUGR6cHMxNTlZNGM?oc=5",
-      "source": "News · grade A regulator",
-      "sourceType": "news",
-      "fit": 55,
-      "fitWhy": [
-        "role: grade a",
-        "regulator"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-23",
-      "firstSeen": "2026-10-25T13:18:52+05:30",
-      "curated": false
-    },
-    {
-      "id": "b62c7520a5f49e49",
-      "org": "EPI",
-      "post": "EPI Consultant/ Expert – Apply Offline",
-      "title": "EPI Consultant/ Expert Recruitment 2026 – Apply Offline",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/epi-consultant-expert-recruitment-2026-apply-offline-3075655",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: consultant"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-24",
-      "firstSeen": "2026-10-25T13:18:52+05:30",
-      "curated": false
-    },
-    {
-      "id": "422d591add811458",
-      "org": "TISS",
-      "post": "TISS – Senior Research Officer, Senior Documentation and Communication Officer",
-      "title": "TISS Recruitment 2026 – Apply Online for Senior Research Officer, Senior Documentation and Communication Officer Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/tiss-recruitment-2026-apply-online-for-senior-research-officer-senior-documentation-and-communication-officer-posts-3075653",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-24",
-      "firstSeen": "2026-10-25T13:18:52+05:30",
-      "curated": false
-    },
-    {
-      "id": "f566c6c7a43a9b30",
-      "org": "KSRTC",
-      "post": "KSRTC – Public Relations Officer, Executive Engineer",
-      "title": "KSRTC Recruitment 2026 – Apply Online for Public Relations Officer, Executive Engineer Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/ksrtc-recruitment-2026-apply-online-for-public-relations-officer-executive-engineer-posts-3075649",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-24",
-      "firstSeen": "2026-10-25T13:18:52+05:30",
-      "curated": false
-    },
-    {
-      "id": "cbba990135389720",
-      "org": "ILBS Consultant Grade IV",
-      "post": "ILBS Consultant Grade IV",
-      "title": "ILBS Consultant Grade IV Recruitment 2026 – Apply Online",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/ilbs-consultant-grade-iv-recruitment-2026-apply-online-3075621",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: consultant"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-24",
-      "firstSeen": "2026-10-25T13:18:52+05:30",
-      "curated": false
-    },
-    {
-      "id": "823c78039870db44",
-      "org": "AAI SSCO Consultant",
-      "post": "AAI SSCO Consultant - 39",
-      "title": "AAI SSCO Consultant Recruitment 2026 Notification Out - Apply Online for 39 Posts",
-      "track": "general",
-      "sector": "psu",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/aai-consultant-recruitment-2026-apply-online-for-39-posts-3067900",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 55,
-      "fitWhy": [
-        "role: consultant",
-        "psu"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-24",
-      "firstSeen": "2026-10-24T13:05:52+05:30",
-      "curated": false
     }
   ],
   "discoverBaseline": false,
@@ -11423,7 +11423,7 @@
       "summary": "Truva - Valuation Analyst 0 - 3 yrs 16-18 LPA Mumbai/Bangalore Posted 1 day ago Valuation Data Analytics Market Research + 1 Posted 1 day ago",
       "id": "portal-bff8fde38b29",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-21T15:03:24+05:30"
+      "lastSeen": "2026-12-22T14:58:56+05:30"
     },
     {
       "org": "Sanjay Saraf Educational Institute Pvt Ltd (SSEI)",
@@ -11570,6 +11570,102 @@
       "lastSeen": "2026-12-12T22:46:54+05:30"
     },
     {
+      "org": "wipro",
+      "post": "Management Trainee",
+      "title": "Management Trainee",
+      "sector": "private",
+      "track": "private",
+      "eligibility": "Fresher programme by its title — years of experience not stated in the listing",
+      "experienceText": "not stated",
+      "experienceMinYears": 0.0,
+      "experienceSource": "title",
+      "experienceNote": "Fresher programme by its title — years of experience not stated in the listing",
+      "checkedVia": null,
+      "pay": null,
+      "payLakh": null,
+      "payMinLakh": null,
+      "payMaxLakh": null,
+      "payStated": false,
+      "trust": "verified",
+      "trustWhy": "wipro",
+      "website": null,
+      "checked": false,
+      "locations": [
+        "Bangalore"
+      ],
+      "link": "https://unstop.com/jobs/management-trainee-wipro-1875505",
+      "source": "Unstop",
+      "sourceType": "portal",
+      "fit": 70,
+      "fitWhy": [
+        "role: management trainee",
+        "MBA eligible",
+        "private",
+        "South / all-India",
+        "pay not listed",
+        "verified employer",
+        "fresher programme by title"
+      ],
+      "status": "open",
+      "postedAt": null,
+      "applyCloses": "2027-01-03",
+      "examDate": null,
+      "examDateType": "tba",
+      "curated": false,
+      "kind": "portal",
+      "summary": "Wipro is hiring for the Role of Management Trainee! Responsibilities of the Candidate: Support consulting, design, engineering, and operations initiatives for client digital transformation needs. Collaborate with cross-functional teams to deliver structured business solutions. Assist in project tracking,",
+      "id": "portal-cb90026775b5",
+      "firstSeen": "2026-12-22T14:58:56+05:30",
+      "lastSeen": "2026-12-22T14:58:56+05:30"
+    },
+    {
+      "org": "DBS Bank",
+      "post": "DBIL 2027 Management Associate Programme",
+      "title": "DBIL 2027 Management Associate Programme",
+      "sector": "private",
+      "track": "private",
+      "eligibility": "Fresher OK — the listing says 0 to 4 Yrs",
+      "experienceText": "0 to 4 Yrs",
+      "experienceMinYears": 0.0,
+      "experienceSource": "listing",
+      "experienceNote": "Fresher OK — the listing says 0 to 4 Yrs",
+      "checkedVia": null,
+      "pay": null,
+      "payLakh": null,
+      "payMinLakh": null,
+      "payMaxLakh": null,
+      "payStated": false,
+      "trust": "verified",
+      "trustWhy": "dbs",
+      "website": null,
+      "checked": false,
+      "locations": [
+        "Mumbai City"
+      ],
+      "link": "https://www.shine.com/jobs/dbil-management-associate-programme/dbs-bank/20358893",
+      "source": "Shine",
+      "sourceType": "portal",
+      "fit": 30,
+      "fitWhy": [
+        "MBA eligible",
+        "private",
+        "pay not listed",
+        "verified employer",
+        "fresher OK"
+      ],
+      "status": "open",
+      "postedAt": null,
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "curated": false,
+      "kind": "portal",
+      "summary": null,
+      "id": "portal-d3b88c4cc13d",
+      "firstSeen": "2026-12-22T14:58:56+05:30",
+      "lastSeen": "2026-12-22T14:58:56+05:30"
+    },
+    {
       "org": "Wipro Limited",
       "post": "Management Trainee",
       "title": "Management Trainee",
@@ -11616,7 +11712,7 @@
       "summary": "Wipro is hiring for the Role of Management Trainee! Responsibilities of the Candidate: Support cash management and operational transformation initiatives. Assist cross-functional teams with analysis, documentation, and process tracking. Coordinate with internal stakeholders to meet operational and client targets. <l",
       "id": "portal-b67088bfe289",
       "firstSeen": "2026-12-21T15:03:24+05:30",
-      "lastSeen": "2026-12-21T15:03:24+05:30"
+      "lastSeen": "2026-12-22T14:58:56+05:30"
     },
     {
       "org": "Exide Industries Limited",
@@ -11667,7 +11763,7 @@
       "summary": "Job Summary We are looking for a motivated and enthusiastic HR Management Trainee (Batch of 2026 / 2027) to join our Human Resources team. The candidate will receive hands-on training and practical exposure to various HR functions, including recruitment, onboarding, employee engagement, HR operations, attendance",
       "id": "portal-e35e0331da66",
       "firstSeen": "2026-12-19T13:58:50+05:30",
-      "lastSeen": "2026-12-21T15:03:24+05:30"
+      "lastSeen": "2026-12-22T14:58:56+05:30"
     },
     {
       "org": "Bajaj Finserv",
@@ -11717,7 +11813,7 @@
       "summary": null,
       "id": "portal-f9e564acb70d",
       "firstSeen": "2026-12-18T14:13:23+05:30",
-      "lastSeen": "2026-12-21T15:03:24+05:30"
+      "lastSeen": "2026-12-22T14:58:56+05:30"
     },
     {
       "org": "acer biomedicals llp",
@@ -11766,7 +11862,7 @@
       "summary": null,
       "id": "portal-5ea5f57bc265",
       "firstSeen": "2026-12-14T23:27:38+05:30",
-      "lastSeen": "2026-12-21T15:03:24+05:30"
+      "lastSeen": "2026-12-22T14:58:56+05:30"
     },
     {
       "org": "nuvama group",
@@ -11815,7 +11911,7 @@
       "summary": null,
       "id": "portal-e133ac919231",
       "firstSeen": "2026-12-10T22:50:00+05:30",
-      "lastSeen": "2026-12-21T15:03:24+05:30"
+      "lastSeen": "2026-12-22T14:58:56+05:30"
     },
     {
       "org": "The Indian Hotels Company Limited (IHCL)",
@@ -12111,7 +12207,7 @@
       "summary": null,
       "id": "portal-ec7a817dd7ae",
       "firstSeen": "2026-12-04T09:03:22+05:30",
-      "lastSeen": "2026-12-21T15:03:24+05:30"
+      "lastSeen": "2026-12-22T14:58:56+05:30"
     },
     {
       "org": "Genpact",
@@ -12552,59 +12648,9 @@
       "id": "portal-79c17d627215",
       "firstSeen": "2026-11-25T17:11:00+05:30",
       "lastSeen": "2026-11-25T17:11:00+05:30"
-    },
-    {
-      "org": "DBS Bank",
-      "post": "DBIL 2027 Management Associate Programme",
-      "title": "DBIL 2027 Management Associate Programme",
-      "sector": "private",
-      "track": "private",
-      "eligibility": "Fresher OK — the listing says entry level",
-      "experienceText": "entry level",
-      "experienceMinYears": 0.0,
-      "experienceSource": "listing",
-      "experienceNote": "Fresher OK — the listing says entry level",
-      "checkedVia": "page",
-      "pay": null,
-      "payLakh": null,
-      "payMinLakh": null,
-      "payMaxLakh": null,
-      "payStated": false,
-      "trust": "verified",
-      "trustWhy": "dbs",
-      "website": null,
-      "checked": true,
-      "locations": [
-        "Mumbai",
-        "Maharashtra",
-        "India"
-      ],
-      "link": "https://in.linkedin.com/jobs/view/dbil-2027-management-associate-programme-at-dbs-bank-4492780471",
-      "source": "LinkedIn",
-      "sourceType": "portal",
-      "fit": 30,
-      "fitWhy": [
-        "MBA eligible",
-        "private",
-        "pay not listed",
-        "verified employer",
-        "fresher OK",
-        "listing opened and checked"
-      ],
-      "status": "open",
-      "postedAt": "2026-11-20",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "curated": false,
-      "kind": "portal",
-      "summary": "About The Programme The Management Associate program is a structured development program designed to cultivate future leaders within DBS. This role provides the opportunity to gain broad exposure, contributing to key initiatives and projects while developing essential business skills. Successful candidates demonstrate",
-      "id": "portal-1e436ccbbabd",
-      "firstSeen": "2026-11-21T15:39:14+05:30",
-      "lastSeen": "2026-11-24T18:23:51+05:30"
     }
   ],
-  "portalAt": "2026-12-21T15:03:24+05:30",
+  "portalAt": "2026-12-22T14:58:56+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -12619,13 +12665,13 @@
     },
     {
       "name": "Glassdoor",
-      "ok": true,
-      "fetched": 30,
-      "errors": 1,
+      "ok": false,
+      "fetched": 0,
+      "errors": 2,
       "error": "blocked (cloudflare: just a moment)",
-      "state": "partial",
-      "reason": "some queries failed",
-      "scanned": 30
+      "state": "blocked",
+      "reason": "cloudflare: just a momen",
+      "scanned": 0
     },
     {
       "name": "Naukri",
@@ -12650,12 +12696,12 @@
     {
       "name": "Unstop",
       "ok": true,
-      "fetched": 355,
+      "fetched": 358,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 355
+      "scanned": 358
     },
     {
       "name": "LinkedIn",
@@ -12691,7 +12737,7 @@
       "name": "TimesJobs",
       "ok": false,
       "fetched": 0,
-      "errors": 4,
+      "errors": 3,
       "error": "blocked (listing loads client-side)",
       "state": "blocked",
       "reason": "listing loads client-sid",
