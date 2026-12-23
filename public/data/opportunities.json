@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-12-22T14:58:49+05:30",
+  "discoveredAt": "2026-12-23T14:32:33+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,178 @@
     }
   ],
   "discovered": [
+    {
+      "id": "752a9ae5103300f4",
+      "org": "RBI",
+      "post": "RBI Grade A Last Date 24 December, Only 2 Days Left to Apply 40 - Career Power",
+      "title": "RBI Grade A Apply Online 2026 Last Date 24 December, Only 2 Days Left to Apply for 40 Posts - Career Power",
+      "track": "general",
+      "sector": "regulator",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VRDFaUERCb0l5OVRWMEpuVlRwQjRHMXQyalFKZWJFT0J5U2gxVVNMVFNhVW1PbmxKRFlud0twMGRkTHJDWVJDWkJfM1p1UllZeUVCSGVDNVlnaTJwbE9MT3NfUDZhazNhTW9YTmtR?oc=5",
+      "source": "News · grade A regulator",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: grade a",
+        "regulator"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-23",
+      "firstSeen": "2026-12-23T14:32:33+05:30",
+      "curated": false
+    },
+    {
+      "id": "d723b2e8f7fe8bce",
+      "org": "Bank of Maharashtra",
+      "post": "Bank of Maharashtra : 500 Generalist Officer Scale II - Sakshi Education",
+      "title": "Bank of Maharashtra Recruitment 2026: 500 Generalist Officer Scale II Posts - Sakshi Education",
+      "track": "general",
+      "sector": "bank",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTFZ5YThHQV9Ja2VPTmpWbXRMR1F2WnBmel8xZl91ZHk1NC1uaVFubGRxQW9qNUpsUXJuUC04RWYxc0hMMHRRdG8wQVJFbHVEVnhBcTA3QUFDb1ZNeFRPeEtLakloSF9nck9VcVpxdDVVS19UbWFXdm5SOVJkMXB3SmMtREFSdTAxdk85Q3V2VEwyYU5vNmlzdWl2MzJ5WnlyMF9oSGR6Y3NtdklUeWdENElUT0QxMVhITGFwYmJJcXRmRDVtcUUxSkNJczlvbGpPSUkyVlVydk5ZUDNhcjJ0Y3RTZkdKRThvb3pTMQ?oc=5",
+      "source": "News · grade A regulator",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: officer",
+        "bank"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-15",
+      "firstSeen": "2026-12-23T14:32:33+05:30",
+      "curated": false
+    },
+    {
+      "id": "3358714ce8334f7f",
+      "org": "APPSC",
+      "post": "APPSC Hostel Welfare Officer Exam Date , Check Schedule 97 Grade 2 - Career Power",
+      "title": "APPSC Hostel Welfare Officer Exam Date 2026, Check Schedule for 97 Grade 2 Post - Career Power",
+      "track": "state",
+      "sector": "state",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUWJqUjc2Nm1SMnNLa3UwTzhJYnlxWUNJaHhtMEZkanVpRDF0b210M09JaVlleXhXRi04T0ZHQWhDd3lJOXkzcHlhT2k0d0JlNkFUU1dWV2YxUlhWTTRKNGo1cXFqQjNCLWc5a3hleExBbDdaeHdqSXJIZjNQbTJ3X3ZYaw?oc=5",
+      "source": "News · APPSC",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: officer",
+        "state"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-19",
+      "firstSeen": "2026-12-23T14:32:33+05:30",
+      "curated": false
+    },
+    {
+      "id": "7372035b102ac213",
+      "org": "GPSC",
+      "post": "GPSC Opt- Provisional List - Download Medical Officer, Insurance Medical Officer & Tutor PDF",
+      "title": "GPSC Opt-Out Provisional List 2026 Out - Download Medical Officer, Insurance Medical Officer & Tutor PDF",
+      "track": "general",
+      "sector": "insurance",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/gpsc-opt-out-medical-officer-tutor-provisional-list-2026-3093457",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 55,
+      "fitWhy": [
+        "role: officer",
+        "insurance"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-23",
+      "firstSeen": "2026-12-23T14:32:33+05:30",
+      "curated": false
+    },
+    {
+      "id": "342aafa5f102d06a",
+      "org": "IRCTC Consultant",
+      "post": "IRCTC Consultant",
+      "title": "IRCTC Consultant Recruitment 2026 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/irctc-consultant-recruitment-2026-3093455",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: consultant"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-23",
+      "firstSeen": "2026-12-23T14:32:33+05:30",
+      "curated": false
+    },
+    {
+      "id": "ff08779177360084",
+      "org": "Department of Sports Consultant",
+      "post": "Department of Sports Consultant",
+      "title": "Department of Sports Consultant Recruitment 2026 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/department-of-sports-consultant-secretarial-recruitment-2026-3093435",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: consultant"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-23",
+      "firstSeen": "2026-12-23T14:32:33+05:30",
+      "curated": false
+    },
+    {
+      "id": "e4c63e20b89455b5",
+      "org": "Delhi",
+      "post": "Delhi High Court Retired Officer/Official – Apply Offline",
+      "title": "Delhi High Court Retired Officer/Official Recruitment 2026 – Apply Offline",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/delhi-high-court-retired-officer-official-contract-recruitment-2026-3093425",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-23",
+      "firstSeen": "2026-12-23T14:32:33+05:30",
+      "curated": false
+    },
     {
       "id": "839577146ecdb81d",
       "org": "EXIM",
@@ -11152,177 +11324,6 @@
       "publishedAt": "2026-10-13",
       "firstSeen": "2026-10-27T13:50:14+05:30",
       "curated": false
-    },
-    {
-      "id": "e6a13ba1902daed3",
-      "org": "NHPC Consultant",
-      "post": "NHPC Consultant – Apply Offline",
-      "title": "NHPC Consultant Recruitment 2026 – Apply Offline",
-      "track": "general",
-      "sector": "psu",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/nhpc-consultant-recruitment-2026-apply-offline-3075928",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 55,
-      "fitWhy": [
-        "role: consultant",
-        "psu"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-27",
-      "firstSeen": "2026-10-27T13:50:14+05:30",
-      "curated": false
-    },
-    {
-      "id": "412be646cea6a44e",
-      "org": "CSKHPKV Young Professional I",
-      "post": "CSKHPKV Young Professional I – Apply Offline",
-      "title": "CSKHPKV Young Professional I Recruitment 2026 – Apply Offline",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/cskhpkv-young-professional-i-recruitment-2026-apply-offline-3075920",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: young professional"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-27",
-      "firstSeen": "2026-10-27T13:50:14+05:30",
-      "curated": false
-    },
-    {
-      "id": "e98cc07c6c96dd15",
-      "org": "AIIMS Nagpur",
-      "post": "AIIMS Nagpur – 6 Technologist, Technical Officer and More",
-      "title": "AIIMS Nagpur Recruitment 2026 – Apply Online for 6 Technologist, Technical Officer and More Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/aiims-nagpur-recruitment-2026-apply-online-for-6-technologist-technical-officer-and-more-posts-3075916",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-27",
-      "firstSeen": "2026-10-27T13:50:14+05:30",
-      "curated": false
-    },
-    {
-      "id": "e454ff6915407c3e",
-      "org": "ISRO DOS Accounts Officer",
-      "post": "ISRO DOS Accounts Officer – Apply Offline",
-      "title": "ISRO DOS Accounts Officer Recruitment 2026 – Apply Offline",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/isro-dos-accounts-officer-recruitment-2026-apply-offline-3075910",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-27",
-      "firstSeen": "2026-10-27T13:50:14+05:30",
-      "curated": false
-    },
-    {
-      "id": "a47d26826caed5b5",
-      "org": "NABCONS",
-      "post": "NABCONS : 2 Associate Project Consultant , Salary Up to Rs 75,000 Per Month; Apply by October 25 - Sakshi Education",
-      "title": "NABCONS Recruitment 2026: 2 Associate Project Consultant Vacancies, Salary Up to Rs 75,000 Per Month; Apply by October 25 - Sakshi Education",
-      "track": "agri",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV1BzMjllbUtVT1pkNUZPT0hTRHFsMXluVEpYODhaajdfNGlfZzhLNmZxYjljNW9sVFFXdzBNOXJNd2NWdU8ydzk2X0FMRlRqMVVfT2NFOUdkV0ZTVk1ZMXV2bmtxVV95bXBFbGo0S1k2WWx5VXhDOUVfd0I5RHdnYjQ0UnlhNzE4YWNqamd6OFdvcC1ja1hqRnhVNjNmdG1rdENxbmd4bVJTcUxLSTgtam9RRE9aTGhYdjl3a0tLdzlpUkxVS1Z5S0Q2alB6SW8?oc=5",
-      "source": "News · NABARD / agriculture officer",
-      "sourceType": "news",
-      "fit": 40,
-      "fitWhy": [
-        "role: consultant"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-24",
-      "firstSeen": "2026-10-26T13:35:58+05:30",
-      "curated": false
-    },
-    {
-      "id": "b74df391be1bceb1",
-      "org": "NITI Aayog Protocol Officer",
-      "post": "NITI Aayog Protocol Officer – Apply Offline",
-      "title": "NITI Aayog Protocol Officer Recruitment 2026 – Apply Offline",
-      "track": "general",
-      "sector": "central",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/niti-aayog-protocol-officer-recruitment-2026-apply-offline-3075707",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 55,
-      "fitWhy": [
-        "role: officer",
-        "central"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-26",
-      "firstSeen": "2026-10-26T13:35:58+05:30",
-      "curated": false
-    },
-    {
-      "id": "a67cc4ce4739072e",
-      "org": "NITI Aayog Assistant Welfare Officer",
-      "post": "NITI Aayog Assistant Welfare Officer – Apply Offline",
-      "title": "NITI Aayog Assistant Welfare Officer Recruitment 2026 – Apply Offline",
-      "track": "general",
-      "sector": "central",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/niti-aayog-assistant-welfare-officer-recruitment-2026-apply-offline-3075705",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 55,
-      "fitWhy": [
-        "role: officer",
-        "central"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-26",
-      "firstSeen": "2026-10-26T13:35:58+05:30",
-      "curated": false
     }
   ],
   "discoverBaseline": false,
@@ -11423,7 +11424,7 @@
       "summary": "Truva - Valuation Analyst 0 - 3 yrs 16-18 LPA Mumbai/Bangalore Posted 1 day ago Valuation Data Analytics Market Research + 1 Posted 1 day ago",
       "id": "portal-bff8fde38b29",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-22T14:58:56+05:30"
+      "lastSeen": "2026-12-23T14:32:40+05:30"
     },
     {
       "org": "Sanjay Saraf Educational Institute Pvt Ltd (SSEI)",
@@ -11521,6 +11522,56 @@
       "lastSeen": "2026-12-13T22:05:42+05:30"
     },
     {
+      "org": "Morpheus Human Consulting Pvt Ltd",
+      "post": "Trading Analyst",
+      "title": "Trading Analyst",
+      "sector": "private",
+      "track": "private",
+      "eligibility": "Fresher OK — the listing says 0 Yrs",
+      "experienceText": "0 Yrs",
+      "experienceMinYears": 0.0,
+      "experienceSource": "listing",
+      "experienceNote": "Fresher OK — the listing says 0 Yrs",
+      "checkedVia": null,
+      "pay": "₹7–14 LPA",
+      "payLakh": 7.0,
+      "payMinLakh": 7.0,
+      "payMaxLakh": 14.0,
+      "payStated": true,
+      "trust": "unverified",
+      "trustWhy": null,
+      "website": null,
+      "checked": false,
+      "locations": [
+        "Bhiwandi",
+        "Kalyan",
+        "Thane",
+        "Mumbai City",
+        "Navi Mumbai"
+      ],
+      "link": "https://www.shine.com/jobs/trading-analyst/morpheus-human-consulting-pvt-ltd/20388292",
+      "source": "Shine",
+      "sourceType": "portal",
+      "fit": 35,
+      "fitWhy": [
+        "private",
+        "pay ₹7–14 LPA",
+        "employer not in the known list",
+        "fresher OK"
+      ],
+      "status": "open",
+      "postedAt": null,
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "curated": false,
+      "kind": "portal",
+      "summary": null,
+      "id": "portal-0ea17ffd1bd6",
+      "firstSeen": "2026-12-23T14:32:40+05:30",
+      "lastSeen": "2026-12-23T14:32:40+05:30"
+    },
+    {
       "org": "Staunch Jobs",
       "post": "Working Capital Analyst",
       "title": "Working Capital Analyst",
@@ -11616,7 +11667,7 @@
       "summary": "Wipro is hiring for the Role of Management Trainee! Responsibilities of the Candidate: Support consulting, design, engineering, and operations initiatives for client digital transformation needs. Collaborate with cross-functional teams to deliver structured business solutions. Assist in project tracking,",
       "id": "portal-cb90026775b5",
       "firstSeen": "2026-12-22T14:58:56+05:30",
-      "lastSeen": "2026-12-22T14:58:56+05:30"
+      "lastSeen": "2026-12-23T14:32:40+05:30"
     },
     {
       "org": "DBS Bank",
@@ -11663,7 +11714,7 @@
       "summary": null,
       "id": "portal-d3b88c4cc13d",
       "firstSeen": "2026-12-22T14:58:56+05:30",
-      "lastSeen": "2026-12-22T14:58:56+05:30"
+      "lastSeen": "2026-12-23T14:32:40+05:30"
     },
     {
       "org": "Wipro Limited",
@@ -11712,7 +11763,7 @@
       "summary": "Wipro is hiring for the Role of Management Trainee! Responsibilities of the Candidate: Support cash management and operational transformation initiatives. Assist cross-functional teams with analysis, documentation, and process tracking. Coordinate with internal stakeholders to meet operational and client targets. <l",
       "id": "portal-b67088bfe289",
       "firstSeen": "2026-12-21T15:03:24+05:30",
-      "lastSeen": "2026-12-22T14:58:56+05:30"
+      "lastSeen": "2026-12-23T14:32:40+05:30"
     },
     {
       "org": "Exide Industries Limited",
@@ -11763,7 +11814,7 @@
       "summary": "Job Summary We are looking for a motivated and enthusiastic HR Management Trainee (Batch of 2026 / 2027) to join our Human Resources team. The candidate will receive hands-on training and practical exposure to various HR functions, including recruitment, onboarding, employee engagement, HR operations, attendance",
       "id": "portal-e35e0331da66",
       "firstSeen": "2026-12-19T13:58:50+05:30",
-      "lastSeen": "2026-12-22T14:58:56+05:30"
+      "lastSeen": "2026-12-23T14:32:40+05:30"
     },
     {
       "org": "Bajaj Finserv",
@@ -11813,7 +11864,7 @@
       "summary": null,
       "id": "portal-f9e564acb70d",
       "firstSeen": "2026-12-18T14:13:23+05:30",
-      "lastSeen": "2026-12-22T14:58:56+05:30"
+      "lastSeen": "2026-12-23T14:32:40+05:30"
     },
     {
       "org": "acer biomedicals llp",
@@ -11862,7 +11913,7 @@
       "summary": null,
       "id": "portal-5ea5f57bc265",
       "firstSeen": "2026-12-14T23:27:38+05:30",
-      "lastSeen": "2026-12-22T14:58:56+05:30"
+      "lastSeen": "2026-12-23T14:32:40+05:30"
     },
     {
       "org": "nuvama group",
@@ -11911,7 +11962,7 @@
       "summary": null,
       "id": "portal-e133ac919231",
       "firstSeen": "2026-12-10T22:50:00+05:30",
-      "lastSeen": "2026-12-22T14:58:56+05:30"
+      "lastSeen": "2026-12-23T14:32:40+05:30"
     },
     {
       "org": "The Indian Hotels Company Limited (IHCL)",
@@ -12207,7 +12258,7 @@
       "summary": null,
       "id": "portal-ec7a817dd7ae",
       "firstSeen": "2026-12-04T09:03:22+05:30",
-      "lastSeen": "2026-12-22T14:58:56+05:30"
+      "lastSeen": "2026-12-23T14:32:40+05:30"
     },
     {
       "org": "Genpact",
@@ -12650,7 +12701,7 @@
       "lastSeen": "2026-11-25T17:11:00+05:30"
     }
   ],
-  "portalAt": "2026-12-22T14:58:56+05:30",
+  "portalAt": "2026-12-23T14:32:40+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -12686,12 +12737,12 @@
     {
       "name": "Foundit",
       "ok": true,
-      "fetched": 313,
+      "fetched": 319,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 313
+      "scanned": 319
     },
     {
       "name": "Unstop",
@@ -12706,12 +12757,12 @@
     {
       "name": "LinkedIn",
       "ok": true,
-      "fetched": 90,
-      "errors": 1,
-      "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
-      "state": "partial",
-      "reason": "some queries failed",
-      "scanned": 90
+      "fetched": 100,
+      "errors": 0,
+      "error": null,
+      "state": "ok",
+      "reason": null,
+      "scanned": 100
     },
     {
       "name": "Internshala",
@@ -12737,7 +12788,7 @@
       "name": "TimesJobs",
       "ok": false,
       "fetched": 0,
-      "errors": 3,
+      "errors": 2,
       "error": "blocked (listing loads client-side)",
       "state": "blocked",
       "reason": "listing loads client-sid",

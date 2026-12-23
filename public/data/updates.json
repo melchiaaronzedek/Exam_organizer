@@ -1,59 +1,59 @@
 {
-  "updatedAt": "2026-12-22T14:56:36+05:30",
+  "updatedAt": "2026-12-23T14:30:27+05:30",
   "baseline": false,
   "updates": [
     {
-      "id": "926b95d02f4c9297",
+      "id": "b531809221f0399a",
       "examId": "iocl-marketing-officer-2026",
-      "title": "**Recruitment of Quality Control Officers, 2017 - Call-letters for Personal Interview**",
-      "url": "http://180.179.13.165/ioclqcinterlive2018/QCLogin.aspx#no-back-button",
+      "title": "Click here to check your result",
+      "url": "https://www.iocrefrecruit.in/iocrefrecruit/print-result",
       "source": "IOCL latest job openings",
       "publishedAt": null,
-      "firstSeen": "2026-12-22T14:56:36+05:30",
-      "kind": "interview",
-      "alsoIn": 2
-    },
-    {
-      "id": "ef3b46d6ed950e4e",
-      "examId": "iocl-marketing-officer-2026",
-      "title": "Check Your Short-listing Status for Final Interview for Post Code ECH-01",
-      "url": "http://180.179.13.165/IOCLRDECHFI18Live/Home2ECH.aspx",
-      "source": "IOCL latest job openings",
-      "publishedAt": null,
-      "firstSeen": "2026-12-22T14:56:36+05:30",
-      "kind": "interview",
-      "alsoIn": 3
-    },
-    {
-      "id": "7954f964f955a1c5",
-      "examId": "iocl-marketing-officer-2026",
-      "title": "Click here to Check Your Result",
-      "url": "https://www.iocrefrecruit.in/iocrefrecruit/admin_login.aspx#no-back-button",
-      "source": "IOCL latest job openings",
-      "publishedAt": null,
-      "firstSeen": "2026-12-22T14:56:36+05:30",
+      "firstSeen": "2026-12-23T14:30:27+05:30",
       "kind": "result",
       "alsoIn": 2
     },
     {
-      "id": "702e9d1fe74a9ee9",
+      "id": "f45d2cb9fe8850bd",
       "examId": "iocl-marketing-officer-2026",
-      "title": "Check Your Short-listing Status for Interview for Post Code MCH-01",
-      "url": "http://180.179.13.165/IOCLRDMCHINTCALTR/HomeMCH.aspx",
+      "title": "**Recruitment of Quality Control Officers, 2017 - Call-letters for Personal Interview**",
+      "url": "http://180.179.13.165/IOCLDELHICLTR17live/login.aspx#no-back-button",
       "source": "IOCL latest job openings",
       "publishedAt": null,
-      "firstSeen": "2026-12-22T14:56:36+05:30",
+      "firstSeen": "2026-12-23T14:30:27+05:30",
       "kind": "interview",
       "alsoIn": 2
     },
     {
-      "id": "47b93a3159a70187",
+      "id": "5506fe01b6c099fa",
+      "examId": "iocl-marketing-officer-2026",
+      "title": "Check Your Short-listing Status for Final Interview for Post Code IBT-01 (Industrial Biotechnology Discipline)",
+      "url": "http://180.179.13.165/ioclrdibtfinal18/Home2IBT.aspx",
+      "source": "IOCL latest job openings",
+      "publishedAt": null,
+      "firstSeen": "2026-12-23T14:30:27+05:30",
+      "kind": "interview",
+      "alsoIn": 3
+    },
+    {
+      "id": "9accd56b1c132795",
+      "examId": "iocl-marketing-officer-2026",
+      "title": "Check Your Short-listing Status for Interview for Post Code ECH-01",
+      "url": "http://180.179.13.165/ioclrdechlive/HomeECH.aspx",
+      "source": "IOCL latest job openings",
+      "publishedAt": null,
+      "firstSeen": "2026-12-23T14:30:27+05:30",
+      "kind": "interview",
+      "alsoIn": 2
+    },
+    {
+      "id": "0c049c5288a83106",
       "examId": "pfrda-grade-a-2026",
       "title": "Recruitment of Grade A (Assistant...",
-      "url": "https://www.pfrda.org.in/en/web/pfrda/w/recruitment-of-grade-a-assistant-manager-2026-information-handout-for-phase-ii",
+      "url": "http://ibpsreg.ibps.in/pfrdajul26/oecla_nov26/login.php?appid=4e5b9d7c7360448fd110dbb610d4b684",
       "source": "PFRDA careers",
       "publishedAt": null,
-      "firstSeen": "2026-12-22T14:56:36+05:30",
+      "firstSeen": "2026-12-23T14:30:27+05:30",
       "kind": "other",
       "alsoIn": 2
     },
@@ -90,7 +90,7 @@
       "firstSeen": "2026-12-21T15:01:10+05:30",
       "publisher": "India Today",
       "kind": "answer-key",
-      "alsoIn": 3
+      "alsoIn": 4
     },
     {
       "id": "ddc6ef89e2bec968",
@@ -126,6 +126,18 @@
       "firstSeen": "2026-12-22T14:56:36+05:30",
       "publisher": "PW",
       "kind": "answer-key",
+      "alsoIn": 1
+    },
+    {
+      "id": "07cc957b68cbb5bf",
+      "examId": "appsc-group1-2026",
+      "title": "APPSC Group 2 Recruitment 2026, Apply Online for 720 Posts, Last Date Today",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UcEpkd0hWdE5LcEUwNjZ5Y0FNeURickU3ZkpEM1diVm0yalBjNzdVMlQtaWsteXNEb2Q1dnVyZWVjZDB0S0otWTdrLWJ2UWc0TURxME5kSjh3X1dqb1ZXZlBzNVF4N2lwOTFR?oc=5",
+      "source": "APPSC news (Google News)",
+      "publishedAt": "2026-12-21",
+      "firstSeen": "2026-12-23T14:30:27+05:30",
+      "publisher": "Adda247",
+      "kind": "notification",
       "alsoIn": 1
     },
     {
@@ -478,7 +490,7 @@
       "firstSeen": "2026-12-14T23:25:37+05:30",
       "publisher": "Hindustan Times",
       "kind": "admit-card",
-      "alsoIn": 5
+      "alsoIn": 6
     },
     {
       "id": "9eb0522259ce7ddd",
@@ -601,6 +613,18 @@
       "alsoIn": 1
     },
     {
+      "id": "4e0beca64ce5d5c4",
+      "examId": "nicl-ao-2026",
+      "title": "NICL Assistant Mains Result 2026 @nationalinsurance.nic.co.in, Download PDF",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OYkZRQ2w2LVVGcjIwQzBuU21hV04tLXJRMHRrMzB4bDZWUEpIdmxvRmpIdUJWel9EU0QzVmFKN2FOT0RCS1EyQWFFSk0zUk41S1U3ek9MSUlSZXBlVldiNQ?oc=5",
+      "source": "NICL news (Google News)",
+      "publishedAt": "2026-12-14",
+      "firstSeen": "2026-12-23T14:30:27+05:30",
+      "publisher": "Adda247",
+      "kind": "result",
+      "alsoIn": 1
+    },
+    {
       "id": "6e3077747c603a3a",
       "examId": "cwc-am-general-2026",
       "title": "CWC Admit Card 2026 Out, Download Hall Ticket for Assistant Manager & Junior Executive Posts",
@@ -622,7 +646,7 @@
       "firstSeen": "2026-12-13T22:03:44+05:30",
       "publisher": "The Times of India",
       "kind": "admit-card",
-      "alsoIn": 10
+      "alsoIn": 11
     },
     {
       "id": "2434971a0cb1b434",
@@ -646,7 +670,7 @@
       "firstSeen": "2026-12-13T22:03:44+05:30",
       "publisher": "Jagran Josh",
       "kind": "admit-card",
-      "alsoIn": 11
+      "alsoIn": 12
     },
     {
       "id": "0e6625a459f9e817",
@@ -1020,7 +1044,7 @@
       "firstSeen": "2026-12-14T23:25:37+05:30",
       "publisher": "Jagran Josh",
       "kind": "notification",
-      "alsoIn": 6
+      "alsoIn": 7
     },
     {
       "id": "c0c50f6fe42823ae",
@@ -1116,7 +1140,7 @@
       "firstSeen": "2026-12-12T00:05:46+05:30",
       "publisher": "Moneycontrol.com",
       "kind": "admit-card",
-      "alsoIn": 13
+      "alsoIn": 14
     },
     {
       "id": "259cf6edb63f634e",
@@ -1128,7 +1152,7 @@
       "firstSeen": "2026-12-12T00:05:46+05:30",
       "publisher": "The Times of India",
       "kind": "admit-card",
-      "alsoIn": 10
+      "alsoIn": 11
     },
     {
       "id": "14a4d29ce7277def",
@@ -1556,7 +1580,7 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "PW",
       "kind": "result",
-      "alsoIn": 19
+      "alsoIn": 20
     },
     {
       "id": "5b6a2f3852de0200",
@@ -1592,6 +1616,18 @@
       "firstSeen": "2026-12-08T19:07:38+05:30",
       "publisher": "FreeJobAlert.Com",
       "kind": "notification",
+      "alsoIn": 1
+    },
+    {
+      "id": "647af9418e56ed37",
+      "examId": "appsc-group1-2026",
+      "title": "APPSC CCE Prelims Admit Card 2026 Out at appsc.gov.in, Download Combined Civil Examination Hall Ticket PDF",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xa0xHSjNJMjAtSHNLelA2QVRUeTlETWptQUl5X0prS0VZTktObENydkg1RHVzejRyQzBubDBZZjFTNno3WnBMdkpzSm5YWHB4NUV2cmdXd3p4SW9Pc1VOU1F3bENKY0xRZVY5cmtCYWFmd3FWQ0RzcGI0RUllOVk?oc=5",
+      "source": "APPSC exam news (Google News)",
+      "publishedAt": "2026-12-02",
+      "firstSeen": "2026-12-23T14:30:27+05:30",
+      "publisher": "Adda247",
+      "kind": "admit-card",
       "alsoIn": 1
     },
     {
@@ -2191,7 +2227,7 @@
       "firstSeen": "2026-11-16T15:35:46+05:30",
       "publisher": "Adda247",
       "kind": "cut-off",
-      "alsoIn": 35
+      "alsoIn": 36
     },
     {
       "id": "79d3780612ffde62",
@@ -2263,7 +2299,7 @@
       "firstSeen": "2026-11-12T15:40:06+05:30",
       "publisher": "Education Times",
       "kind": "result",
-      "alsoIn": 5
+      "alsoIn": 6
     },
     {
       "id": "faa0987318d8aa74",
@@ -2371,7 +2407,7 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "Hindustan Times",
       "kind": "result",
-      "alsoIn": 19
+      "alsoIn": 20
     },
     {
       "id": "77c410fd88914dc6",
@@ -2419,7 +2455,7 @@
       "firstSeen": "2026-11-11T15:17:10+05:30",
       "publisher": "Career Power",
       "kind": "notification",
-      "alsoIn": 37
+      "alsoIn": 38
     },
     {
       "id": "e59cba7045e0a07c",
@@ -2479,7 +2515,7 @@
       "firstSeen": "2026-11-10T15:47:33+05:30",
       "publisher": "Education Times",
       "kind": "admit-card",
-      "alsoIn": 147
+      "alsoIn": 152
     },
     {
       "id": "ebc9090c35be358f",
@@ -2491,7 +2527,7 @@
       "firstSeen": "2026-11-10T15:47:33+05:30",
       "publisher": "NDTV Profit",
       "kind": "admit-card",
-      "alsoIn": 12
+      "alsoIn": 13
     },
     {
       "id": "580045898f513c7d",
@@ -2755,7 +2791,7 @@
       "firstSeen": "2026-11-07T14:39:36+05:30",
       "publisher": "College Mentor",
       "kind": "answer-key",
-      "alsoIn": 10
+      "alsoIn": 11
     },
     {
       "id": "bd548f66b21a09a9",
@@ -2803,7 +2839,7 @@
       "firstSeen": "2026-11-05T15:17:19+05:30",
       "publisher": "The Times of India",
       "kind": "answer-key",
-      "alsoIn": 64
+      "alsoIn": 67
     },
     {
       "id": "937f4a42e9d47e46",
@@ -2851,7 +2887,7 @@
       "firstSeen": "2026-11-05T15:17:19+05:30",
       "publisher": "Education Times",
       "kind": "answer-key",
-      "alsoIn": 22
+      "alsoIn": 23
     },
     {
       "id": "1167ab9a721d953e",
@@ -2875,7 +2911,7 @@
       "firstSeen": "2026-11-15T15:18:27+05:30",
       "publisher": "Jagran Josh",
       "kind": "answer-key",
-      "alsoIn": 23
+      "alsoIn": 24
     },
     {
       "id": "f36e2628e88e958e",
@@ -3259,7 +3295,7 @@
       "firstSeen": "2026-11-03T15:26:47+05:30",
       "publisher": "Jagran Josh",
       "kind": "exam-date",
-      "alsoIn": 50
+      "alsoIn": 52
     },
     {
       "id": "8632c69031c36bde",
@@ -3367,7 +3403,7 @@
       "firstSeen": "2026-10-31T14:15:56+05:30",
       "publisher": "Jagran Josh",
       "kind": "notification",
-      "alsoIn": 29
+      "alsoIn": 30
     },
     {
       "id": "cd131c7f3cbf09be",
@@ -3583,7 +3619,7 @@
       "firstSeen": "2026-10-26T13:33:59+05:30",
       "publisher": "EdexLive",
       "kind": "notification",
-      "alsoIn": 39
+      "alsoIn": 40
     },
     {
       "id": "35c8768885fda087",
@@ -3618,42 +3654,6 @@
       "publishedAt": "2026-10-24",
       "firstSeen": "2026-12-07T17:28:49+05:30",
       "publisher": "PW",
-      "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "3031664320614f57",
-      "examId": "nicl-ao-2026",
-      "title": "NICL Assistant Mains Admit Card 2026 Out, Check Download Link, Shift, Reporting Time and Schedule",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11V043dHhRU2lPbHhNc2dYTThuTHlMNHQ5M0ZTSkdsTEhIOTVHV1BxWHhTSEI4bFpoYTZ1U2NtV1lKaG9XQVRwalJUTmMxeXlFOHM2N0NUNDJoYnlLRHpteW9VbENjZw?oc=5",
-      "source": "NICL news (Google News)",
-      "publishedAt": "2026-10-23",
-      "firstSeen": "2026-10-26T13:33:59+05:30",
-      "publisher": "Adda247",
-      "kind": "admit-card",
-      "alsoIn": 1
-    },
-    {
-      "id": "16f51cf82d7393ef",
-      "examId": "ssc-cgl-2026",
-      "title": "SSC CGL Shift Timings 2026 Released, Reporting Time, Gate Closing and Exam Time Table",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96MzNYQUtyOF9DaGphV3ZjZXp6SXI4cUtuaUNqVjFKc3RJNU90eWgtY2dyTWFvdXZ3STNlVE5ONXZfeGkwZ1B3STJYdW5YcU44bHFQSFIzQTk3Q2MzX1ZZXzdJRnJ5dnZoTGtzUA?oc=5",
-      "source": "SSC CGL Tier 2 news (Google News)",
-      "publishedAt": "2026-10-23",
-      "firstSeen": "2026-10-31T14:15:56+05:30",
-      "publisher": "Adda247",
-      "kind": "exam-date",
-      "alsoIn": 1
-    },
-    {
-      "id": "a90d7ddcb1dcf6d1",
-      "examId": "lic-hfl-mt-2026",
-      "title": "LIC HFL Apprentice Recruitment 2026 Opens for 232 Vacancies, Apply by November 1",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWDFMejJhVC1pRmEweklpZDBsZTNET2xXX1JGbmV4WWE4RVlUZElOakJnRlRka1dKLUFuQ1BTOWRoU2tmQlpCTVlkTWdWUHFKaERHZW1XYXZwYURaSVFIZFJQQ21QUmVGWmFXR29tNVV1NFlqZ1VmejJVMkg5clRRWHNsSEp6WGc3U1pNdDEySDMtckdjcURVenVfWFNxV2dKalp6a2h3NUNtOHMyQU1kWE5mZUtlUQ?oc=5",
-      "source": "LIC HFL news (Google News)",
-      "publishedAt": "2026-10-23",
-      "firstSeen": "2026-11-01T15:06:45+05:30",
-      "publisher": "The Impressive Times",
       "kind": "notification",
       "alsoIn": 1
     }
