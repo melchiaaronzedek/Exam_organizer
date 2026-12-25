@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-12-24T14:45:43+05:30",
+  "discoveredAt": "2026-12-25T14:56:59+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,203 @@
     }
   ],
   "discovered": [
+    {
+      "id": "d621a69da3ba0e59",
+      "org": "SEBI",
+      "post": "SEBI : 184 Officer Grade A open graduates and professionals - BusinessLine",
+      "title": "SEBI recruitment: 184 Officer Grade A posts open for graduates and professionals - BusinessLine",
+      "track": "general",
+      "sector": "regulator",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQVdPZTlLMDZOVDBzU21JTVhBRF9reWhLbEhsZUhNeFFHWVFuSlBwYmdnc1RmTW04UzFqYlNJR0xIRjFRQkh0UHB0Z1pMQTNIOHJiVTE5YmVMOUk3cl90OHBEQVlHRFRKbkZpWHFJN2NleVpEZGdFbnVKMHBDQzNWQ3ZiUHF2YVhreFl3bFR4MkVQWC1HRUJHTVltX2Q5aGxBY3lSVmJRSVFJeEFiZlZudXFSM29ZODhYa0RmeVBPcW9hU1JWYlpFckRXQlpEdlAtNWJrM0dCV0Qxbl9jTmpRbNIB5wFBVV95cUxPRldEOTQtbEhVTFYyRWNTc3R6UW9sdW1IUWxHNXdWblFSQkdIelhObmIyZ3poMVNCNnpEQWFiS19DTjF6Z1R4V0VwaGE3bVZiMVF3MjJLX0gtczhFbjZHN3lBUkJuZVZGUVo1ZXVmckJqR2N3c2oyUUdLYy1yeHo2VUVMR0czNWNseXZPYTI2S29rWG1kUFhyRWVjWG9lMlFQbjhWX3lmVU9OUkUzVlNwaWc1cnhIWTJwRldFSHpVX0ZWakxDaUNDNnp0eEttMkhKclBlNmZZNGYwYzgzd0FsbXN1WHRwU1k?oc=5",
+      "source": "News · grade A regulator",
+      "sourceType": "news",
+      "fit": 70,
+      "fitWhy": [
+        "role: grade a",
+        "graduate eligible",
+        "regulator"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-25",
+      "firstSeen": "2026-12-25T14:56:59+05:30",
+      "curated": false
+    },
+    {
+      "id": "634ffc215f5a0e8f",
+      "org": "Indian Navy SSC Officer",
+      "post": "Indian Navy SSC Officer , 270 - Adda247",
+      "title": "Indian Navy SSC Officer Recruitment 2026 Out, Apply Online for 270 Posts - Adda247",
+      "track": "general",
+      "sector": "central",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oZmplc0QydVVreWQ0bzFUQmlmaTNBQmMxeFZ6bHRPb2NDUncwZ2lndHItWFdVVG5tVE5aTjBzbzdwOF9qbExCTmw3ZWo3THA0Tzg5YkE0dFVKcU5rNFJIbWtvaUswcXYzRzVYVXpUTnFtMWhiSTdUTHRpUzZNS0k?oc=5",
+      "source": "News · UPSC / SSC recruitment",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: officer",
+        "central"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-24",
+      "firstSeen": "2026-12-25T14:56:59+05:30",
+      "curated": false
+    },
+    {
+      "id": "8d4a80e426eb8977",
+      "org": "WMD Uttarakhand",
+      "post": "WMD Uttarakhand – 5 Consultant, Hydro-Geologist and More",
+      "title": "WMD Uttarakhand Recruitment 2026 – Apply Online for 5 Consultant, Hydro-Geologist and More Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/wmd-uttarakhand-recruitment-2026-consultant-hydro-geologist-3094204",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: consultant"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-24",
+      "firstSeen": "2026-12-25T14:56:59+05:30",
+      "curated": false
+    },
+    {
+      "id": "c21e3eb026be62d2",
+      "org": "BOB",
+      "post": "BOB – 2 Deputy Chief Financial Officer, Deputy Chief Risk Officer",
+      "title": "BOB Recruitment 2026 – Apply Online for 2 Deputy Chief Financial Officer, Deputy Chief Risk Officer Posts",
+      "track": "general",
+      "sector": "bank",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/bob-recruitment-2026-deputy-chief-financial-officer-3094200",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 55,
+      "fitWhy": [
+        "role: officer",
+        "bank"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-24",
+      "firstSeen": "2026-12-25T14:56:59+05:30",
+      "curated": false
+    },
+    {
+      "id": "22d7074c5bd1390e",
+      "org": "NLSIU Student Welfare Officer",
+      "post": "NLSIU Student Welfare Officer",
+      "title": "NLSIU Student Welfare Officer Recruitment 2026 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/nlsiu-student-welfare-officer-recruitment-2026-3094186",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-24",
+      "firstSeen": "2026-12-25T14:56:59+05:30",
+      "curated": false
+    },
+    {
+      "id": "b6bab059cc7abe20",
+      "org": "Dhanlaxmi Bank",
+      "post": "Dhanlaxmi Bank – 3 Assistant Company Secretary, Assistant Manager and More",
+      "title": "Dhanlaxmi Bank Recruitment 2026 – Apply Online for 3 Assistant Company Secretary, Assistant Manager and More Posts",
+      "track": "general",
+      "sector": "bank",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/dhanlaxmi-bank-recruitment-2026-assistant-company-secretary-3094172",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 55,
+      "fitWhy": [
+        "role: assistant manager",
+        "bank"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-24",
+      "firstSeen": "2026-12-25T14:56:59+05:30",
+      "curated": false
+    },
+    {
+      "id": "f3585e005e28ac03",
+      "org": "ICSIL",
+      "post": "ICSIL – 36 Photographer, Assistant Information Officer",
+      "title": "ICSIL Recruitment 2026 – Apply Online for 36 Photographer, Assistant Information Officer Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/icsil-recruitment-2026-photographer-assistant-information-officer-aio-3094160",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-24",
+      "firstSeen": "2026-12-25T14:56:59+05:30",
+      "curated": false
+    },
+    {
+      "id": "52882a4b42caf339",
+      "org": "AIIMS",
+      "post": "AIIMS Bilaspur Assistant Blood Transfusion Officer",
+      "title": "AIIMS Bilaspur Assistant Blood Transfusion Officer Recruitment 2026 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/aiims-bilaspur-assistant-blood-transfusion-officer-recruitment-2026-3094156",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-24",
+      "firstSeen": "2026-12-25T14:56:59+05:30",
+      "curated": false
+    },
     {
       "id": "62e3e3c1bf477266",
       "org": "SEBI Grade A",
@@ -11134,207 +11331,14 @@
       "publishedAt": "2026-10-31",
       "firstSeen": "2026-10-31T14:18:11+05:30",
       "curated": false
-    },
-    {
-      "id": "f2e22db2913f1865",
-      "org": "IIIT Nagpur",
-      "post": "IIIT Nagpur – 10 Senior Officer, Student Counsellor and More",
-      "title": "IIIT Nagpur Recruitment 2026 – Apply Online for 10 Senior Officer, Student Counsellor and More Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/iiit-nagpur-recruitment-2026-apply-online-for-10-senior-officer-student-counsellor-and-more-posts-3077119",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-30",
-      "firstSeen": "2026-10-30T14:27:48+05:30",
-      "curated": false
-    },
-    {
-      "id": "e935194d184fb76f",
-      "org": "TPGL",
-      "post": "TPGL Chief Financial Officer cum Company Secretary – Apply Offline",
-      "title": "TPGL Chief Financial Officer cum Company Secretary Recruitment 2026 – Apply Offline",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/tpgl-chief-financial-officer-cfo-cum-company-recruitment-2026-3077100",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-30",
-      "firstSeen": "2026-10-30T14:27:48+05:30",
-      "curated": false
-    },
-    {
-      "id": "50ef478545d8f214",
-      "org": "ECHS Ajmer & Bhilwara",
-      "post": "ECHS Ajmer & Bhilwara – Apply Offline 5 Lab Technician, Medical Officer and More",
-      "title": "ECHS Ajmer & Bhilwara Recruitment 2026 – Apply Offline for 5 Lab Technician, Medical Officer and More Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/echs-ajmer-bhilwara-recruitment-2026-apply-offline-for-5-lab-technician-medical-officer-and-more-posts-3077096",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-30",
-      "firstSeen": "2026-10-30T14:27:48+05:30",
-      "curated": false
-    },
-    {
-      "id": "3f29d2f419a1b54a",
-      "org": "Prakasam DCCB Medical Officer",
-      "post": "Prakasam DCCB Medical Officer – Apply Offline",
-      "title": "Prakasam DCCB Medical Officer Recruitment 2026 – Apply Offline",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/prakasam-dccb-medical-officer-recruitment-2026-apply-offline-3077092",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-30",
-      "firstSeen": "2026-10-30T14:27:48+05:30",
-      "curated": false
-    },
-    {
-      "id": "999996209e96f8ce",
-      "org": "TISS Data Officer",
-      "post": "TISS Data Officer",
-      "title": "TISS Data Officer Recruitment 2026 – Apply Online",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/tiss-data-officer-recruitment-2026-3077077",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-30",
-      "firstSeen": "2026-10-30T14:27:48+05:30",
-      "curated": false
-    },
-    {
-      "id": "46fa6edccefd7cc3",
-      "org": "ECHS",
-      "post": "ECHS – Apply Offline 3 Dental Officer, Dental Hygienist and More",
-      "title": "ECHS Recruitment 2026 – Apply Offline for 3 Dental Officer, Dental Hygienist and More Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/echs-recruitment-2026-dental-officer-dental-hygienist-3077068",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-30",
-      "firstSeen": "2026-10-30T14:27:48+05:30",
-      "curated": false
-    },
-    {
-      "id": "3300f84c22867b39",
-      "org": "Rajdhani",
-      "post": "Rajdhani College Delhi Administrative Officer – - FreeJobAlert.Com",
-      "title": "Rajdhani College Delhi Administrative Officer Recruitment 2026 – Apply Online - FreeJobAlert.Com",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORTNGdkM5MG1tR0ZNeWFTWFkwTUtDa2JxQzJBOHpMSjN4MWZ5azJMVlc4dE9BVWo2ZERTY3hkbVZTSHBpZFVNWERpTlVoelc1UXlYNWNyQ3FLZDB3Q21ZUHRxWTZpZnZrOWNIcmpqeFp3ZWtPc1ZiaGwtX05PeWNkYmlwSnBKRi1CRjlneUdyNENITjhrRWpGVF92eXVnSGwtaFRkVkNmS1FFQ2t4dDRlX0xSc192VUVDMFlFT0RR?oc=5",
-      "source": "News · administrative officer",
-      "sourceType": "news",
-      "fit": 40,
-      "fitWhy": [
-        "role: administrative officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-26",
-      "firstSeen": "2026-10-29T14:22:08+05:30",
-      "curated": false
-    },
-    {
-      "id": "0898d64d08b994db",
-      "org": "TGPSC",
-      "post": "TGPSC : 102 Statistical Officer ; applications open October 30 - EdexLive",
-      "title": "TGPSC Recruitment 2026: Notification out for 102 Statistical Officer posts; applications open October 30 - EdexLive",
-      "track": "state",
-      "sector": "state",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUF8tdlk4WUp2ZWRYUTV2QUJRdl92RGZLcnBndjk0QjJDTWV1Ny1aXy1qYXh6Q2IwbXJialU1T3UzR0JZVUpwQUx4RW5wTUJmaUpJNU03TV9GZFBHcWhvVFVYSzh1dlYxeVhfQUNIeFR0QnpISjFtbXlVS1BhbHlPVkVlUm4zRVdsVjdjblpTaTlOdFUxdTNydEhtLVRoRlFUNWfSAa8BQVVfeXFMTTg3TnBTVjZyMnFrZ0drZmVxTllfanhhODI2RGRueXZ4WGozd25xS1dldjRSRmtmZjBoMUx6b2dXbnVNbk9YZUFEdVhkSWU1WkJIT1BXU3B3S3NpVzlBUjVGaFVvZ0I5NXhuLUdUTzk5NDF1NG1oR0NfVjB5NmlGZm1UT29yLUFlV3pZTUZsRHExLWV0QUpkeTgzSXlPbmwzN3N4SVJUU194YVhkUTBvdw?oc=5",
-      "source": "News · TSPSC",
-      "sourceType": "news",
-      "fit": 55,
-      "fitWhy": [
-        "role: officer",
-        "state"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-29",
-      "firstSeen": "2026-10-29T14:22:08+05:30",
-      "curated": false
     }
   ],
   "discoverBaseline": false,
   "portal": [
     {
-      "org": "GoatLabs Technologies",
-      "post": "Digital Marketing Executive",
-      "title": "Digital Marketing Executive",
+      "org": "Group Welkin",
+      "post": "Junior Digital Marketing Executive",
+      "title": "Junior Digital Marketing Executive",
       "sector": "private",
       "track": "private",
       "eligibility": "Fresher OK — the listing says entry level",
@@ -11343,43 +11347,42 @@
       "experienceSource": "listing",
       "experienceNote": "Fresher OK — the listing says entry level",
       "checkedVia": "page",
-      "pay": "₹21.6–72 LPA",
-      "payLakh": 21.6,
-      "payMinLakh": 21.6,
-      "payMaxLakh": 72.0,
+      "pay": "₹24–36 LPA",
+      "payLakh": 24.0,
+      "payMinLakh": 24.0,
+      "payMaxLakh": 36.0,
       "payStated": true,
       "trust": "unverified",
       "trustWhy": null,
       "website": null,
       "checked": true,
       "locations": [
-        "Gwalior",
-        "Madhya Pradesh",
-        "India"
+        "Greater Hyderabad Area"
       ],
-      "link": "https://in.linkedin.com/jobs/view/digital-marketing-executive-at-goatlabs-technologies-4493724550",
+      "link": "https://in.linkedin.com/jobs/view/junior-digital-marketing-executive-at-group-welkin-4504251655",
       "source": "LinkedIn",
       "sourceType": "portal",
-      "fit": 75,
+      "fit": 85,
       "fitWhy": [
         "role: marketing",
         "private",
-        "pay ₹21.6–72 LPA",
+        "South / all-India",
+        "pay ₹24–36 LPA",
         "employer not in the known list",
         "fresher OK",
         "listing opened and checked"
       ],
       "status": "open",
-      "postedAt": "2026-11-23",
+      "postedAt": "2026-12-25",
       "applyCloses": null,
       "examDate": null,
       "examDateType": "tba",
       "curated": false,
       "kind": "portal",
-      "summary": "🚀 We're Hiring | Digital Marketing Executive (SEO + Performance Marketing) 📍 Location: Gwalior, MP 💼 Job Type: Full-Time | On-Site 💰 Salary: Up to ₹15,000/month (₹1.8 LPA) 📌 Experience: 6 Months – 2 Years Key Responsibilities: Manage on-page, off-page & technical SEO. Plan and optimize Google Ads & Meta Ads campaigns.",
-      "id": "portal-7c66c2f5c269",
-      "firstSeen": "2026-11-24T18:23:51+05:30",
-      "lastSeen": "2026-11-24T18:23:51+05:30"
+      "summary": "JUNIOR DIGITAL MARKETING EXECUTIVE Company: Welkin Convergence Pvt. Ltd. – Group Welkin Location: Welkin Campus, Gandimaisamma, Hyderabad Experience: 0–2 Years CTC: ₹3–5 Lakhs per annum Employment Type: Full-time Department: Digital Marketing Work Mode: Work from Office ABOUT GROUP WELKIN Group Welkin is a",
+      "id": "portal-8456f2a65d0e",
+      "firstSeen": "2026-12-25T14:57:06+05:30",
+      "lastSeen": "2026-12-25T14:57:06+05:30"
     },
     {
       "org": "Truva",
@@ -11427,7 +11430,7 @@
       "summary": "Truva - Valuation Analyst 0 - 3 yrs 16-18 LPA Mumbai/Bangalore Posted 1 day ago Valuation Data Analytics Market Research + 1 Posted 1 day ago",
       "id": "portal-bff8fde38b29",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-24T14:45:50+05:30"
+      "lastSeen": "2026-12-25T14:57:06+05:30"
     },
     {
       "org": "Sanjay Saraf Educational Institute Pvt Ltd (SSEI)",
@@ -11624,6 +11627,54 @@
       "lastSeen": "2026-12-12T22:46:54+05:30"
     },
     {
+      "org": "jobin & jismi oracle netsuite solution provider partner suitecommerce expert vr ",
+      "post": "Management Trainee",
+      "title": "Management Trainee",
+      "sector": "private",
+      "track": "private",
+      "eligibility": "Fresher programme by its title — years of experience not stated in the listing",
+      "experienceText": "not stated",
+      "experienceMinYears": 0.0,
+      "experienceSource": "title",
+      "experienceNote": "Fresher programme by its title — years of experience not stated in the listing",
+      "checkedVia": null,
+      "pay": null,
+      "payLakh": null,
+      "payMinLakh": null,
+      "payMaxLakh": null,
+      "payStated": false,
+      "trust": "verified",
+      "trustWhy": "oracle",
+      "website": null,
+      "checked": false,
+      "locations": [
+        "India"
+      ],
+      "link": "https://www.foundit.in/job/management-trainee-jobin-jismi-oracle-netsuite-solution-provider-partner-suitecommerce-expert-vr-and-3d-india-70440599",
+      "source": "Foundit",
+      "sourceType": "portal",
+      "fit": 60,
+      "fitWhy": [
+        "role: management trainee",
+        "MBA eligible",
+        "private",
+        "pay not listed",
+        "verified employer",
+        "fresher programme by title"
+      ],
+      "status": "open",
+      "postedAt": "2026-12-24",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "curated": false,
+      "kind": "portal",
+      "summary": null,
+      "id": "portal-fb63a5240e42",
+      "firstSeen": "2026-12-25T14:57:06+05:30",
+      "lastSeen": "2026-12-25T14:57:06+05:30"
+    },
+    {
       "org": "wipro",
       "post": "Management Trainee",
       "title": "Management Trainee",
@@ -11670,7 +11721,7 @@
       "summary": "Wipro is hiring for the Role of Management Trainee! Responsibilities of the Candidate: Support consulting, design, engineering, and operations initiatives for client digital transformation needs. Collaborate with cross-functional teams to deliver structured business solutions. Assist in project tracking,",
       "id": "portal-cb90026775b5",
       "firstSeen": "2026-12-22T14:58:56+05:30",
-      "lastSeen": "2026-12-24T14:45:50+05:30"
+      "lastSeen": "2026-12-25T14:57:06+05:30"
     },
     {
       "org": "DBS Bank",
@@ -11717,7 +11768,7 @@
       "summary": null,
       "id": "portal-d3b88c4cc13d",
       "firstSeen": "2026-12-22T14:58:56+05:30",
-      "lastSeen": "2026-12-23T14:32:40+05:30"
+      "lastSeen": "2026-12-25T14:57:06+05:30"
     },
     {
       "org": "Wipro Limited",
@@ -11766,7 +11817,7 @@
       "summary": "Wipro is hiring for the Role of Management Trainee! Responsibilities of the Candidate: Support cash management and operational transformation initiatives. Assist cross-functional teams with analysis, documentation, and process tracking. Coordinate with internal stakeholders to meet operational and client targets. <l",
       "id": "portal-b67088bfe289",
       "firstSeen": "2026-12-21T15:03:24+05:30",
-      "lastSeen": "2026-12-24T14:45:50+05:30"
+      "lastSeen": "2026-12-25T14:57:06+05:30"
     },
     {
       "org": "Exide Industries Limited",
@@ -11916,7 +11967,7 @@
       "summary": null,
       "id": "portal-5ea5f57bc265",
       "firstSeen": "2026-12-14T23:27:38+05:30",
-      "lastSeen": "2026-12-24T14:45:50+05:30"
+      "lastSeen": "2026-12-25T14:57:06+05:30"
     },
     {
       "org": "nuvama group",
@@ -12261,7 +12312,7 @@
       "summary": null,
       "id": "portal-ec7a817dd7ae",
       "firstSeen": "2026-12-04T09:03:22+05:30",
-      "lastSeen": "2026-12-24T14:45:50+05:30"
+      "lastSeen": "2026-12-25T14:57:06+05:30"
     },
     {
       "org": "Genpact",
@@ -12704,7 +12755,7 @@
       "lastSeen": "2026-11-25T17:11:00+05:30"
     }
   ],
-  "portalAt": "2026-12-24T14:45:50+05:30",
+  "portalAt": "2026-12-25T14:57:06+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -12740,12 +12791,12 @@
     {
       "name": "Foundit",
       "ok": true,
-      "fetched": 315,
+      "fetched": 313,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 315
+      "scanned": 313
     },
     {
       "name": "Unstop",
@@ -12791,7 +12842,7 @@
       "name": "TimesJobs",
       "ok": false,
       "fetched": 0,
-      "errors": 8,
+      "errors": 2,
       "error": "blocked (listing loads client-side)",
       "state": "blocked",
       "reason": "listing loads client-sid",
@@ -12809,13 +12860,13 @@
     },
     {
       "name": "Freshersworld",
-      "ok": true,
-      "fetched": 120,
-      "errors": 0,
-      "error": null,
-      "state": "ok",
-      "reason": null,
-      "scanned": 120
+      "ok": false,
+      "fetched": 0,
+      "errors": 6,
+      "error": "blocked (http 403)",
+      "state": "blocked",
+      "reason": "http 403",
+      "scanned": 0
     },
     {
       "name": "Adzuna",
