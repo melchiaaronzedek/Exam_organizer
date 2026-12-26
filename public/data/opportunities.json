@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-12-25T14:56:59+05:30",
+  "discoveredAt": "2026-12-26T14:29:16+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,103 @@
     }
   ],
   "discovered": [
+    {
+      "id": "003f7b28d57c4749",
+      "org": "SEBI Announces",
+      "post": "SEBI Announces Drive 184 Grade A Assistant Manager Across Seven Specialised Streams - Hindusthan Samachar English",
+      "title": "SEBI Announces Recruitment Drive for 184 Grade A Assistant Manager Posts Across Seven Specialised Streams - Hindusthan Samachar English",
+      "track": "general",
+      "sector": "regulator",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYlZlbTVyb0tYRmlQajNBNXVVbjg5alNIWHVfb2UyUm9SS1ByZVEwVjE1UUxpQklyM0doaXVqclFTRlRmNjF1Q0F1RUFBQVlsaERhU3ZNVUFLMmVFNXVKeE5OVDlqY0hyQkJoM2dQUnB6OFQxOEdHbjczemtuN012SnBSbzBobDV2d3g2dGNTXzhlLWc?oc=5",
+      "source": "News · grade A regulator",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: assistant manager",
+        "regulator"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-25",
+      "firstSeen": "2026-12-26T14:29:16+05:30",
+      "curated": false
+    },
+    {
+      "id": "6edb63a125507708",
+      "org": "DGE NCS Young Professional",
+      "post": "DGE NCS Young Professional -27 – 140",
+      "title": "DGE NCS Young Professional Recruitment 2026-27 – Apply Online for 140 Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/dge-ncs-young-professional-recruitment-2026-27-3094275",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: young professional"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-26",
+      "firstSeen": "2026-12-26T14:29:16+05:30",
+      "curated": false
+    },
+    {
+      "id": "ee19bc791425eee5",
+      "org": "FREMAA Deputy Finance Officer",
+      "post": "FREMAA Deputy Finance Officer",
+      "title": "FREMAA Deputy Finance Officer Recruitment 2026 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/fremaa-deputy-finance-officer-recruitment-2026-3086145",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-26",
+      "firstSeen": "2026-12-26T14:29:16+05:30",
+      "curated": false
+    },
+    {
+      "id": "4d79f046fec7a34b",
+      "org": "Karur",
+      "post": "Karur District Child Protection Unit Legal cum Probation Officer – Apply Offline",
+      "title": "Karur District Child Protection Unit Legal cum Probation Officer Recruitment 2026 – Apply Offline",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/karur-district-child-protection-unit-legal-recruitment-2026-3094267",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-26",
+      "firstSeen": "2026-12-26T14:29:16+05:30",
+      "curated": false
+    },
     {
       "id": "d621a69da3ba0e59",
       "org": "SEBI",
@@ -11233,104 +11330,6 @@
       "publishedAt": "2026-10-28",
       "firstSeen": "2026-10-31T14:18:11+05:30",
       "curated": false
-    },
-    {
-      "id": "bd0f84909b4b53ae",
-      "org": "AIIMS",
-      "post": "AIIMS Rishikesh Senior Administrative Officer – Apply Offline - FreeJobAlert.Com",
-      "title": "AIIMS Rishikesh Senior Administrative Officer Recruitment 2026 – Apply Offline - FreeJobAlert.Com",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPR3RYdTgzNDFScW1qcFJKU2JhV0NKeWhfMmFHQS1INVNRZTRqcGJLVHBudl9aa0VhR0pQeXZQVFNvWXhGenc4Y1I2bDZKWWM1UU9mZnJnclBROGVMcmhQTXUxaG90UXp4dGhLeE0xaUZfc2xWSTBzd0xrNnhYWkYwMVJMQ3pWLU9RQ3B2UlU0TGNoaDd4aUZ3c0EwUVgtLUgzcnBfOEYwaWV2eWtSSk9vNFNtU1J2QllhY05uMktVWQ?oc=5",
-      "source": "News · administrative officer",
-      "sourceType": "news",
-      "fit": 40,
-      "fitWhy": [
-        "role: administrative officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-26",
-      "firstSeen": "2026-10-31T14:18:11+05:30",
-      "curated": false
-    },
-    {
-      "id": "1ca8e67c8b9c23aa",
-      "org": "APPSC Hostel Welfare Officer",
-      "post": "APPSC Hostel Welfare Officer Window, Here’s How to Apply - PW",
-      "title": "APPSC Hostel Welfare Officer Recruitment 2026 Apply Online Window, Here’s How to Apply - PW",
-      "track": "state",
-      "sector": "state",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLUs5ZENFN2pVSzBxMmZVRWRFV1cwbktBWExPTWstcGVHN3lpRWVMMGZFTXZJaWJraE9oa0RsSUN1MUhLaVJYZUFWeG9Sak4wYmVNVUJzWm9fZzUtTUNEQWVGMFdjRTNWSmQwUEVkM3hVa0p4NkRIVnBiT0oxLUxsREJicURRczd2aVFnOXNwS0hCWW1B?oc=5",
-      "source": "News · APPSC",
-      "sourceType": "news",
-      "fit": 55,
-      "fitWhy": [
-        "role: officer",
-        "state"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-29",
-      "firstSeen": "2026-10-31T14:18:11+05:30",
-      "curated": false
-    },
-    {
-      "id": "ce8d79c97b86e855",
-      "org": "KPSC",
-      "post": "KPSC row: SC strikes down law validating appointments of 362 gazetted probationers in Ka - The Times of India",
-      "title": "KPSC recruitment row: SC strikes down 2022 law validating appointments of 362 gazetted probationers in Ka - The Times of India",
-      "track": "state",
-      "sector": "state",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNbXE5eU9ESUFlSkowR1NDQTRlYzM0djY2NFJHNi14V2FZSUlJTDVvdmVYc1ZJU3pjUUIzNFFDN2pWNUdhczRlaHlFYlNvcjRvYVpHekM2Z0Y3N3R1eGdVSWRfdk92NFBWdHRCNjgwMVgwQUZ6RXdWMnVIZXNVWXMxeEY2ZjlTVzZ2RjMzUkdKemdscHFxaGtpX3ZnaVRoZWIyRjRYWmFETFZCdnJJc3RWZjNma3BCN0VzdGdIakRlMFNXSXEyZElZT0MtU2RXM2xDVHJ6dTVZejNENlNhMlFIdFlsbl95dlpRQUxHVW1JNlVwcklpUUpyTUZlYW9FS1NjWlFjckVqZ1haTUJjei1nVmRQOGh5dllqLURFRzBEWXdVV3lpX0pEYUFWMlJsalBwQWIzYjF6S2o1eWpfR2wwQkZGWG1VWTZIMWZyeUlGU2steFc4VGx6RVNvTTVFXy1wdVJUSV9qVlMtbXRoREc2SXBJUjYwUdIB-wJBVV95cUxQVmJ4bkRyanNQME5OYVMydUdPTC1oRC1YeDNwQksyZDJDTXhpbWMtZUp4cENUVWlBemhSU1dwcWhwQ28yX2JRUWxTZnAxZldZZ0dMdDJUZUVmZEZDbFE2WFdJcEdaVXRBRmhmejhpZE1jV3lOSTM3RlYwcktRbTRFVWI5RkNqSDg0QXVIMmlEVkVnQnROZHVwSFZwSTVWbzRyVlBXMGh2T05tVUM5RGhhTFpZeVNDWHRScmxwaGZzTmEwMEc1TDR0OEcyUWpkYm5zMFkzXzR6bTVxTURXQUVhZHNnUVNzQ09WMWVuRmdHaWFkVURMdmkwX2N4d21SWndxaXhCNjlYN0FaMndOUGVZcEVSZ19GLVY5ZFR3ZXRtOW8wOVJBVnY2Z3J3WndWWHNoUHNfNmNXSUxCd2NyZnVLTzdFb1AxcXQ4SzlCWDl0emx2bGFIRUNjMU8xVWg3V0w1ZlhmVVJJTGlCUjBYbHZnZG5pc2gtdmFmVW5B?oc=5",
-      "source": "News · KPSC",
-      "sourceType": "news",
-      "fit": 55,
-      "fitWhy": [
-        "role: gazetted",
-        "state"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-29",
-      "firstSeen": "2026-10-31T14:18:11+05:30",
-      "curated": false
-    },
-    {
-      "id": "fbdc12a557a4fc14",
-      "org": "BBAU Consultant",
-      "post": "BBAU Consultant – Apply Offline",
-      "title": "BBAU Consultant Recruitment 2026 – Apply Offline",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/bbau-consultant-level-i-sports-physical-education-recruitment-2026-3077322",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: consultant"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-31",
-      "firstSeen": "2026-10-31T14:18:11+05:30",
-      "curated": false
     }
   ],
   "discoverBaseline": false,
@@ -11382,7 +11381,7 @@
       "summary": "JUNIOR DIGITAL MARKETING EXECUTIVE Company: Welkin Convergence Pvt. Ltd. – Group Welkin Location: Welkin Campus, Gandimaisamma, Hyderabad Experience: 0–2 Years CTC: ₹3–5 Lakhs per annum Employment Type: Full-time Department: Digital Marketing Work Mode: Work from Office ABOUT GROUP WELKIN Group Welkin is a",
       "id": "portal-8456f2a65d0e",
       "firstSeen": "2026-12-25T14:57:06+05:30",
-      "lastSeen": "2026-12-25T14:57:06+05:30"
+      "lastSeen": "2026-12-26T14:29:17+05:30"
     },
     {
       "org": "Truva",
@@ -11430,7 +11429,7 @@
       "summary": "Truva - Valuation Analyst 0 - 3 yrs 16-18 LPA Mumbai/Bangalore Posted 1 day ago Valuation Data Analytics Market Research + 1 Posted 1 day ago",
       "id": "portal-bff8fde38b29",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-25T14:57:06+05:30"
+      "lastSeen": "2026-12-26T14:29:17+05:30"
     },
     {
       "org": "Sanjay Saraf Educational Institute Pvt Ltd (SSEI)",
@@ -11627,7 +11626,54 @@
       "lastSeen": "2026-12-12T22:46:54+05:30"
     },
     {
-      "org": "jobin & jismi oracle netsuite solution provider partner suitecommerce expert vr ",
+      "org": "Aditya Birla Group Corp",
+      "post": "Sales Trainee - Chennai",
+      "title": "Sales Trainee - Chennai",
+      "sector": "private",
+      "track": "private",
+      "eligibility": "Fresher OK — the listing says 0 to 4 Yrs",
+      "experienceText": "0 to 4 Yrs",
+      "experienceMinYears": 0.0,
+      "experienceSource": "listing",
+      "experienceNote": "Fresher OK — the listing says 0 to 4 Yrs",
+      "checkedVia": null,
+      "pay": null,
+      "payLakh": null,
+      "payMinLakh": null,
+      "payMaxLakh": null,
+      "payStated": false,
+      "trust": "verified",
+      "trustWhy": "aditya birla",
+      "website": null,
+      "checked": false,
+      "locations": [
+        "Chennai"
+      ],
+      "link": "https://www.shine.com/jobs/sales-trainee-chennai/aditya-birla-group-corp/20451146",
+      "source": "Shine",
+      "sourceType": "portal",
+      "fit": 20,
+      "fitWhy": [
+        "private",
+        "South / all-India",
+        "pay not listed",
+        "verified employer",
+        "fresher OK"
+      ],
+      "status": "open",
+      "postedAt": null,
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "curated": false,
+      "kind": "portal",
+      "summary": null,
+      "id": "portal-3d1bc320d151",
+      "firstSeen": "2026-12-26T14:29:17+05:30",
+      "lastSeen": "2026-12-26T14:29:17+05:30"
+    },
+    {
+      "org": "jobin & jismi oracle netsuite solution provider partner suitecommerce expert vr",
       "post": "Management Trainee",
       "title": "Management Trainee",
       "sector": "private",
@@ -11672,7 +11718,7 @@
       "summary": null,
       "id": "portal-fb63a5240e42",
       "firstSeen": "2026-12-25T14:57:06+05:30",
-      "lastSeen": "2026-12-25T14:57:06+05:30"
+      "lastSeen": "2026-12-26T14:29:17+05:30"
     },
     {
       "org": "wipro",
@@ -11721,7 +11767,7 @@
       "summary": "Wipro is hiring for the Role of Management Trainee! Responsibilities of the Candidate: Support consulting, design, engineering, and operations initiatives for client digital transformation needs. Collaborate with cross-functional teams to deliver structured business solutions. Assist in project tracking,",
       "id": "portal-cb90026775b5",
       "firstSeen": "2026-12-22T14:58:56+05:30",
-      "lastSeen": "2026-12-25T14:57:06+05:30"
+      "lastSeen": "2026-12-26T14:29:17+05:30"
     },
     {
       "org": "DBS Bank",
@@ -11817,7 +11863,7 @@
       "summary": "Wipro is hiring for the Role of Management Trainee! Responsibilities of the Candidate: Support cash management and operational transformation initiatives. Assist cross-functional teams with analysis, documentation, and process tracking. Coordinate with internal stakeholders to meet operational and client targets. <l",
       "id": "portal-b67088bfe289",
       "firstSeen": "2026-12-21T15:03:24+05:30",
-      "lastSeen": "2026-12-25T14:57:06+05:30"
+      "lastSeen": "2026-12-26T14:29:17+05:30"
     },
     {
       "org": "Exide Industries Limited",
@@ -11967,7 +12013,7 @@
       "summary": null,
       "id": "portal-5ea5f57bc265",
       "firstSeen": "2026-12-14T23:27:38+05:30",
-      "lastSeen": "2026-12-25T14:57:06+05:30"
+      "lastSeen": "2026-12-26T14:29:17+05:30"
     },
     {
       "org": "nuvama group",
@@ -12312,7 +12358,7 @@
       "summary": null,
       "id": "portal-ec7a817dd7ae",
       "firstSeen": "2026-12-04T09:03:22+05:30",
-      "lastSeen": "2026-12-25T14:57:06+05:30"
+      "lastSeen": "2026-12-26T14:29:17+05:30"
     },
     {
       "org": "Genpact",
@@ -12703,59 +12749,9 @@
       "id": "portal-4be3f151b5cd",
       "firstSeen": "2026-11-26T16:56:39+05:30",
       "lastSeen": "2026-12-02T01:21:14+05:30"
-    },
-    {
-      "org": "Marriott International",
-      "post": "India - 2027 Voyage Program - Sales & Marketing",
-      "title": "India - 2027 Voyage Program - Sales & Marketing",
-      "sector": "private",
-      "track": "private",
-      "eligibility": "Fresher OK — the listing says entry level",
-      "experienceText": "entry level",
-      "experienceMinYears": 0.0,
-      "experienceSource": "listing",
-      "experienceNote": "Fresher OK — the listing says entry level",
-      "checkedVia": "page",
-      "pay": null,
-      "payLakh": null,
-      "payMinLakh": null,
-      "payMaxLakh": null,
-      "payStated": false,
-      "trust": "verified",
-      "trustWhy": "marriott",
-      "website": null,
-      "checked": true,
-      "locations": [
-        "Mumbai",
-        "Maharashtra",
-        "India"
-      ],
-      "link": "https://in.linkedin.com/jobs/view/india-2027-voyage-program-sales-marketing-at-marriott-international-4478712803",
-      "source": "LinkedIn",
-      "sourceType": "portal",
-      "fit": 50,
-      "fitWhy": [
-        "role: marketing",
-        "private",
-        "pay not listed",
-        "verified employer",
-        "fresher OK",
-        "listing opened and checked"
-      ],
-      "status": "open",
-      "postedAt": "2026-11-24",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "curated": false,
-      "kind": "portal",
-      "summary": "Additional Information Job Number 26129379 Job Category Management Development Programs/Interns Location 303A-304 Fulcrum B Wing Hiranandani Business Park, Sahar Road Andheri East, Mumbai Mahar 400099, India VIEW ON MAP Schedule Full Time Located Remotely? N Position Type Management Job Summary The Voyage Global",
-      "id": "portal-79c17d627215",
-      "firstSeen": "2026-11-25T17:11:00+05:30",
-      "lastSeen": "2026-11-25T17:11:00+05:30"
     }
   ],
-  "portalAt": "2026-12-25T14:57:06+05:30",
+  "portalAt": "2026-12-26T14:29:17+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -12763,9 +12759,9 @@
       "ok": false,
       "fetched": 0,
       "errors": 3,
-      "error": "blocked (cloudflare: just a moment)",
+      "error": "blocked (reader http 401)",
       "state": "blocked",
-      "reason": "cloudflare: just a momen",
+      "reason": "reader http 401",
       "scanned": 0
     },
     {
@@ -12773,16 +12769,16 @@
       "ok": false,
       "fetched": 0,
       "errors": 2,
-      "error": "blocked (cloudflare: just a moment)",
+      "error": "blocked (reader http 401)",
       "state": "blocked",
-      "reason": "cloudflare: just a momen",
+      "reason": "reader http 401",
       "scanned": 0
     },
     {
       "name": "Naukri",
       "ok": false,
       "fetched": 0,
-      "errors": 3,
+      "errors": 8,
       "error": "blocked (recaptcha) — 406 Client Error: Not Acceptable for url: https://www.naukri",
       "state": "blocked",
       "reason": "recaptcha",
@@ -12791,32 +12787,32 @@
     {
       "name": "Foundit",
       "ok": true,
-      "fetched": 313,
+      "fetched": 314,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 313
+      "scanned": 314
     },
     {
       "name": "Unstop",
       "ok": true,
-      "fetched": 355,
+      "fetched": 345,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 355
+      "scanned": 345
     },
     {
       "name": "LinkedIn",
       "ok": true,
-      "fetched": 70,
-      "errors": 3,
-      "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
-      "state": "partial",
-      "reason": "some queries failed",
-      "scanned": 70
+      "fetched": 100,
+      "errors": 0,
+      "error": null,
+      "state": "ok",
+      "reason": null,
+      "scanned": 100
     },
     {
       "name": "Internshala",
@@ -12843,9 +12839,9 @@
       "ok": false,
       "fetched": 0,
       "errors": 2,
-      "error": "blocked (listing loads client-side)",
+      "error": "blocked (reader http 401)",
       "state": "blocked",
-      "reason": "listing loads client-sid",
+      "reason": "reader http 401",
       "scanned": 0
     },
     {
@@ -12860,13 +12856,13 @@
     },
     {
       "name": "Freshersworld",
-      "ok": false,
-      "fetched": 0,
-      "errors": 6,
-      "error": "blocked (http 403)",
-      "state": "blocked",
-      "reason": "http 403",
-      "scanned": 0
+      "ok": true,
+      "fetched": 120,
+      "errors": 0,
+      "error": null,
+      "state": "ok",
+      "reason": null,
+      "scanned": 120
     },
     {
       "name": "Adzuna",

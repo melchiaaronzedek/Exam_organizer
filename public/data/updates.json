@@ -1,17 +1,65 @@
 {
-  "updatedAt": "2026-12-25T14:54:59+05:30",
+  "updatedAt": "2026-12-26T14:27:44+05:30",
   "baseline": false,
   "updates": [
     {
-      "id": "0c049c5288a83106",
+      "id": "47b93a3159a70187",
       "examId": "pfrda-grade-a-2026",
       "title": "Recruitment of Grade A (Assistant...",
-      "url": "http://ibpsreg.ibps.in/pfrdajul26/oecla_nov26/login.php?appid=4e5b9d7c7360448fd110dbb610d4b684",
-      "source": "PFRDA careers",
+      "url": "https://www.pfrda.org.in/en/web/pfrda/w/recruitment-of-grade-a-assistant-manager-2026-information-handout-for-phase-ii",
+      "source": "PFRDA home",
       "publishedAt": null,
-      "firstSeen": "2026-12-25T14:54:59+05:30",
+      "firstSeen": "2026-12-26T14:27:44+05:30",
       "kind": "other",
       "alsoIn": 2
+    },
+    {
+      "id": "e860fcf648999d50",
+      "examId": "uiic-ao-2026",
+      "title": "UIIC Assistant Apply Online 2026 Starts at uiic.co.in, Application Link Active",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yZlU0ejlGQ2c0ejhGZWgzSGNrWExaMzBzOVh5aWpSUC02Q2FkQXJuempKeThlVnBMazBQMlpReEVmYXd5MzBxVnJNSy1hTm1mblRaV3ZseDl2amtLMjd4NTZTWHExQng1T01J?oc=5",
+      "source": "UIIC news (Google News)",
+      "publishedAt": "2026-12-26",
+      "firstSeen": "2026-12-26T14:27:44+05:30",
+      "publisher": "Career Power",
+      "kind": "notification",
+      "alsoIn": 1
+    },
+    {
+      "id": "e08063fcb7d8c7f2",
+      "examId": "uiic-ao-2026",
+      "title": "UIIC AO Mains Result 2026 Out, Download AO Mains Merit List PDF",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81ZEdhVTN3aVZNMkZiSFo3ckUtNkpYR2pkWExtX2NLangwWXpaYjJFaXFOWmpHZTRGeXhhQXRwbFhwd2lqakNiRlNGWXhUVnVOanA1amZZVjdvbWk4SkFQOHBRMGY4MDlWcW1iS2x4dC0?oc=5",
+      "source": "UIIC news (Google News)",
+      "publishedAt": "2026-12-26",
+      "firstSeen": "2026-12-26T14:27:44+05:30",
+      "publisher": "PW",
+      "kind": "result",
+      "alsoIn": 1
+    },
+    {
+      "id": "b2fb32c0f91f8f4d",
+      "examId": "uiic-ao-2026",
+      "title": "UIIC AO Mains Result 2026 OUT: 715 Candidates Shortlisted, Download Merit List PDF at uiic.co.in",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUVlTbzR0N2NucFlkOF9CRFBDbWk1Q3FyYk1EdVZhZXhIbnhMcUdjSklKMzRLVnZXM3BqOFN5RXMyZjFISmxFQ0ttUUNiZTcxczhxblFJQmNKd0pING1ENXdNYy1FU1VYR0pUdGI3STVPVWRzS0tPZmxzLTRadjBPYTZLbE9FQ205RnZCallLLUZfSmQwUUR3MG5aVExvcldwdnZLamY0cWNhV193TFhsSXlSMmQ4Z1dwbWl2ZFd1TXY1UUJHZEt1NW15QdIB0gFBVV95cUxNYWdNYnlDUDl4bG1PNWU5WHRzVEdFdFdLanZteGJna1kxTVcwTWtzV1IxcXAzMDJILUw4Q2E0ek5ycFFLLTZ4SGtpaVBZWVlQMlhUOENCMEsyQTNWWWVkWlpLajZaaS1tQW9vX29NTng4NnIwbGVybk1XM3FJNmwxTTh2YWhYcURIaFF6aG1UZU9IS0xzMGdnMzgxU3YwV1RRdmhUNDdCOWtreVphOXlsMmlkbkU1Ri1NZi1qV2U4VEwxYW5NamJtZHg4dzVOdUdpbFE?oc=5",
+      "source": "UIIC news (Google News)",
+      "publishedAt": "2026-12-25",
+      "firstSeen": "2026-12-26T14:27:44+05:30",
+      "publisher": "Jagran Josh",
+      "kind": "result",
+      "alsoIn": 2
+    },
+    {
+      "id": "79c4ce2bea5c3179",
+      "examId": "uiic-ao-2026",
+      "title": "UIIC AO Mains Result 2026 Out, Download Interview Shortlist PDF",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oVndpT0ZuYmR1SmVXbkhZb0lVRzJRYnhscWczRWlnYnFIZFNJVUtSeExTWDNCSEN6S1N3MF9GdFFkZ1hVSWR4SzBBZXBNQ1h1SzVGTnUyQ1hEeVhuUXFlaUlIbWliSkowT1RHSS1qM2FhWEJ0?oc=5",
+      "source": "UIIC news (Google News)",
+      "publishedAt": "2026-12-25",
+      "firstSeen": "2026-12-26T14:27:44+05:30",
+      "publisher": "Adda247",
+      "kind": "result",
+      "alsoIn": 1
     },
     {
       "id": "926b95d02f4c9297",
@@ -70,6 +118,18 @@
       "alsoIn": 1
     },
     {
+      "id": "ace754cf305fca4b",
+      "examId": "uiic-ao-2026",
+      "title": "UIIC Assistant Notification 2026-27 OUT for 400 Vacancies, Apply Online Starts Now |",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBadjBYN3RFZ2JvT0tKaThweGo1VjROWFR1eU84cFdlQ2YwUWlKVjNXQ2N6WTdnYWg1SGxpNHd4OU9MMU80SlgySVNFd0ZQOVBESVNlcGVXOE9YdTB0a3NlcVJMNEswSFJyTy0wSg?oc=5",
+      "source": "UIIC news (Google News)",
+      "publishedAt": "2026-12-24",
+      "firstSeen": "2026-12-26T14:27:44+05:30",
+      "publisher": "Bankersadda",
+      "kind": "notification",
+      "alsoIn": 1
+    },
+    {
       "id": "4e94edc6d9251c79",
       "examId": "upsc-epfo-apfc-2026",
       "title": "UPSC EPFO APFC Answer Key 2026 Out, Download Official Response Sheet PDF of All Sets",
@@ -103,7 +163,7 @@
       "firstSeen": "2026-12-24T14:43:36+05:30",
       "publisher": "Jagran Josh",
       "kind": "answer-key",
-      "alsoIn": 3
+      "alsoIn": 4
     },
     {
       "id": "e10a32f54cf6d2d6",
@@ -138,7 +198,7 @@
       "firstSeen": "2026-12-21T15:01:10+05:30",
       "publisher": "India Today",
       "kind": "answer-key",
-      "alsoIn": 6
+      "alsoIn": 7
     },
     {
       "id": "d2706d764cca0680",
@@ -538,7 +598,7 @@
       "firstSeen": "2026-12-14T23:25:37+05:30",
       "publisher": "Hindustan Times",
       "kind": "admit-card",
-      "alsoIn": 8
+      "alsoIn": 9
     },
     {
       "id": "9eb0522259ce7ddd",
@@ -694,7 +754,7 @@
       "firstSeen": "2026-12-13T22:03:44+05:30",
       "publisher": "The Times of India",
       "kind": "admit-card",
-      "alsoIn": 13
+      "alsoIn": 14
     },
     {
       "id": "2434971a0cb1b434",
@@ -718,7 +778,7 @@
       "firstSeen": "2026-12-13T22:03:44+05:30",
       "publisher": "Jagran Josh",
       "kind": "admit-card",
-      "alsoIn": 14
+      "alsoIn": 15
     },
     {
       "id": "0e6625a459f9e817",
@@ -1092,7 +1152,7 @@
       "firstSeen": "2026-12-14T23:25:37+05:30",
       "publisher": "Jagran Josh",
       "kind": "notification",
-      "alsoIn": 9
+      "alsoIn": 10
     },
     {
       "id": "c0c50f6fe42823ae",
@@ -1188,7 +1248,7 @@
       "firstSeen": "2026-12-12T00:05:46+05:30",
       "publisher": "Moneycontrol.com",
       "kind": "admit-card",
-      "alsoIn": 16
+      "alsoIn": 17
     },
     {
       "id": "259cf6edb63f634e",
@@ -1200,7 +1260,7 @@
       "firstSeen": "2026-12-12T00:05:46+05:30",
       "publisher": "The Times of India",
       "kind": "admit-card",
-      "alsoIn": 13
+      "alsoIn": 14
     },
     {
       "id": "14a4d29ce7277def",
@@ -1368,7 +1428,7 @@
       "firstSeen": "2026-12-09T20:52:43+05:30",
       "publisher": "Education Times",
       "kind": "exam-date",
-      "alsoIn": 2
+      "alsoIn": 3
     },
     {
       "id": "a7440171766b4f16",
@@ -1440,7 +1500,7 @@
       "firstSeen": "2026-12-09T20:52:43+05:30",
       "publisher": "Education Times",
       "kind": "result",
-      "alsoIn": 2
+      "alsoIn": 3
     },
     {
       "id": "08eee5ec3858a411",
@@ -1628,7 +1688,7 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "PW",
       "kind": "result",
-      "alsoIn": 22
+      "alsoIn": 23
     },
     {
       "id": "5b6a2f3852de0200",
@@ -2347,7 +2407,7 @@
       "firstSeen": "2026-11-12T15:40:06+05:30",
       "publisher": "Education Times",
       "kind": "result",
-      "alsoIn": 8
+      "alsoIn": 9
     },
     {
       "id": "faa0987318d8aa74",
@@ -2455,7 +2515,7 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "Hindustan Times",
       "kind": "result",
-      "alsoIn": 22
+      "alsoIn": 23
     },
     {
       "id": "77c410fd88914dc6",
@@ -2503,7 +2563,7 @@
       "firstSeen": "2026-11-11T15:17:10+05:30",
       "publisher": "Career Power",
       "kind": "notification",
-      "alsoIn": 40
+      "alsoIn": 41
     },
     {
       "id": "e59cba7045e0a07c",
@@ -2563,7 +2623,7 @@
       "firstSeen": "2026-11-10T15:47:33+05:30",
       "publisher": "Education Times",
       "kind": "admit-card",
-      "alsoIn": 162
+      "alsoIn": 167
     },
     {
       "id": "ebc9090c35be358f",
@@ -2575,7 +2635,7 @@
       "firstSeen": "2026-11-10T15:47:33+05:30",
       "publisher": "NDTV Profit",
       "kind": "admit-card",
-      "alsoIn": 15
+      "alsoIn": 16
     },
     {
       "id": "580045898f513c7d",
@@ -2599,7 +2659,7 @@
       "firstSeen": "2026-11-10T15:47:33+05:30",
       "publisher": "India Today",
       "kind": "admit-card",
-      "alsoIn": 12
+      "alsoIn": 13
     },
     {
       "id": "12790e09d8a3afc7",
@@ -2851,7 +2911,7 @@
       "firstSeen": "2026-11-07T14:39:36+05:30",
       "publisher": "College Mentor",
       "kind": "answer-key",
-      "alsoIn": 13
+      "alsoIn": 14
     },
     {
       "id": "bd548f66b21a09a9",
@@ -2899,7 +2959,7 @@
       "firstSeen": "2026-11-05T15:17:19+05:30",
       "publisher": "The Times of India",
       "kind": "answer-key",
-      "alsoIn": 73
+      "alsoIn": 76
     },
     {
       "id": "937f4a42e9d47e46",
@@ -2947,7 +3007,7 @@
       "firstSeen": "2026-11-05T15:17:19+05:30",
       "publisher": "Education Times",
       "kind": "answer-key",
-      "alsoIn": 24
+      "alsoIn": 25
     },
     {
       "id": "1167ab9a721d953e",
@@ -2971,7 +3031,7 @@
       "firstSeen": "2026-11-15T15:18:27+05:30",
       "publisher": "Jagran Josh",
       "kind": "answer-key",
-      "alsoIn": 26
+      "alsoIn": 27
     },
     {
       "id": "f36e2628e88e958e",
@@ -3355,7 +3415,7 @@
       "firstSeen": "2026-11-03T15:26:47+05:30",
       "publisher": "Jagran Josh",
       "kind": "exam-date",
-      "alsoIn": 56
+      "alsoIn": 58
     },
     {
       "id": "8632c69031c36bde",
@@ -3463,7 +3523,7 @@
       "firstSeen": "2026-10-31T14:15:56+05:30",
       "publisher": "Jagran Josh",
       "kind": "notification",
-      "alsoIn": 32
+      "alsoIn": 33
     },
     {
       "id": "cd131c7f3cbf09be",
@@ -3666,30 +3726,6 @@
       "publishedAt": "2026-10-27",
       "firstSeen": "2026-11-27T16:49:21+05:30",
       "publisher": "Adda247",
-      "kind": "admit-card",
-      "alsoIn": 1
-    },
-    {
-      "id": "f926974d1137fbe3",
-      "examId": "appsc-group1-2026",
-      "title": "APPSC Group 1 Recruitment 2026: Registration closes October 27 for 166 vacancies",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX1hNcjVxcjFuU1VRa0Z3YlpkM1RxQzJxYWhBRFlKX2JObXJrQ0NDTndzTEdpOUZtakpKemllaGhCMm5xMW9KOVpPcWFwVVpYS1RiaU4wclJ3ZUZ0UWVhOHlnT3RVbWZTdF9LTlA1ckhUeXQ1QWh0WDRTR2t2cDN3ZGFoOTRvX3RxVDV1UEs4SEVwVVpRcWk4ZHdtUHZPNjhwemQtYm40LXZyUjVHR3NxR2NySlQ3ZmVnQUtaNtIBvAFBVV95cUxPX1hNcjVxcjFuU1VRa0Z3YlpkM1RxQzJxYWhBRFlKX2JObXJrQ0NDTndzTEdpOUZtakpKemllaGhCMm5xMW9KOVpPcWFwVVpYS1RiaU4wclJ3ZUZ0UWVhOHlnT3RVbWZTdF9LTlA1ckhUeXQ1QWh0WDRTR2t2cDN3ZGFoOTRvX3RxVDV1UEs4SEVwVVpRcWk4ZHdtUHZPNjhwemQtYm40LXZyUjVHR3NxR2NySlQ3ZmVnQUtaNg?oc=5",
-      "source": "APPSC news (Google News)",
-      "publishedAt": "2026-10-26",
-      "firstSeen": "2026-10-26T13:33:59+05:30",
-      "publisher": "EdexLive",
-      "kind": "notification",
-      "alsoIn": 42
-    },
-    {
-      "id": "35c8768885fda087",
-      "examId": "ssc-cgl-2026",
-      "title": "SSC CGL Admit Card 2026 Out For 28 October, Download Link @ssc.gov.in",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15UFlsTkFSUTZId3VBQVVYRW9jSE1LZTE2MUJReElkdDVjNDhQc3V6RHBhV1JDR3VSU2dCczlqdDF3eWhzR3hlY3o2S1RmYUxoWmRMdGF4OGY0Y0JiaWpfWjJnMk56bC02?oc=5",
-      "source": "SSC news (Google News)",
-      "publishedAt": "2026-10-26",
-      "firstSeen": "2026-10-29T14:20:10+05:30",
-      "publisher": "PW",
       "kind": "admit-card",
       "alsoIn": 1
     }
