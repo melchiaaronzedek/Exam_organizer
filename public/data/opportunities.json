@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-12-26T14:29:16+05:30",
+  "discoveredAt": "2026-12-27T14:50:45+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,79 @@
     }
   ],
   "discovered": [
+    {
+      "id": "0cd94ec05ea97b46",
+      "org": "IBPS",
+      "post": "IBPS SO Mains Exam Date , Increase 1,109, Check Mains Exam Schedule - Adda247",
+      "title": "IBPS SO 2026 Mains Exam Date Out, Increase Vacancy 1,109, Check Mains Exam Schedule - Adda247",
+      "track": "marketing",
+      "sector": "bank",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zTWpuQWZrNHdVeEo0VXBmUGZPRFZRc0NYWk42WmVMeURVT19ZZjd6Wmd0TGh0OTRUc2VEdW9uZ2R5R0k4Mzd1TXpVUkFrQ01FUXhWdA?oc=5",
+      "source": "News · marketing officer PSU",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: marketing",
+        "bank"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-24",
+      "firstSeen": "2026-12-27T14:50:45+05:30",
+      "curated": false
+    },
+    {
+      "id": "05c5da8e764ffb07",
+      "org": "KPESRB",
+      "post": "KPESRB Assistant Manager (Finance)",
+      "title": "KPESRB Assistant Manager (Finance) Recruitment 2026 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/kpesrb-assistant-manager-finance-recruitment-2026-3094379",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: assistant manager"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-26",
+      "firstSeen": "2026-12-27T14:50:45+05:30",
+      "curated": false
+    },
+    {
+      "id": "402cf9cd07cf5ae7",
+      "org": "BPSC Research Officer",
+      "post": "BPSC Research Officer (Short Notice)",
+      "title": "BPSC Research Officer Recruitment 2027 (Short Notice) – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/bpsc-research-officer-recruitment-2027-3094368",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-26",
+      "firstSeen": "2026-12-27T14:50:45+05:30",
+      "curated": false
+    },
     {
       "id": "003f7b28d57c4749",
       "org": "SEBI Announces",
@@ -11257,79 +11330,6 @@
       "publishedAt": "2026-10-31",
       "firstSeen": "2026-11-01T15:08:44+05:30",
       "curated": false
-    },
-    {
-      "id": "b824f640b1330f0b",
-      "org": "TSU Senior Officer",
-      "post": "TSU Senior Officer",
-      "title": "TSU Senior Officer Recruitment 2026 – Apply Online",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/tsu-senior-officer-recruitment-2026-3077621",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-31",
-      "firstSeen": "2026-11-01T15:08:44+05:30",
-      "curated": false
-    },
-    {
-      "id": "2f0edccacb6cf811",
-      "org": "NZP",
-      "post": "NZP – 3 Zoo Design Consultant, Animal Health and Welfare Consultant and More",
-      "title": "NZP Recruitment 2026 – Apply Online for 3 Zoo Design Consultant, Animal Health and Welfare Consultant and More Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/nzp-recruitment-2026-zoo-design-consultant-3077613",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: consultant"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-31",
-      "firstSeen": "2026-11-01T15:08:44+05:30",
-      "curated": false
-    },
-    {
-      "id": "67f050793982c539",
-      "org": "NICL",
-      "post": "NICL AO Exam Date , Check Shift Timing and Schedule 321 Administrative Officer - Bankersadda",
-      "title": "NICL AO Exam Date 2026 Out, Check Shift Timing and Schedule for 321 Administrative Officer Post - Bankersadda",
-      "track": "general",
-      "sector": "insurance",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WR2dZNndHQTQ5LU5ISkJCVkF6cHB5QlVQbGRWcmFXZVBodkZUQUwyeGM1YTliMEVmMEJqazVBSUc0eWUzWEU0X0M4czc5eXNrZW4ydGQ3NVMxdVgtblhDLWVJMA?oc=5",
-      "source": "News · administrative officer",
-      "sourceType": "news",
-      "fit": 55,
-      "fitWhy": [
-        "role: administrative officer",
-        "insurance"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-28",
-      "firstSeen": "2026-10-31T14:18:11+05:30",
-      "curated": false
     }
   ],
   "discoverBaseline": false,
@@ -11429,7 +11429,7 @@
       "summary": "Truva - Valuation Analyst 0 - 3 yrs 16-18 LPA Mumbai/Bangalore Posted 1 day ago Valuation Data Analytics Market Research + 1 Posted 1 day ago",
       "id": "portal-bff8fde38b29",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-26T14:29:17+05:30"
+      "lastSeen": "2026-12-27T14:50:46+05:30"
     },
     {
       "org": "Sanjay Saraf Educational Institute Pvt Ltd (SSEI)",
@@ -11670,7 +11670,7 @@
       "summary": null,
       "id": "portal-3d1bc320d151",
       "firstSeen": "2026-12-26T14:29:17+05:30",
-      "lastSeen": "2026-12-26T14:29:17+05:30"
+      "lastSeen": "2026-12-27T14:50:46+05:30"
     },
     {
       "org": "jobin & jismi oracle netsuite solution provider partner suitecommerce expert vr",
@@ -11718,7 +11718,7 @@
       "summary": null,
       "id": "portal-fb63a5240e42",
       "firstSeen": "2026-12-25T14:57:06+05:30",
-      "lastSeen": "2026-12-26T14:29:17+05:30"
+      "lastSeen": "2026-12-27T14:50:46+05:30"
     },
     {
       "org": "wipro",
@@ -11767,7 +11767,7 @@
       "summary": "Wipro is hiring for the Role of Management Trainee! Responsibilities of the Candidate: Support consulting, design, engineering, and operations initiatives for client digital transformation needs. Collaborate with cross-functional teams to deliver structured business solutions. Assist in project tracking,",
       "id": "portal-cb90026775b5",
       "firstSeen": "2026-12-22T14:58:56+05:30",
-      "lastSeen": "2026-12-26T14:29:17+05:30"
+      "lastSeen": "2026-12-27T14:50:46+05:30"
     },
     {
       "org": "DBS Bank",
@@ -11863,7 +11863,7 @@
       "summary": "Wipro is hiring for the Role of Management Trainee! Responsibilities of the Candidate: Support cash management and operational transformation initiatives. Assist cross-functional teams with analysis, documentation, and process tracking. Coordinate with internal stakeholders to meet operational and client targets. <l",
       "id": "portal-b67088bfe289",
       "firstSeen": "2026-12-21T15:03:24+05:30",
-      "lastSeen": "2026-12-26T14:29:17+05:30"
+      "lastSeen": "2026-12-27T14:50:46+05:30"
     },
     {
       "org": "Exide Industries Limited",
@@ -12013,7 +12013,7 @@
       "summary": null,
       "id": "portal-5ea5f57bc265",
       "firstSeen": "2026-12-14T23:27:38+05:30",
-      "lastSeen": "2026-12-26T14:29:17+05:30"
+      "lastSeen": "2026-12-27T14:50:46+05:30"
     },
     {
       "org": "nuvama group",
@@ -12358,7 +12358,7 @@
       "summary": null,
       "id": "portal-ec7a817dd7ae",
       "firstSeen": "2026-12-04T09:03:22+05:30",
-      "lastSeen": "2026-12-26T14:29:17+05:30"
+      "lastSeen": "2026-12-27T14:50:46+05:30"
     },
     {
       "org": "Genpact",
@@ -12648,110 +12648,9 @@
       "id": "portal-ae94c68590cf",
       "firstSeen": "2026-11-28T16:19:59+05:30",
       "lastSeen": "2026-12-16T03:33:55+05:30"
-    },
-    {
-      "org": "DP World",
-      "post": "Management Trainee - People Generalist - Global Service Centre",
-      "title": "Management Trainee - People Generalist - Global Service Centre",
-      "sector": "private",
-      "track": "private",
-      "eligibility": "Fresher programme by its title — years of experience not stated in the listing",
-      "experienceText": "not stated",
-      "experienceMinYears": 0.0,
-      "experienceSource": "title",
-      "experienceNote": "Fresher programme by its title — years of experience not stated in the listing",
-      "checkedVia": null,
-      "pay": null,
-      "payLakh": null,
-      "payMinLakh": null,
-      "payMaxLakh": null,
-      "payStated": false,
-      "trust": "verified",
-      "trustWhy": "dp world",
-      "website": null,
-      "checked": false,
-      "locations": [
-        "Navi Mumbai",
-        "India"
-      ],
-      "link": "https://www.foundit.in/job/management-trainee-people-generalist-global-service-centre-dp-world-navi-mumbai-india-69929878",
-      "source": "Foundit",
-      "sourceType": "portal",
-      "fit": 60,
-      "fitWhy": [
-        "role: management trainee",
-        "MBA eligible",
-        "private",
-        "pay not listed",
-        "verified employer",
-        "fresher programme by title"
-      ],
-      "status": "open",
-      "postedAt": "2026-11-26",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "curated": false,
-      "kind": "portal",
-      "summary": null,
-      "id": "portal-084617f13573",
-      "firstSeen": "2026-11-26T16:56:39+05:30",
-      "lastSeen": "2026-12-16T19:13:47+05:30"
-    },
-    {
-      "org": "The Muthoot Group",
-      "post": "Management Trainee",
-      "title": "Management Trainee",
-      "sector": "private",
-      "track": "private",
-      "eligibility": "Fresher OK — the listing says entry level",
-      "experienceText": "entry level",
-      "experienceMinYears": 0.0,
-      "experienceSource": "listing",
-      "experienceNote": "Fresher OK — the listing says entry level",
-      "checkedVia": "page",
-      "pay": null,
-      "payLakh": null,
-      "payMinLakh": null,
-      "payMaxLakh": null,
-      "payStated": false,
-      "trust": "verified",
-      "trustWhy": "muthoot",
-      "website": null,
-      "checked": true,
-      "locations": [
-        "Bengaluru",
-        "Karnataka",
-        "India"
-      ],
-      "link": "https://in.linkedin.com/jobs/view/management-trainee-at-the-muthoot-group-4494963671",
-      "source": "LinkedIn",
-      "sourceType": "portal",
-      "fit": 80,
-      "fitWhy": [
-        "role: management trainee",
-        "MBA eligible",
-        "private",
-        "South / all-India",
-        "pay not listed",
-        "verified employer",
-        "fresher OK",
-        "listing opened and checked"
-      ],
-      "status": "open",
-      "postedAt": "2026-11-25",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "curated": false,
-      "kind": "portal",
-      "summary": "This job is provided by apna.co Key responsibilitiesDrive gold loan business acquisition and achieve assigned business targets. Support customer sourcing, lead generation, field activities, and business development. Manage customer relationships and ensure quality customer service. Drive collection follow-ups, overdue",
-      "id": "portal-4be3f151b5cd",
-      "firstSeen": "2026-11-26T16:56:39+05:30",
-      "lastSeen": "2026-12-02T01:21:14+05:30"
     }
   ],
-  "portalAt": "2026-12-26T14:29:17+05:30",
+  "portalAt": "2026-12-27T14:50:46+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -12787,22 +12686,22 @@
     {
       "name": "Foundit",
       "ok": true,
-      "fetched": 314,
+      "fetched": 316,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 314
+      "scanned": 316
     },
     {
       "name": "Unstop",
       "ok": true,
-      "fetched": 345,
+      "fetched": 341,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 345
+      "scanned": 341
     },
     {
       "name": "LinkedIn",
