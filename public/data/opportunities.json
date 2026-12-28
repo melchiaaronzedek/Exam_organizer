@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-12-27T14:50:45+05:30",
+  "discoveredAt": "2026-12-28T15:46:58+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,55 @@
     }
   ],
   "discovered": [
+    {
+      "id": "a09361111925b45b",
+      "org": "NICL",
+      "post": "NICL AO Mains Exam Date , Check Shift Timing and Schedule 321 Administrative Officer - Bankersadda",
+      "title": "NICL AO Mains Exam Date 2026 Out, Check Shift Timing and Schedule for 321 Administrative Officer Post - Bankersadda",
+      "track": "general",
+      "sector": "insurance",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WR2dZNndHQTQ5LU5ISkJCVkF6cHB5QlVQbGRWcmFXZVBodkZUQUwyeGM1YTliMEVmMEJqazVBSUc0eWUzWEU0X0M4czc5eXNrZW4ydGQ3NVMxdVgtblhDLWVJMA?oc=5",
+      "source": "News · administrative officer",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: administrative officer",
+        "insurance"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-10",
+      "firstSeen": "2026-12-28T15:46:58+05:30",
+      "curated": false
+    },
+    {
+      "id": "35b66948c48a339c",
+      "org": "IGNCA Consultant",
+      "post": "IGNCA Consultant – Apply Offline",
+      "title": "IGNCA Consultant Recruitment 2026 – Apply Offline",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/ignca-consultant-senior-engineer-recruitment-2026-3094485",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: consultant"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-28",
+      "firstSeen": "2026-12-28T15:46:58+05:30",
+      "curated": false
+    },
     {
       "id": "0cd94ec05ea97b46",
       "org": "IBPS",
@@ -11282,54 +11331,6 @@
       "publishedAt": "2026-10-29",
       "firstSeen": "2026-11-01T15:08:44+05:30",
       "curated": false
-    },
-    {
-      "id": "26d34d9cdf627c22",
-      "org": "Bharathiar",
-      "post": "Bharathiar University Public Relations Officer – Apply Offline",
-      "title": "Bharathiar University Public Relations Officer Recruitment 2026 – Apply Offline",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/bharathiar-university-public-relations-officer-recruitment-2026-3077647",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-11-01",
-      "firstSeen": "2026-11-01T15:08:44+05:30",
-      "curated": false
-    },
-    {
-      "id": "030b516f1da81637",
-      "org": "MMMUT",
-      "post": "MMMUT – Apply Offline 2 Chief Executive Officer, Incubation Manager",
-      "title": "MMMUT Recruitment 2026 – Apply Offline for 2 Chief Executive Officer, Incubation Manager Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/mmmut-recruitment-2026-chief-executive-officer-incubation-manager-3077625",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-10-31",
-      "firstSeen": "2026-11-01T15:08:44+05:30",
-      "curated": false
     }
   ],
   "discoverBaseline": false,
@@ -11429,7 +11430,7 @@
       "summary": "Truva - Valuation Analyst 0 - 3 yrs 16-18 LPA Mumbai/Bangalore Posted 1 day ago Valuation Data Analytics Market Research + 1 Posted 1 day ago",
       "id": "portal-bff8fde38b29",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-27T14:50:46+05:30"
+      "lastSeen": "2026-12-28T15:47:05+05:30"
     },
     {
       "org": "Sanjay Saraf Educational Institute Pvt Ltd (SSEI)",
@@ -11670,7 +11671,7 @@
       "summary": null,
       "id": "portal-3d1bc320d151",
       "firstSeen": "2026-12-26T14:29:17+05:30",
-      "lastSeen": "2026-12-27T14:50:46+05:30"
+      "lastSeen": "2026-12-28T15:47:05+05:30"
     },
     {
       "org": "jobin & jismi oracle netsuite solution provider partner suitecommerce expert vr",
@@ -11718,7 +11719,7 @@
       "summary": null,
       "id": "portal-fb63a5240e42",
       "firstSeen": "2026-12-25T14:57:06+05:30",
-      "lastSeen": "2026-12-27T14:50:46+05:30"
+      "lastSeen": "2026-12-28T15:47:05+05:30"
     },
     {
       "org": "wipro",
@@ -11767,7 +11768,7 @@
       "summary": "Wipro is hiring for the Role of Management Trainee! Responsibilities of the Candidate: Support consulting, design, engineering, and operations initiatives for client digital transformation needs. Collaborate with cross-functional teams to deliver structured business solutions. Assist in project tracking,",
       "id": "portal-cb90026775b5",
       "firstSeen": "2026-12-22T14:58:56+05:30",
-      "lastSeen": "2026-12-27T14:50:46+05:30"
+      "lastSeen": "2026-12-28T15:47:05+05:30"
     },
     {
       "org": "DBS Bank",
@@ -11863,7 +11864,7 @@
       "summary": "Wipro is hiring for the Role of Management Trainee! Responsibilities of the Candidate: Support cash management and operational transformation initiatives. Assist cross-functional teams with analysis, documentation, and process tracking. Coordinate with internal stakeholders to meet operational and client targets. <l",
       "id": "portal-b67088bfe289",
       "firstSeen": "2026-12-21T15:03:24+05:30",
-      "lastSeen": "2026-12-27T14:50:46+05:30"
+      "lastSeen": "2026-12-28T15:47:05+05:30"
     },
     {
       "org": "Exide Industries Limited",
@@ -12013,7 +12014,7 @@
       "summary": null,
       "id": "portal-5ea5f57bc265",
       "firstSeen": "2026-12-14T23:27:38+05:30",
-      "lastSeen": "2026-12-27T14:50:46+05:30"
+      "lastSeen": "2026-12-28T15:47:05+05:30"
     },
     {
       "org": "nuvama group",
@@ -12650,7 +12651,7 @@
       "lastSeen": "2026-12-16T03:33:55+05:30"
     }
   ],
-  "portalAt": "2026-12-27T14:50:46+05:30",
+  "portalAt": "2026-12-28T15:47:05+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -12658,9 +12659,9 @@
       "ok": false,
       "fetched": 0,
       "errors": 3,
-      "error": "blocked (reader http 401)",
+      "error": "blocked (cloudflare: just a moment)",
       "state": "blocked",
-      "reason": "reader http 401",
+      "reason": "cloudflare: just a momen",
       "scanned": 0
     },
     {
@@ -12668,16 +12669,16 @@
       "ok": false,
       "fetched": 0,
       "errors": 2,
-      "error": "blocked (reader http 401)",
+      "error": "blocked (cloudflare: just a moment)",
       "state": "blocked",
-      "reason": "reader http 401",
+      "reason": "cloudflare: just a momen",
       "scanned": 0
     },
     {
       "name": "Naukri",
       "ok": false,
       "fetched": 0,
-      "errors": 8,
+      "errors": 3,
       "error": "blocked (recaptcha) — 406 Client Error: Not Acceptable for url: https://www.naukri",
       "state": "blocked",
       "reason": "recaptcha",
@@ -12686,22 +12687,22 @@
     {
       "name": "Foundit",
       "ok": true,
-      "fetched": 316,
+      "fetched": 318,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 316
+      "scanned": 318
     },
     {
       "name": "Unstop",
       "ok": true,
-      "fetched": 341,
+      "fetched": 338,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 341
+      "scanned": 338
     },
     {
       "name": "LinkedIn",
@@ -12737,10 +12738,10 @@
       "name": "TimesJobs",
       "ok": false,
       "fetched": 0,
-      "errors": 2,
-      "error": "blocked (reader http 401)",
+      "errors": 5,
+      "error": "blocked (listing loads client-side)",
       "state": "blocked",
-      "reason": "reader http 401",
+      "reason": "listing loads client-sid",
       "scanned": 0
     },
     {
@@ -12755,13 +12756,13 @@
     },
     {
       "name": "Freshersworld",
-      "ok": true,
-      "fetched": 120,
-      "errors": 0,
-      "error": null,
-      "state": "ok",
-      "reason": null,
-      "scanned": 120
+      "ok": false,
+      "fetched": 0,
+      "errors": 6,
+      "error": "blocked (http 403)",
+      "state": "blocked",
+      "reason": "http 403",
+      "scanned": 0
     },
     {
       "name": "Adzuna",
