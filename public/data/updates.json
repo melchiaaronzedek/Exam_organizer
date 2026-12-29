@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-28T15:44:56+05:30",
+  "updatedAt": "2026-12-29T15:25:50+05:30",
   "baseline": false,
   "updates": [
     {
-      "id": "47b93a3159a70187",
+      "id": "0c049c5288a83106",
       "examId": "pfrda-grade-a-2026",
       "title": "Recruitment of Grade A (Assistant...",
-      "url": "https://www.pfrda.org.in/en/web/pfrda/w/recruitment-of-grade-a-assistant-manager-2026-information-handout-for-phase-ii",
+      "url": "http://ibpsreg.ibps.in/pfrdajul26/oecla_nov26/login.php?appid=4e5b9d7c7360448fd110dbb610d4b684",
       "source": "PFRDA careers",
       "publishedAt": null,
-      "firstSeen": "2026-12-28T15:44:56+05:30",
+      "firstSeen": "2026-12-29T15:25:50+05:30",
       "kind": "other",
       "alsoIn": 2
     },
@@ -59,7 +59,7 @@
       "firstSeen": "2026-12-27T14:49:15+05:30",
       "publisher": "PW",
       "kind": "result",
-      "alsoIn": 4
+      "alsoIn": 5
     },
     {
       "id": "bac63e9465c7c8f9",
@@ -70,6 +70,18 @@
       "publishedAt": "2026-12-26",
       "firstSeen": "2026-12-27T14:49:15+05:30",
       "publisher": "FreeJobAlert.Com",
+      "kind": "notification",
+      "alsoIn": 1
+    },
+    {
+      "id": "66d6aadedda80f4e",
+      "examId": "lic-hfl-mt-2026",
+      "title": "LIC HFL Junior Assistant Recruitment 2026 Notification Out, Apply Online for 16 Posts",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xZ280ei1wRlVES1l3bnpJZEZ6ZUVsM0p3Y21mcGN1YlZRVXpqcHR3dVIxTmJvWDV4N1JPNGRMN1ZMeGFWYlUxeDg4UWxLSmU5OVRXZDhodnNPb3dtamg4bA?oc=5",
+      "source": "LIC HFL news (Google News)",
+      "publishedAt": "2026-12-26",
+      "firstSeen": "2026-12-29T15:25:50+05:30",
+      "publisher": "Career Power",
       "kind": "notification",
       "alsoIn": 1
     },
@@ -199,7 +211,7 @@
       "firstSeen": "2026-12-24T14:43:36+05:30",
       "publisher": "Jagran Josh",
       "kind": "answer-key",
-      "alsoIn": 7
+      "alsoIn": 9
     },
     {
       "id": "e10a32f54cf6d2d6",
@@ -234,7 +246,7 @@
       "firstSeen": "2026-12-21T15:01:10+05:30",
       "publisher": "India Today",
       "kind": "answer-key",
-      "alsoIn": 9
+      "alsoIn": 10
     },
     {
       "id": "d2706d764cca0680",
@@ -634,7 +646,7 @@
       "firstSeen": "2026-12-14T23:25:37+05:30",
       "publisher": "Hindustan Times",
       "kind": "admit-card",
-      "alsoIn": 11
+      "alsoIn": 12
     },
     {
       "id": "9eb0522259ce7ddd",
@@ -790,7 +802,7 @@
       "firstSeen": "2026-12-13T22:03:44+05:30",
       "publisher": "The Times of India",
       "kind": "admit-card",
-      "alsoIn": 16
+      "alsoIn": 17
     },
     {
       "id": "2434971a0cb1b434",
@@ -814,7 +826,7 @@
       "firstSeen": "2026-12-13T22:03:44+05:30",
       "publisher": "Jagran Josh",
       "kind": "admit-card",
-      "alsoIn": 17
+      "alsoIn": 18
     },
     {
       "id": "0e6625a459f9e817",
@@ -1188,7 +1200,7 @@
       "firstSeen": "2026-12-14T23:25:37+05:30",
       "publisher": "Jagran Josh",
       "kind": "notification",
-      "alsoIn": 12
+      "alsoIn": 13
     },
     {
       "id": "c0c50f6fe42823ae",
@@ -1251,6 +1263,18 @@
       "alsoIn": 1
     },
     {
+      "id": "142ab90d1c991d82",
+      "examId": "cwc-am-general-2026",
+      "title": "CWC Admit Card 2026 Out, Download AM and JE Call Letter",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90R2VCY1RyX0cwWUkxZDEtcXFVbHBGTlh3Y2NxamRxRzRzdjdJRHd5WnVlcGs1SExobWhvZzYxZ0YtZTJfZG9ObUoybTFUbko5emNHZmdVYmdGLWlHNnBSVw?oc=5",
+      "source": "CWC news (Google News)",
+      "publishedAt": "2026-12-12",
+      "firstSeen": "2026-12-29T15:25:50+05:30",
+      "publisher": "Career Power",
+      "kind": "admit-card",
+      "alsoIn": 1
+    },
+    {
       "id": "da9f42fc0f5c9712",
       "examId": "upsc-epfo-apfc-2026",
       "title": "UPSC EPFO Admit Card 2026 Out, Check APFC Call Letter and Hall Ticket PDF",
@@ -1284,7 +1308,7 @@
       "firstSeen": "2026-12-12T00:05:46+05:30",
       "publisher": "Moneycontrol.com",
       "kind": "admit-card",
-      "alsoIn": 19
+      "alsoIn": 20
     },
     {
       "id": "259cf6edb63f634e",
@@ -1296,7 +1320,7 @@
       "firstSeen": "2026-12-12T00:05:46+05:30",
       "publisher": "The Times of India",
       "kind": "admit-card",
-      "alsoIn": 16
+      "alsoIn": 17
     },
     {
       "id": "14a4d29ce7277def",
@@ -1464,7 +1488,7 @@
       "firstSeen": "2026-12-09T20:52:43+05:30",
       "publisher": "Education Times",
       "kind": "exam-date",
-      "alsoIn": 5
+      "alsoIn": 6
     },
     {
       "id": "a7440171766b4f16",
@@ -1536,7 +1560,7 @@
       "firstSeen": "2026-12-09T20:52:43+05:30",
       "publisher": "Education Times",
       "kind": "result",
-      "alsoIn": 5
+      "alsoIn": 6
     },
     {
       "id": "08eee5ec3858a411",
@@ -1724,7 +1748,7 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "PW",
       "kind": "result",
-      "alsoIn": 25
+      "alsoIn": 26
     },
     {
       "id": "5b6a2f3852de0200",
@@ -2432,7 +2456,7 @@
       "firstSeen": "2026-11-12T15:40:06+05:30",
       "publisher": "Education Times",
       "kind": "result",
-      "alsoIn": 11
+      "alsoIn": 12
     },
     {
       "id": "faa0987318d8aa74",
@@ -2540,7 +2564,7 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "Hindustan Times",
       "kind": "result",
-      "alsoIn": 25
+      "alsoIn": 26
     },
     {
       "id": "77c410fd88914dc6",
@@ -2588,7 +2612,7 @@
       "firstSeen": "2026-11-11T15:17:10+05:30",
       "publisher": "Career Power",
       "kind": "notification",
-      "alsoIn": 42
+      "alsoIn": 43
     },
     {
       "id": "e59cba7045e0a07c",
@@ -2648,7 +2672,7 @@
       "firstSeen": "2026-11-10T15:47:33+05:30",
       "publisher": "Education Times",
       "kind": "admit-card",
-      "alsoIn": 177
+      "alsoIn": 182
     },
     {
       "id": "ebc9090c35be358f",
@@ -2660,7 +2684,7 @@
       "firstSeen": "2026-11-10T15:47:33+05:30",
       "publisher": "NDTV Profit",
       "kind": "admit-card",
-      "alsoIn": 18
+      "alsoIn": 19
     },
     {
       "id": "580045898f513c7d",
@@ -2684,7 +2708,7 @@
       "firstSeen": "2026-11-10T15:47:33+05:30",
       "publisher": "India Today",
       "kind": "admit-card",
-      "alsoIn": 15
+      "alsoIn": 16
     },
     {
       "id": "12790e09d8a3afc7",
@@ -2936,7 +2960,7 @@
       "firstSeen": "2026-11-07T14:39:36+05:30",
       "publisher": "College Mentor",
       "kind": "answer-key",
-      "alsoIn": 16
+      "alsoIn": 17
     },
     {
       "id": "bd548f66b21a09a9",
@@ -2984,7 +3008,7 @@
       "firstSeen": "2026-11-05T15:17:19+05:30",
       "publisher": "The Times of India",
       "kind": "answer-key",
-      "alsoIn": 82
+      "alsoIn": 85
     },
     {
       "id": "937f4a42e9d47e46",
@@ -3032,7 +3056,7 @@
       "firstSeen": "2026-11-05T15:17:19+05:30",
       "publisher": "Education Times",
       "kind": "answer-key",
-      "alsoIn": 27
+      "alsoIn": 28
     },
     {
       "id": "1167ab9a721d953e",
@@ -3056,7 +3080,7 @@
       "firstSeen": "2026-11-15T15:18:27+05:30",
       "publisher": "Jagran Josh",
       "kind": "answer-key",
-      "alsoIn": 29
+      "alsoIn": 30
     },
     {
       "id": "f36e2628e88e958e",
@@ -3548,7 +3572,7 @@
       "firstSeen": "2026-10-31T14:15:56+05:30",
       "publisher": "Jagran Josh",
       "kind": "notification",
-      "alsoIn": 35
+      "alsoIn": 36
     },
     {
       "id": "cd131c7f3cbf09be",
@@ -3644,18 +3668,6 @@
       "firstSeen": "2026-11-04T15:15:32+05:30",
       "publisher": "Adda247",
       "kind": "exam-date",
-      "alsoIn": 1
-    },
-    {
-      "id": "1d6e7f15a2e3a21d",
-      "examId": "appsc-group1-2026",
-      "title": "APPSC Group-1 Application Deadline Extended: Candidates Can Apply Till November 9",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSjJSMldTc2k2azFtUkY0SlV1Z3MwWEQ3NUJyZ3RGRWdZXzhfeGhQMjVTVmN0RVVwVG44VEk2cFFubDdVRUY2YTBBb0hfNVNXdWtJTng3SmZtRlRQTEhmU1hqdHctSDlyUXdfRHl1UGwxREc4T2s2V2NoMTZDWlVoenpCQVluaG82N2N2eTNPQVNXRG0yeUwxUXh4SGZ1TFA3bzB5SWlzT3dKNGZVdDFKVWoyRjFEUWxxQk5Kd1JCVmJjNzU5QWVTTzJrNThtLU1jNmNuaWpQN2Vjdw?oc=5",
-      "source": "APPSC news (Google News)",
-      "publishedAt": "2026-10-29",
-      "firstSeen": "2026-10-29T14:20:10+05:30",
-      "publisher": "Sakshi Education",
-      "kind": "notification",
       "alsoIn": 1
     }
   ]
