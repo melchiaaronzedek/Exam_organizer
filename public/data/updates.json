@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-29T15:25:50+05:30",
+  "updatedAt": "2026-12-30T15:16:19+05:30",
   "baseline": false,
   "updates": [
     {
-      "id": "0c049c5288a83106",
+      "id": "47b93a3159a70187",
       "examId": "pfrda-grade-a-2026",
       "title": "Recruitment of Grade A (Assistant...",
-      "url": "http://ibpsreg.ibps.in/pfrdajul26/oecla_nov26/login.php?appid=4e5b9d7c7360448fd110dbb610d4b684",
+      "url": "https://www.pfrda.org.in/en/web/pfrda/w/recruitment-of-grade-a-assistant-manager-2026-information-handout-for-phase-ii",
       "source": "PFRDA careers",
       "publishedAt": null,
-      "firstSeen": "2026-12-29T15:25:50+05:30",
+      "firstSeen": "2026-12-30T15:16:19+05:30",
       "kind": "other",
       "alsoIn": 2
     },
@@ -59,7 +59,7 @@
       "firstSeen": "2026-12-27T14:49:15+05:30",
       "publisher": "PW",
       "kind": "result",
-      "alsoIn": 5
+      "alsoIn": 6
     },
     {
       "id": "bac63e9465c7c8f9",
@@ -211,7 +211,7 @@
       "firstSeen": "2026-12-24T14:43:36+05:30",
       "publisher": "Jagran Josh",
       "kind": "answer-key",
-      "alsoIn": 9
+      "alsoIn": 11
     },
     {
       "id": "e10a32f54cf6d2d6",
@@ -223,6 +223,18 @@
       "firstSeen": "2026-12-22T14:56:36+05:30",
       "publisher": "PW",
       "kind": "cut-off",
+      "alsoIn": 1
+    },
+    {
+      "id": "fce7e62f5886914b",
+      "examId": "iocl-marketing-officer-2026",
+      "title": "IOCL Director Recruitment 2026 – Apply Online",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY18zdzB5eC1CMWVqSHR4TFE5SE5Zd2M0amtoMmJFLUREbktLN19yNmVZdml1aHdnQ1djRjN4QmZFUTV5RDhDWVZXczBaU2Y2ZmgxczJzcUh0NV95RnhGWS0zZFV6eEFyZWUzRjF2enFJbzhrTkhSajZZTWdaWWx6NVZRRi1KZlBUaHBhT0VDSQ?oc=5",
+      "source": "IOCL news (Google News)",
+      "publishedAt": "2026-12-22",
+      "firstSeen": "2026-12-30T15:16:19+05:30",
+      "publisher": "FreeJobAlert.Com",
+      "kind": "notification",
       "alsoIn": 1
     },
     {
@@ -246,7 +258,7 @@
       "firstSeen": "2026-12-21T15:01:10+05:30",
       "publisher": "India Today",
       "kind": "answer-key",
-      "alsoIn": 10
+      "alsoIn": 11
     },
     {
       "id": "d2706d764cca0680",
@@ -424,6 +436,18 @@
       "alsoIn": 1
     },
     {
+      "id": "970e0fce75d7b593",
+      "examId": "iocl-marketing-officer-2026",
+      "title": "IOCL Recruitment 2026: 34 Vacancies, Apply Online",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORzQ3ak9waVY0SWh3dGllYXVSbnlxQnE5V2toR3RsR3BLZWtTSGRVQllaQW1KRmhzQWZ6ZWJuVmlSbE1iSnFONVJQcjZjaTBBMDcxYldGTzJ2UXUxcTE5dmdFWWVPSTlnQUNjMXY3bEdUcXg5SzlkMWZUeVp1Y3hNUmk0OW1FcjM1RDR2aQ?oc=5",
+      "source": "IOCL news (Google News)",
+      "publishedAt": "2026-12-18",
+      "firstSeen": "2026-12-30T15:16:19+05:30",
+      "publisher": "FreeJobAlert.Com",
+      "kind": "notification",
+      "alsoIn": 1
+    },
+    {
       "id": "85e0bc1a5957900c",
       "examId": "uiic-ao-2026",
       "title": "UIIC Assistant Recruitment 2027 Notification, 500 Vacancies Expected",
@@ -565,6 +589,18 @@
       "alsoIn": 1
     },
     {
+      "id": "f7e1278a53fe5271",
+      "examId": "ssc-cgl-2026",
+      "title": "SSC CGL Tier 2 Exam Date 2026, Check Tier 2 Exam Schedule and Shift Timings",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fQWZMb3d5TlVMRWFQdE5nbFZSMEpsSGd5WVdUdVVyeUNtZU54Sm0zNjFDUUE2UzF0bVNzTWtQNG9NUmdEcEt2U25Wa19JRHp2V1VaU1NKbXQtbWdiRzF0RFFCN3hBN1pWSUpuZnBB?oc=5",
+      "source": "SSC news (Google News)",
+      "publishedAt": "2026-12-16",
+      "firstSeen": "2026-12-30T15:16:19+05:30",
+      "publisher": "Adda247",
+      "kind": "exam-date",
+      "alsoIn": 1
+    },
+    {
       "id": "21ae788213ae43be",
       "examId": "appsc-group1-2026",
       "title": "APPSC CCE Prelims Result 2026 Out at appsc.gov.in, Download Cut Off & Mains Exam Schedule",
@@ -646,7 +682,7 @@
       "firstSeen": "2026-12-14T23:25:37+05:30",
       "publisher": "Hindustan Times",
       "kind": "admit-card",
-      "alsoIn": 12
+      "alsoIn": 13
     },
     {
       "id": "9eb0522259ce7ddd",
@@ -802,7 +838,7 @@
       "firstSeen": "2026-12-13T22:03:44+05:30",
       "publisher": "The Times of India",
       "kind": "admit-card",
-      "alsoIn": 17
+      "alsoIn": 18
     },
     {
       "id": "2434971a0cb1b434",
@@ -826,7 +862,7 @@
       "firstSeen": "2026-12-13T22:03:44+05:30",
       "publisher": "Jagran Josh",
       "kind": "admit-card",
-      "alsoIn": 18
+      "alsoIn": 19
     },
     {
       "id": "0e6625a459f9e817",
@@ -1200,7 +1236,7 @@
       "firstSeen": "2026-12-14T23:25:37+05:30",
       "publisher": "Jagran Josh",
       "kind": "notification",
-      "alsoIn": 13
+      "alsoIn": 14
     },
     {
       "id": "c0c50f6fe42823ae",
@@ -1308,7 +1344,7 @@
       "firstSeen": "2026-12-12T00:05:46+05:30",
       "publisher": "Moneycontrol.com",
       "kind": "admit-card",
-      "alsoIn": 20
+      "alsoIn": 21
     },
     {
       "id": "259cf6edb63f634e",
@@ -1320,7 +1356,7 @@
       "firstSeen": "2026-12-12T00:05:46+05:30",
       "publisher": "The Times of India",
       "kind": "admit-card",
-      "alsoIn": 17
+      "alsoIn": 18
     },
     {
       "id": "14a4d29ce7277def",
@@ -1488,7 +1524,7 @@
       "firstSeen": "2026-12-09T20:52:43+05:30",
       "publisher": "Education Times",
       "kind": "exam-date",
-      "alsoIn": 6
+      "alsoIn": 7
     },
     {
       "id": "a7440171766b4f16",
@@ -1560,7 +1596,7 @@
       "firstSeen": "2026-12-09T20:52:43+05:30",
       "publisher": "Education Times",
       "kind": "result",
-      "alsoIn": 6
+      "alsoIn": 7
     },
     {
       "id": "08eee5ec3858a411",
@@ -1748,7 +1784,7 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "PW",
       "kind": "result",
-      "alsoIn": 26
+      "alsoIn": 27
     },
     {
       "id": "5b6a2f3852de0200",
@@ -1830,6 +1866,18 @@
       "source": "IOCL news (Google News)",
       "publishedAt": "2026-12-01",
       "firstSeen": "2026-12-21T15:01:10+05:30",
+      "publisher": "FreeJobAlert.Com",
+      "kind": "notification",
+      "alsoIn": 1
+    },
+    {
+      "id": "a5a939659d3919c7",
+      "examId": "iocl-marketing-officer-2026",
+      "title": "IOCL Recruitment 2026 – Apply Online for 20 Trade & Technician Apprentice Posts",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSUV1WGZPUmtpMWI2V2hZRDFiMF9xWElWVU45LTVfdXdpQ0V0S2JLMmVWUXVkNGxRSGw4dDd1a0Y2NE1RZXc2WjUwVm90TGxSUmx4dnd5T29OdF9GNzJOMTlTY3BfSkI0TkNHUnZGV1hTUmFjeWJ2c1dJWW0xRGpvdUhRUm5xTE5BeDU5Xw?oc=5",
+      "source": "IOCL news (Google News)",
+      "publishedAt": "2026-12-01",
+      "firstSeen": "2026-12-30T15:16:19+05:30",
       "publisher": "FreeJobAlert.Com",
       "kind": "notification",
       "alsoIn": 1
@@ -2456,7 +2504,7 @@
       "firstSeen": "2026-11-12T15:40:06+05:30",
       "publisher": "Education Times",
       "kind": "result",
-      "alsoIn": 12
+      "alsoIn": 13
     },
     {
       "id": "faa0987318d8aa74",
@@ -2564,7 +2612,7 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "Hindustan Times",
       "kind": "result",
-      "alsoIn": 26
+      "alsoIn": 27
     },
     {
       "id": "77c410fd88914dc6",
@@ -2612,7 +2660,7 @@
       "firstSeen": "2026-11-11T15:17:10+05:30",
       "publisher": "Career Power",
       "kind": "notification",
-      "alsoIn": 43
+      "alsoIn": 44
     },
     {
       "id": "e59cba7045e0a07c",
@@ -2672,7 +2720,7 @@
       "firstSeen": "2026-11-10T15:47:33+05:30",
       "publisher": "Education Times",
       "kind": "admit-card",
-      "alsoIn": 182
+      "alsoIn": 187
     },
     {
       "id": "ebc9090c35be358f",
@@ -2684,7 +2732,7 @@
       "firstSeen": "2026-11-10T15:47:33+05:30",
       "publisher": "NDTV Profit",
       "kind": "admit-card",
-      "alsoIn": 19
+      "alsoIn": 20
     },
     {
       "id": "580045898f513c7d",
@@ -2960,7 +3008,7 @@
       "firstSeen": "2026-11-07T14:39:36+05:30",
       "publisher": "College Mentor",
       "kind": "answer-key",
-      "alsoIn": 17
+      "alsoIn": 18
     },
     {
       "id": "bd548f66b21a09a9",
@@ -3008,7 +3056,7 @@
       "firstSeen": "2026-11-05T15:17:19+05:30",
       "publisher": "The Times of India",
       "kind": "answer-key",
-      "alsoIn": 85
+      "alsoIn": 88
     },
     {
       "id": "937f4a42e9d47e46",
@@ -3056,7 +3104,7 @@
       "firstSeen": "2026-11-05T15:17:19+05:30",
       "publisher": "Education Times",
       "kind": "answer-key",
-      "alsoIn": 28
+      "alsoIn": 29
     },
     {
       "id": "1167ab9a721d953e",
@@ -3080,7 +3128,7 @@
       "firstSeen": "2026-11-15T15:18:27+05:30",
       "publisher": "Jagran Josh",
       "kind": "answer-key",
-      "alsoIn": 30
+      "alsoIn": 31
     },
     {
       "id": "f36e2628e88e958e",
@@ -3464,7 +3512,7 @@
       "firstSeen": "2026-11-03T15:26:47+05:30",
       "publisher": "Jagran Josh",
       "kind": "exam-date",
-      "alsoIn": 60
+      "alsoIn": 61
     },
     {
       "id": "8632c69031c36bde",
@@ -3572,7 +3620,7 @@
       "firstSeen": "2026-10-31T14:15:56+05:30",
       "publisher": "Jagran Josh",
       "kind": "notification",
-      "alsoIn": 36
+      "alsoIn": 37
     },
     {
       "id": "cd131c7f3cbf09be",
@@ -3632,42 +3680,6 @@
       "firstSeen": "2026-11-01T15:06:45+05:30",
       "publisher": "Adda247",
       "kind": "notification",
-      "alsoIn": 1
-    },
-    {
-      "id": "30f39e29e8827fcb",
-      "examId": "ssc-cgl-2026",
-      "title": "SSC CGL Tier 1 Answer Key 2026 Soon at ssc.gov.in: Check Expected Release Date Here",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcTVfeHkzY0JWRWJURENnQVdVQ0tZdnFyN3hiYWJZdzExbGVzaGxfOHh5SnhTaUR4V1otNGFMSThjWjRoemhjMkZmZEF5NFRTZE96MXVKaFBFb2VZNmY3a3VBTlFCb1ZheUgxc19pSUJRMGdnUDZHdmlrQ0VHMV80QkFWMlNrTnNPMjMtZzd4NThGdm4yeTN0bVRfTy02SlBsUlhjUWZ2SW1jSExVcVdZNnJxeno5TW9fRmFnOXBTeFc5YzRHS044d0RPRXBhSk9SeXFJSjh3?oc=5",
-      "source": "SSC news (Google News)",
-      "publishedAt": "2026-10-30",
-      "firstSeen": "2026-10-31T14:15:56+05:30",
-      "publisher": "Shiksha.com",
-      "kind": "answer-key",
-      "alsoIn": 1
-    },
-    {
-      "id": "a76bc157b9d439e8",
-      "examId": "ssc-cgl-2026",
-      "title": "SSC CGL Tier 1 Answer Key 2026: Release Date, Download Link",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbUpqSklyM0pLRmd1SGRNY3JBUVRtWk1Va0JmbzBZZDZ5RVc0aGFaNWU4X3NlZVY2Z0xlNTNBTlctQmtYY0hGT3o4ZDdiSlJ2NC1TWHZFNzZfazBUbkdEelpGWEg5bGNzQXZDclEtaWlPMmc5SGpwNGRqZHIyOXhEWklKbnZ6T2kzZVE?oc=5",
-      "source": "SSC news (Google News)",
-      "publishedAt": "2026-10-30",
-      "firstSeen": "2026-10-31T14:15:56+05:30",
-      "publisher": "PW",
-      "kind": "answer-key",
-      "alsoIn": 1
-    },
-    {
-      "id": "f7e1278a53fe5271",
-      "examId": "ssc-cgl-2026",
-      "title": "SSC CGL Tier 2 Exam Date 2026, Check Tier 2 Exam Schedule and Shift Timings",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fQWZMb3d5TlVMRWFQdE5nbFZSMEpsSGd5WVdUdVVyeUNtZU54Sm0zNjFDUUE2UzF0bVNzTWtQNG9NUmdEcEt2U25Wa19JRHp2V1VaU1NKbXQtbWdiRzF0RFFCN3hBN1pWSUpuZnBB?oc=5",
-      "source": "SSC news (Google News)",
-      "publishedAt": "2026-10-30",
-      "firstSeen": "2026-11-04T15:15:32+05:30",
-      "publisher": "Adda247",
-      "kind": "exam-date",
       "alsoIn": 1
     }
   ]

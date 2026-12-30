@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-12-29T15:27:55+05:30",
+  "discoveredAt": "2026-12-30T15:18:21+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,127 @@
     }
   ],
   "discovered": [
+    {
+      "id": "504ece1aab0c9465",
+      "org": "Oriental",
+      "post": "Oriental Insurance Announces 596 Officer ; Applications Open Until January 12 - Sakshi Education",
+      "title": "Oriental Insurance Announces 596 Officer Vacancies; Applications Open Until January 12 - Sakshi Education",
+      "track": "general",
+      "sector": "insurance",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcmJJNENFNkZHTzZGUUU2LXFjOVB5ZzhrbFA5elZBaWQzLVlwUk8yLXBDTDVETkpWaHJJSzREUE9FS0hmNHlzRW54a2R6U0Rmc0JqbVh3aEJLRDhrUURucHhwaFdmWVl3MEY2QXlKd3NxZ0hRTmFDY0Z6WDNZTXFIOWQ0X2EwU2FmdjZaUE5VUWpDak9VM252RTkyUDR4dGt3aF80a2ZZdmpyaWxrc0lCV0FtZG90QV9oSllaYUFRLTZEZ2RSNzdidmZxcFVfYnhkWEdkSFpR?oc=5",
+      "source": "News · administrative officer",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: officer",
+        "insurance"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-29",
+      "firstSeen": "2026-12-30T15:18:21+05:30",
+      "curated": false
+    },
+    {
+      "id": "c5d8c7185dd475a3",
+      "org": "GSDMA District Project Officer",
+      "post": "GSDMA District Project Officer – Apply Offline",
+      "title": "GSDMA District Project Officer Recruitment 2026 – Apply Offline",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/gsdma-district-project-officer-dpo-recruitment-2026-3095188",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-30",
+      "firstSeen": "2026-12-30T15:18:21+05:30",
+      "curated": false
+    },
+    {
+      "id": "b1bcde63d1470482",
+      "org": "CHF CAU Medical Officer",
+      "post": "CHF CAU Medical Officer",
+      "title": "CHF CAU Medical Officer Recruitment 2026 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/chf-cau-medical-officer-recruitment-2026-3095186",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-30",
+      "firstSeen": "2026-12-30T15:18:21+05:30",
+      "curated": false
+    },
+    {
+      "id": "2f21525d70366fb2",
+      "org": "OHPC Medical Officer",
+      "post": "OHPC Medical Officer – Apply Offline",
+      "title": "OHPC Medical Officer Recruitment 2026 – Apply Offline",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/ohpc-medical-officer-recruitment-2026-3095176",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-30",
+      "firstSeen": "2026-12-30T15:18:21+05:30",
+      "curated": false
+    },
+    {
+      "id": "4e319d89e2a7ca14",
+      "org": "IIT Roorkee Project Consultant",
+      "post": "IIT Roorkee Project Consultant",
+      "title": "IIT Roorkee Project Consultant Recruitment 2026 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/iit-roorkee-project-consultant-recruitment-2026-apply-online-3095148",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: consultant"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-30",
+      "firstSeen": "2026-12-30T15:18:21+05:30",
+      "curated": false
+    },
     {
       "id": "caadd79944936117",
       "org": "OICL AO",
@@ -11212,127 +11333,6 @@
       "publishedAt": "2026-11-04",
       "firstSeen": "2026-11-04T15:17:33+05:30",
       "curated": false
-    },
-    {
-      "id": "4a7b064cf577988b",
-      "org": "ECHS Meerut",
-      "post": "ECHS Meerut – Apply Offline 2 Medical Officer, Pharmacist",
-      "title": "ECHS Meerut Recruitment 2026 – Apply Offline for 2 Medical Officer, Pharmacist Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/echs-meerut-recruitment-2026-apply-offline-for-2-medical-officer-pharmacist-posts-3078482",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-11-04",
-      "firstSeen": "2026-11-04T15:17:33+05:30",
-      "curated": false
-    },
-    {
-      "id": "0b5df34d560fe594",
-      "org": "ICAR-CMFRI",
-      "post": "ICAR-CMFRI Young Professional I",
-      "title": "ICAR-CMFRI Young Professional I Recruitment 2026 – Apply Online",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/icar-cmfri-young-professional-i-recruitment-2026-3078377",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: young professional"
-      ],
-      "status": "open",
-      "publishedAt": "2026-11-04",
-      "firstSeen": "2026-11-04T15:17:33+05:30",
-      "curated": false
-    },
-    {
-      "id": "9c0b53169fc9e2b7",
-      "org": "TMB Specialist Officer",
-      "post": "TMB Specialist Officer",
-      "title": "TMB Specialist Officer Recruitment 2026 Notification Out – Apply Online",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/tmb-recruitment-2026-law-officer-manager-3077988",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: specialist officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-11-03",
-      "firstSeen": "2026-11-03T15:28:46+05:30",
-      "curated": false
-    },
-    {
-      "id": "a3871ecc0a5e2810",
-      "org": "SCEA Maharashtra",
-      "post": "SCEA Maharashtra – Apply Offline 3 Accounts Officer and Cash Accountant, Accounts Officer",
-      "title": "SCEA Maharashtra Recruitment 2026 – Apply Offline for 3 Accounts Officer and Cash Accountant, Accounts Officer Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/scea-maharashtra-recruitment-2026-apply-offline-for-3-accounts-officer-and-cash-accountant-accounts-officer-posts-3078096",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-11-03",
-      "firstSeen": "2026-11-03T15:28:46+05:30",
-      "curated": false
-    },
-    {
-      "id": "a61c8782b3b62816",
-      "org": "NPC",
-      "post": "NPC Training Officer – Training Business Development & Programme Management",
-      "title": "NPC Training Officer – Training Business Development & Programme Management Recruitment 2026 – Apply Online",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/npc-training-officer-senior-professional-training-recruitment-2026-3078086",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 60,
-      "fitWhy": [
-        "role: officer",
-        "MBA eligible"
-      ],
-      "status": "open",
-      "publishedAt": "2026-11-03",
-      "firstSeen": "2026-11-03T15:28:46+05:30",
-      "curated": false
     }
   ],
   "discoverBaseline": false,
@@ -11432,7 +11432,7 @@
       "summary": "Truva - Valuation Analyst 0 - 3 yrs 16-18 LPA Mumbai/Bangalore Posted 1 day ago Valuation Data Analytics Market Research + 1 Posted 1 day ago",
       "id": "portal-bff8fde38b29",
       "firstSeen": "2026-12-03T06:30:59+05:30",
-      "lastSeen": "2026-12-29T15:28:01+05:30"
+      "lastSeen": "2026-12-30T15:18:26+05:30"
     },
     {
       "org": "Sanjay Saraf Educational Institute Pvt Ltd (SSEI)",
@@ -11580,6 +11580,57 @@
       "lastSeen": "2026-12-24T14:45:50+05:30"
     },
     {
+      "org": "Genpact",
+      "post": "SCM- Management Trainee",
+      "title": "SCM- Management Trainee",
+      "sector": "private",
+      "track": "private",
+      "eligibility": "Fresher OK — the listing says entry level",
+      "experienceText": "entry level",
+      "experienceMinYears": 0.0,
+      "experienceSource": "listing",
+      "experienceNote": "Fresher OK — the listing says entry level",
+      "checkedVia": "page",
+      "pay": null,
+      "payLakh": null,
+      "payMinLakh": null,
+      "payMaxLakh": null,
+      "payStated": false,
+      "trust": "verified",
+      "trustWhy": "genpact",
+      "website": null,
+      "checked": true,
+      "locations": [
+        "Noida",
+        "Uttar Pradesh",
+        "India"
+      ],
+      "link": "https://in.linkedin.com/jobs/view/scm-management-trainee-at-genpact-4507057395",
+      "source": "LinkedIn",
+      "sourceType": "portal",
+      "fit": 70,
+      "fitWhy": [
+        "role: management trainee",
+        "MBA eligible",
+        "private",
+        "pay not listed",
+        "verified employer",
+        "fresher OK",
+        "listing opened and checked"
+      ],
+      "status": "open",
+      "postedAt": "2026-12-29",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "curated": false,
+      "kind": "portal",
+      "summary": "Ready to shape the future of work? At Genpact, we don’t just adapt to change—we drive it. AI and digital innovation are redefining industries, and we’re leading the charge. Genpact’s AI Gigafactory, our industry-first accelerator, is an example of how we’re scaling advanced technology solutions to help global",
+      "id": "portal-3a8b4aac7325",
+      "firstSeen": "2026-12-30T15:18:26+05:30",
+      "lastSeen": "2026-12-30T15:18:26+05:30"
+    },
+    {
       "org": "Aditya Birla Group Corp",
       "post": "Sales Trainee - Chennai",
       "title": "Sales Trainee - Chennai",
@@ -11721,7 +11772,7 @@
       "summary": "Wipro is hiring for the Role of Management Trainee! Responsibilities of the Candidate: Support consulting, design, engineering, and operations initiatives for client digital transformation needs. Collaborate with cross-functional teams to deliver structured business solutions. Assist in project tracking,",
       "id": "portal-cb90026775b5",
       "firstSeen": "2026-12-22T14:58:56+05:30",
-      "lastSeen": "2026-12-29T15:28:01+05:30"
+      "lastSeen": "2026-12-30T15:18:26+05:30"
     },
     {
       "org": "DBS Bank",
@@ -11817,7 +11868,7 @@
       "summary": "Wipro is hiring for the Role of Management Trainee! Responsibilities of the Candidate: Support cash management and operational transformation initiatives. Assist cross-functional teams with analysis, documentation, and process tracking. Coordinate with internal stakeholders to meet operational and client targets. <l",
       "id": "portal-b67088bfe289",
       "firstSeen": "2026-12-21T15:03:24+05:30",
-      "lastSeen": "2026-12-29T15:28:01+05:30"
+      "lastSeen": "2026-12-30T15:18:26+05:30"
     },
     {
       "org": "Exide Industries Limited",
@@ -11967,7 +12018,7 @@
       "summary": null,
       "id": "portal-5ea5f57bc265",
       "firstSeen": "2026-12-14T23:27:38+05:30",
-      "lastSeen": "2026-12-29T15:28:01+05:30"
+      "lastSeen": "2026-12-30T15:18:26+05:30"
     },
     {
       "org": "nuvama group",
@@ -12458,107 +12509,9 @@
       "id": "portal-69c99a0a7d81",
       "firstSeen": "2026-11-30T17:42:03+05:30",
       "lastSeen": "2026-12-16T03:33:55+05:30"
-    },
-    {
-      "org": "nuvama group",
-      "post": "CS Management Trainee - Compliance (Structured Products)",
-      "title": "CS Management Trainee - Compliance (Structured Products)",
-      "sector": "private",
-      "track": "private",
-      "eligibility": "Fresher programme by its title — years of experience not stated in the listing",
-      "experienceText": "not stated",
-      "experienceMinYears": 0.0,
-      "experienceSource": "title",
-      "experienceNote": "Fresher programme by its title — years of experience not stated in the listing",
-      "checkedVia": null,
-      "pay": null,
-      "payLakh": null,
-      "payMinLakh": null,
-      "payMaxLakh": null,
-      "payStated": false,
-      "trust": "verified",
-      "trustWhy": "nuvama",
-      "website": null,
-      "checked": false,
-      "locations": [
-        "Mumbai",
-        "India"
-      ],
-      "link": "https://www.foundit.in/job/cs-management-trainee-compliance-structured-products-nuvama-group-mumbai-india-69952846",
-      "source": "Foundit",
-      "sourceType": "portal",
-      "fit": 60,
-      "fitWhy": [
-        "role: management trainee",
-        "MBA eligible",
-        "private",
-        "pay not listed",
-        "verified employer",
-        "fresher programme by title"
-      ],
-      "status": "open",
-      "postedAt": "2026-11-28",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "curated": false,
-      "kind": "portal",
-      "summary": null,
-      "id": "portal-8e0e80cff24d",
-      "firstSeen": "2026-11-29T16:26:08+05:30",
-      "lastSeen": "2026-12-07T17:30:47+05:30"
-    },
-    {
-      "org": "nuvama group",
-      "post": "Management Trainee - Quant Research",
-      "title": "Management Trainee - Quant Research",
-      "sector": "private",
-      "track": "private",
-      "eligibility": "Fresher programme by its title — years of experience not stated in the listing",
-      "experienceText": "not stated",
-      "experienceMinYears": 0.0,
-      "experienceSource": "title",
-      "experienceNote": "Fresher programme by its title — years of experience not stated in the listing",
-      "checkedVia": null,
-      "pay": null,
-      "payLakh": null,
-      "payMinLakh": null,
-      "payMaxLakh": null,
-      "payStated": false,
-      "trust": "verified",
-      "trustWhy": "nuvama",
-      "website": null,
-      "checked": false,
-      "locations": [
-        "Mumbai",
-        "India"
-      ],
-      "link": "https://www.foundit.in/job/management-trainee-quant-research-nuvama-group-mumbai-india-69987121",
-      "source": "Foundit",
-      "sourceType": "portal",
-      "fit": 60,
-      "fitWhy": [
-        "role: management trainee",
-        "MBA eligible",
-        "private",
-        "pay not listed",
-        "verified employer",
-        "fresher programme by title"
-      ],
-      "status": "open",
-      "postedAt": "2026-11-28",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "curated": false,
-      "kind": "portal",
-      "summary": null,
-      "id": "portal-faea68c5f7a2",
-      "firstSeen": "2026-11-29T16:26:08+05:30",
-      "lastSeen": "2026-12-02T01:21:14+05:30"
     }
   ],
-  "portalAt": "2026-12-29T15:28:01+05:30",
+  "portalAt": "2026-12-30T15:18:26+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -12573,13 +12526,13 @@
     },
     {
       "name": "Glassdoor",
-      "ok": true,
-      "fetched": 60,
-      "errors": 0,
-      "error": null,
-      "state": "ok",
-      "reason": null,
-      "scanned": 60
+      "ok": false,
+      "fetched": 0,
+      "errors": 2,
+      "error": "blocked (cloudflare: just a moment)",
+      "state": "blocked",
+      "reason": "cloudflare: just a momen",
+      "scanned": 0
     },
     {
       "name": "Naukri",
@@ -12594,32 +12547,32 @@
     {
       "name": "Foundit",
       "ok": true,
-      "fetched": 322,
+      "fetched": 320,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 322
+      "scanned": 320
     },
     {
       "name": "Unstop",
       "ok": true,
-      "fetched": 344,
+      "fetched": 328,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 344
+      "scanned": 328
     },
     {
       "name": "LinkedIn",
       "ok": true,
-      "fetched": 100,
-      "errors": 0,
-      "error": null,
-      "state": "ok",
-      "reason": null,
-      "scanned": 100
+      "fetched": 30,
+      "errors": 7,
+      "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
+      "state": "partial",
+      "reason": "some queries failed",
+      "scanned": 30
     },
     {
       "name": "Internshala",
@@ -12645,7 +12598,7 @@
       "name": "TimesJobs",
       "ok": false,
       "fetched": 0,
-      "errors": 4,
+      "errors": 8,
       "error": "blocked (listing loads client-side)",
       "state": "blocked",
       "reason": "listing loads client-sid",
@@ -12656,9 +12609,9 @@
       "ok": false,
       "fetched": 0,
       "errors": 6,
-      "error": "404 Client Error: Not Found for url: https://www.shine.com/job-search/leadership-program-mba-jobs",
+      "error": "403 Client Error: Forbidden for url: https://www.shine.com/job-search/leadership-program-mba-jobs",
       "state": "error",
-      "reason": "http 404",
+      "reason": "http 403",
       "scanned": 0
     },
     {
