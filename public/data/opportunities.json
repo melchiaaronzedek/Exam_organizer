@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-12-30T15:18:21+05:30",
+  "discoveredAt": "2026-12-31T15:19:18+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,128 @@
     }
   ],
   "discovered": [
+    {
+      "id": "2996f41a1376217a",
+      "org": "IBPS",
+      "post": "IBPS Increased to 1,109: IBPS SO Wise - PW",
+      "title": "IBPS Vacancy 2026 Increased to 1,109: IBPS SO Post Wise Vacancy - PW",
+      "track": "marketing",
+      "sector": "bank",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DNDhwM1Nuc0VLWFh1T2k2d3MybDZJdUZlVG5lNW50Zm1Qdko3ME95V3RUU3FxWjBaMUdOdnpKQ2x0REo5SkNra3p2RjVaZ1NaaU01eTEzUDdXdDh3SlE?oc=5",
+      "source": "News · marketing officer PSU",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: marketing",
+        "bank"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-28",
+      "firstSeen": "2026-12-31T15:19:18+05:30",
+      "curated": false
+    },
+    {
+      "id": "f591f211f07b9f2d",
+      "org": "SBI",
+      "post": "SBI : Bank Selects 1,501 Probationary Officers, Plans to Hire 17,000 Employees in FY27 - Sakshi Education",
+      "title": "SBI Recruitment 2026: Bank Selects 1,501 Probationary Officers, Plans to Hire 17,000 Employees in FY27 - Sakshi Education",
+      "track": "general",
+      "sector": "bank",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVFEwdGo4ZE4tbktXekNtXzRGbC02b19KLUtCa09zdmZxUmk0M0ROTUVINEJRT281MFJmTVAyNV83NTRKTHdfNDduR1FpZ3BDT0RXR2Itdl9DMVhxUEhDdmduYi1hcU1memFoendpMnp3cWNDUXEtT21DVGVxREVCckhCbURzeG41ZmR6QzRJdkplbGJ2RXlZUVk2YURSQTBIcmlZT0Q5em5naFUtSDAzLVowbU1kRjlNVmVMQ3BHSk53NXlMVlFPSG9MWQ?oc=5",
+      "source": "News · probationary officer",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: probationary officer",
+        "bank"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-30",
+      "firstSeen": "2026-12-31T15:19:18+05:30",
+      "curated": false
+    },
+    {
+      "id": "7d28f3f9f5b828be",
+      "org": "OPTCL",
+      "post": "OPTCL – 229 MT, JMT, JMOT and More - FreeJobAlert.Com",
+      "title": "OPTCL Recruitment 2027 – Apply Online for 229 MT, JMT, JMOT and More Posts - FreeJobAlert.Com",
+      "track": "marketing",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYkMyUmZVVUlXcHRkS3BUTVNhOFJKNmkyOXd4bC1IWExFc3dlQkpQMUFKX3cwMVprOE5NZktNTlZBcGVYeEh6TTJnLWE5S3dOcExKVHM1c3JFMDFuQTN5TnZOOEhLSGhFb3ZudGhaMUNkazhiRjQ4VXZqSE1fWW53V056Q2FIZTI5dEszYW0tYUU0YVlzTW9VS05HSDNXbnBqY2QyQm5IZjk3ZXVLM2lDUUg2d1FWd00?oc=5",
+      "source": "News · executive trainee MBA PSU",
+      "sourceType": "news",
+      "fit": 40,
+      "fitWhy": [
+        "role: marketing"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-28",
+      "firstSeen": "2026-12-31T15:19:18+05:30",
+      "curated": false
+    },
+    {
+      "id": "22f43b1d075a4132",
+      "org": "MGPGIDS Consultant cum Registrar",
+      "post": "MGPGIDS Consultant cum Registrar – Apply Offline",
+      "title": "MGPGIDS Consultant cum Registrar Recruitment 2026 – Apply Offline",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/mgpgids-consultant-cum-registrar-recruitment-2026-3095554",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: consultant"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-31",
+      "firstSeen": "2026-12-31T15:19:18+05:30",
+      "curated": false
+    },
+    {
+      "id": "e0a74b28c5718bb0",
+      "org": "ICAR-CICR",
+      "post": "ICAR-CICR Young Professional I",
+      "title": "ICAR-CICR Young Professional I Recruitment 2026 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/icar-cicr-recruitment-2026-young-professional-i-yp-i-3095534",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: young professional"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-31",
+      "firstSeen": "2026-12-31T15:19:18+05:30",
+      "curated": false
+    },
     {
       "id": "504ece1aab0c9465",
       "org": "Oriental",
@@ -11212,127 +11334,6 @@
       "publishedAt": "2026-11-05",
       "firstSeen": "2026-11-05T15:19:20+05:30",
       "curated": false
-    },
-    {
-      "id": "d3ebc5c5f0d860ff",
-      "org": "IIT",
-      "post": "IIT Kanpur Project Executive Officer (Research and Development)",
-      "title": "IIT Kanpur Project Executive Officer (Research and Development) Recruitment 2026 – Apply Online",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/iit-kanpur-project-executive-officer-research-recruitment-2026-3078840",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-11-05",
-      "firstSeen": "2026-11-05T15:19:20+05:30",
-      "curated": false
-    },
-    {
-      "id": "a52505f332e42caf",
-      "org": "CSIR-IIIM",
-      "post": "CSIR-IIIM Administrative Officer – - FreeJobAlert.Com",
-      "title": "CSIR-IIIM Administrative Officer Recruitment 2026 – Apply Online - FreeJobAlert.Com",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdEdVajJ1U1F5cWNHZVpzb1M4S05LUm5GOWQ2VXY5RG1OaDlQNk5UaUNoRlFYQmZYallGWEw4aXFpeEtObHBmOUlPbTNwY0VLOGFRQ3NPeG9zbkVfX0hOblhkb2RwbWFnY3FWMWx3dW40ZWZxbHpLa1MwVUpjZmRzOTg1amVTSTM3WjlzQXNlWWhHbW95MENEYmVRdw?oc=5",
-      "source": "News · administrative officer",
-      "sourceType": "news",
-      "fit": 40,
-      "fitWhy": [
-        "role: administrative officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-11-03",
-      "firstSeen": "2026-11-04T15:17:33+05:30",
-      "curated": false
-    },
-    {
-      "id": "8b1cf0e119b3701d",
-      "org": "SBI Bank Security Officer",
-      "post": "SBI Bank Security Officer 60 - Bankersadda",
-      "title": "SBI Bank Security Officer Recruitment 2026 Notification OUT for 60 Posts - Bankersadda",
-      "track": "general",
-      "sector": "bank",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fVzdTTkpSZV8wSUZHbVdMUm1BbDhvek45eDJXTUJBV0NXbEpscUxpSzY5R284MFp0RWM4bUpaLXg5a3dHVzcwWkJZMlE3SDByS3VPY1JOYWdOOFNSODlrQUR6eTVKVmo5eExZdkJWNHo0amw1bmpfN1VUcw?oc=5",
-      "source": "News · grade A regulator",
-      "sourceType": "news",
-      "fit": 55,
-      "fitWhy": [
-        "role: officer",
-        "bank"
-      ],
-      "status": "open",
-      "publishedAt": "2026-11-03",
-      "firstSeen": "2026-11-04T15:17:33+05:30",
-      "curated": false
-    },
-    {
-      "id": "eeb7c37d946a386e",
-      "org": "ECHS Missamari",
-      "post": "ECHS Missamari – Apply Offline 2 Medical Officer, Nursing Assistant",
-      "title": "ECHS Missamari Recruitment 2026 – Apply Offline for 2 Medical Officer, Nursing Assistant Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/echs-missamari-recruitment-2026-apply-offline-for-2-medical-officer-nursing-assistant-posts-3078496",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-11-04",
-      "firstSeen": "2026-11-04T15:17:33+05:30",
-      "curated": false
-    },
-    {
-      "id": "ff71bb01fd1ccb6e",
-      "org": "ICAR CMFRI Young Professional I",
-      "post": "ICAR CMFRI Young Professional I",
-      "title": "ICAR CMFRI Young Professional I Recruitment 2026 – Apply Online",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/icar-cmfri-young-professional-i-recruitment-2026-3078492",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: young professional"
-      ],
-      "status": "open",
-      "publishedAt": "2026-11-04",
-      "firstSeen": "2026-11-04T15:17:33+05:30",
-      "curated": false
     }
   ],
   "discoverBaseline": false,
@@ -11581,6 +11582,56 @@
     },
     {
       "org": "Genpact",
+      "post": "MDM - Management Trainee / Assistant Manager",
+      "title": "MDM - Management Trainee / Assistant Manager",
+      "sector": "private",
+      "track": "private",
+      "eligibility": "Fresher OK — the listing says entry level",
+      "experienceText": "entry level",
+      "experienceMinYears": 0.0,
+      "experienceSource": "listing",
+      "experienceNote": "Fresher OK — the listing says entry level",
+      "checkedVia": null,
+      "pay": null,
+      "payLakh": null,
+      "payMinLakh": null,
+      "payMaxLakh": null,
+      "payStated": false,
+      "trust": "verified",
+      "trustWhy": "genpact",
+      "website": null,
+      "checked": false,
+      "locations": [
+        "Noida",
+        "Uttar Pradesh",
+        "India"
+      ],
+      "link": "https://in.linkedin.com/jobs/view/mdm-management-trainee-assistant-manager-at-genpact-4507011749",
+      "source": "LinkedIn",
+      "sourceType": "portal",
+      "fit": 70,
+      "fitWhy": [
+        "role: management trainee",
+        "MBA eligible",
+        "private",
+        "pay not listed",
+        "verified employer",
+        "fresher OK"
+      ],
+      "status": "open",
+      "postedAt": "2026-12-29",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "curated": false,
+      "kind": "portal",
+      "summary": null,
+      "id": "portal-307242b1d0c8",
+      "firstSeen": "2026-12-31T15:19:28+05:30",
+      "lastSeen": "2026-12-31T15:19:28+05:30"
+    },
+    {
+      "org": "Genpact",
       "post": "SCM- Management Trainee",
       "title": "SCM- Management Trainee",
       "sector": "private",
@@ -11628,7 +11679,7 @@
       "summary": "Ready to shape the future of work? At Genpact, we don’t just adapt to change—we drive it. AI and digital innovation are redefining industries, and we’re leading the charge. Genpact’s AI Gigafactory, our industry-first accelerator, is an example of how we’re scaling advanced technology solutions to help global",
       "id": "portal-3a8b4aac7325",
       "firstSeen": "2026-12-30T15:18:26+05:30",
-      "lastSeen": "2026-12-30T15:18:26+05:30"
+      "lastSeen": "2026-12-31T15:19:28+05:30"
     },
     {
       "org": "Aditya Birla Group Corp",
@@ -11772,7 +11823,7 @@
       "summary": "Wipro is hiring for the Role of Management Trainee! Responsibilities of the Candidate: Support consulting, design, engineering, and operations initiatives for client digital transformation needs. Collaborate with cross-functional teams to deliver structured business solutions. Assist in project tracking,",
       "id": "portal-cb90026775b5",
       "firstSeen": "2026-12-22T14:58:56+05:30",
-      "lastSeen": "2026-12-30T15:18:26+05:30"
+      "lastSeen": "2026-12-31T15:19:28+05:30"
     },
     {
       "org": "DBS Bank",
@@ -11868,7 +11919,7 @@
       "summary": "Wipro is hiring for the Role of Management Trainee! Responsibilities of the Candidate: Support cash management and operational transformation initiatives. Assist cross-functional teams with analysis, documentation, and process tracking. Coordinate with internal stakeholders to meet operational and client targets. <l",
       "id": "portal-b67088bfe289",
       "firstSeen": "2026-12-21T15:03:24+05:30",
-      "lastSeen": "2026-12-30T15:18:26+05:30"
+      "lastSeen": "2026-12-31T15:19:28+05:30"
     },
     {
       "org": "Exide Industries Limited",
@@ -12018,7 +12069,7 @@
       "summary": null,
       "id": "portal-5ea5f57bc265",
       "firstSeen": "2026-12-14T23:27:38+05:30",
-      "lastSeen": "2026-12-30T15:18:26+05:30"
+      "lastSeen": "2026-12-31T15:19:28+05:30"
     },
     {
       "org": "nuvama group",
@@ -12415,103 +12466,9 @@
       "id": "portal-c2dca6e2fe4c",
       "firstSeen": "2026-12-04T09:03:22+05:30",
       "lastSeen": "2026-12-05T16:37:49+05:30"
-    },
-    {
-      "org": "NLC India Limited",
-      "post": "Graduate Executive Trainee",
-      "title": "Graduate Executive Trainee",
-      "sector": "private",
-      "track": "private",
-      "eligibility": "Fresher programme by its title — years of experience not stated in the listing",
-      "experienceText": "not stated",
-      "experienceMinYears": 0.0,
-      "experienceSource": "title",
-      "experienceNote": "Fresher programme by its title — years of experience not stated in the listing",
-      "checkedVia": null,
-      "pay": null,
-      "payLakh": null,
-      "payMinLakh": null,
-      "payMaxLakh": null,
-      "payStated": false,
-      "trust": "verified",
-      "trustWhy": "nlc",
-      "website": null,
-      "checked": false,
-      "locations": [
-        "Cuddalore"
-      ],
-      "link": "https://unstop.com/jobs/graduate-executive-trainee-nlc-india-limited-1829973",
-      "source": "Unstop",
-      "sourceType": "portal",
-      "fit": 55,
-      "fitWhy": [
-        "role: executive trainee",
-        "graduate eligible",
-        "private",
-        "pay not listed",
-        "verified employer",
-        "fresher programme by title"
-      ],
-      "status": "closed",
-      "postedAt": null,
-      "applyCloses": "2026-12-17",
-      "examDate": null,
-      "examDateType": "tba",
-      "curated": false,
-      "kind": "portal",
-      "summary": "NLC India Limited is hiring for the role of Graduate Executive Trainee (GET)! Responsibilities of the Candidate: Undergo one year of training as a Graduate Executive Trainee. Work in assigned areas such as Thermal Power Stations, Mines and Allied Services, Renewable Energy Projects and Planning, or Services and",
-      "id": "portal-ba2de918d571",
-      "firstSeen": "2026-11-30T17:42:03+05:30",
-      "lastSeen": "2026-12-16T19:13:47+05:30"
-    },
-    {
-      "org": "Aditya Birla Capital",
-      "post": "Sales Trainee - Collections - Retail Telecollections - Chandigarh",
-      "title": "Sales Trainee - Collections - Retail Telecollections - Chandigarh",
-      "sector": "private",
-      "track": "private",
-      "eligibility": "Fresher OK — the listing says 0 to 4 Yrs",
-      "experienceText": "0 to 4 Yrs",
-      "experienceMinYears": 0.0,
-      "experienceSource": "listing",
-      "experienceNote": "Fresher OK — the listing says 0 to 4 Yrs",
-      "checkedVia": null,
-      "pay": null,
-      "payLakh": null,
-      "payMinLakh": null,
-      "payMaxLakh": null,
-      "payStated": false,
-      "trust": "verified",
-      "trustWhy": "aditya birla",
-      "website": null,
-      "checked": false,
-      "locations": [
-        "Chandigarh"
-      ],
-      "link": "https://www.shine.com/jobs/sales-trainee-collections-retail-telecollections-chandigarh/aditya-birla-capital/20166792",
-      "source": "Shine",
-      "sourceType": "portal",
-      "fit": 10,
-      "fitWhy": [
-        "private",
-        "pay not listed",
-        "verified employer",
-        "fresher OK"
-      ],
-      "status": "open",
-      "postedAt": null,
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "curated": false,
-      "kind": "portal",
-      "summary": null,
-      "id": "portal-69c99a0a7d81",
-      "firstSeen": "2026-11-30T17:42:03+05:30",
-      "lastSeen": "2026-12-16T03:33:55+05:30"
     }
   ],
-  "portalAt": "2026-12-30T15:18:26+05:30",
+  "portalAt": "2026-12-31T15:19:28+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -12526,13 +12483,13 @@
     },
     {
       "name": "Glassdoor",
-      "ok": false,
-      "fetched": 0,
-      "errors": 2,
-      "error": "blocked (cloudflare: just a moment)",
-      "state": "blocked",
-      "reason": "cloudflare: just a momen",
-      "scanned": 0
+      "ok": true,
+      "fetched": 60,
+      "errors": 0,
+      "error": null,
+      "state": "ok",
+      "reason": null,
+      "scanned": 60
     },
     {
       "name": "Naukri",
@@ -12557,12 +12514,12 @@
     {
       "name": "Unstop",
       "ok": true,
-      "fetched": 328,
+      "fetched": 336,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 328
+      "scanned": 336
     },
     {
       "name": "LinkedIn",
@@ -12598,7 +12555,7 @@
       "name": "TimesJobs",
       "ok": false,
       "fetched": 0,
-      "errors": 8,
+      "errors": 3,
       "error": "blocked (listing loads client-side)",
       "state": "blocked",
       "reason": "listing loads client-sid",

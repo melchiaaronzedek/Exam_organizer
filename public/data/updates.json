@@ -1,17 +1,29 @@
 {
-  "updatedAt": "2026-12-30T15:16:19+05:30",
+  "updatedAt": "2026-12-31T15:17:21+05:30",
   "baseline": false,
   "updates": [
     {
-      "id": "47b93a3159a70187",
+      "id": "0c049c5288a83106",
       "examId": "pfrda-grade-a-2026",
       "title": "Recruitment of Grade A (Assistant...",
-      "url": "https://www.pfrda.org.in/en/web/pfrda/w/recruitment-of-grade-a-assistant-manager-2026-information-handout-for-phase-ii",
+      "url": "http://ibpsreg.ibps.in/pfrdajul26/oecla_nov26/login.php?appid=4e5b9d7c7360448fd110dbb610d4b684",
       "source": "PFRDA careers",
       "publishedAt": null,
-      "firstSeen": "2026-12-30T15:16:19+05:30",
+      "firstSeen": "2026-12-31T15:17:21+05:30",
       "kind": "other",
       "alsoIn": 2
+    },
+    {
+      "id": "e916ccc8b5cd6cef",
+      "examId": "appsc-group1-2026",
+      "title": "APPSC Exam Calendar 2027 Out For Various Posts, Check Exam Schedule",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xdXBVdjViLXlmaFQxd19ET1NkVUsxNXZIcHhTNWd1aGN3R2RLVXJUYjdkSmZydkJTWnpUSnVDbE5CNG9TbFlZLUptSjQwaGVLRTZMMUVhYWlnZVJRVlpWZVhraEhsRk52cm9FeDRrb1N5ZG9TNm54cVNR?oc=5",
+      "source": "APPSC news (Google News)",
+      "publishedAt": "2026-12-30",
+      "firstSeen": "2026-12-31T15:17:21+05:30",
+      "publisher": "Adda247",
+      "kind": "exam-date",
+      "alsoIn": 1
     },
     {
       "id": "9465663f8cf8a803",
@@ -59,7 +71,7 @@
       "firstSeen": "2026-12-27T14:49:15+05:30",
       "publisher": "PW",
       "kind": "result",
-      "alsoIn": 6
+      "alsoIn": 7
     },
     {
       "id": "bac63e9465c7c8f9",
@@ -211,7 +223,7 @@
       "firstSeen": "2026-12-24T14:43:36+05:30",
       "publisher": "Jagran Josh",
       "kind": "answer-key",
-      "alsoIn": 11
+      "alsoIn": 13
     },
     {
       "id": "e10a32f54cf6d2d6",
@@ -232,7 +244,7 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY18zdzB5eC1CMWVqSHR4TFE5SE5Zd2M0amtoMmJFLUREbktLN19yNmVZdml1aHdnQ1djRjN4QmZFUTV5RDhDWVZXczBaU2Y2ZmgxczJzcUh0NV95RnhGWS0zZFV6eEFyZWUzRjF2enFJbzhrTkhSajZZTWdaWWx6NVZRRi1KZlBUaHBhT0VDSQ?oc=5",
       "source": "IOCL news (Google News)",
       "publishedAt": "2026-12-22",
-      "firstSeen": "2026-12-30T15:16:19+05:30",
+      "firstSeen": "2026-12-31T15:17:21+05:30",
       "publisher": "FreeJobAlert.Com",
       "kind": "notification",
       "alsoIn": 1
@@ -258,7 +270,7 @@
       "firstSeen": "2026-12-21T15:01:10+05:30",
       "publisher": "India Today",
       "kind": "answer-key",
-      "alsoIn": 11
+      "alsoIn": 12
     },
     {
       "id": "d2706d764cca0680",
@@ -682,7 +694,7 @@
       "firstSeen": "2026-12-14T23:25:37+05:30",
       "publisher": "Hindustan Times",
       "kind": "admit-card",
-      "alsoIn": 13
+      "alsoIn": 14
     },
     {
       "id": "9eb0522259ce7ddd",
@@ -838,7 +850,7 @@
       "firstSeen": "2026-12-13T22:03:44+05:30",
       "publisher": "The Times of India",
       "kind": "admit-card",
-      "alsoIn": 18
+      "alsoIn": 19
     },
     {
       "id": "2434971a0cb1b434",
@@ -862,7 +874,7 @@
       "firstSeen": "2026-12-13T22:03:44+05:30",
       "publisher": "Jagran Josh",
       "kind": "admit-card",
-      "alsoIn": 19
+      "alsoIn": 20
     },
     {
       "id": "0e6625a459f9e817",
@@ -1236,7 +1248,7 @@
       "firstSeen": "2026-12-14T23:25:37+05:30",
       "publisher": "Jagran Josh",
       "kind": "notification",
-      "alsoIn": 14
+      "alsoIn": 15
     },
     {
       "id": "c0c50f6fe42823ae",
@@ -1344,7 +1356,7 @@
       "firstSeen": "2026-12-12T00:05:46+05:30",
       "publisher": "Moneycontrol.com",
       "kind": "admit-card",
-      "alsoIn": 21
+      "alsoIn": 22
     },
     {
       "id": "259cf6edb63f634e",
@@ -1356,7 +1368,7 @@
       "firstSeen": "2026-12-12T00:05:46+05:30",
       "publisher": "The Times of India",
       "kind": "admit-card",
-      "alsoIn": 18
+      "alsoIn": 19
     },
     {
       "id": "14a4d29ce7277def",
@@ -1524,7 +1536,7 @@
       "firstSeen": "2026-12-09T20:52:43+05:30",
       "publisher": "Education Times",
       "kind": "exam-date",
-      "alsoIn": 7
+      "alsoIn": 8
     },
     {
       "id": "a7440171766b4f16",
@@ -1596,7 +1608,7 @@
       "firstSeen": "2026-12-09T20:52:43+05:30",
       "publisher": "Education Times",
       "kind": "result",
-      "alsoIn": 7
+      "alsoIn": 8
     },
     {
       "id": "08eee5ec3858a411",
@@ -1784,7 +1796,7 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "PW",
       "kind": "result",
-      "alsoIn": 27
+      "alsoIn": 28
     },
     {
       "id": "5b6a2f3852de0200",
@@ -1964,6 +1976,18 @@
       "firstSeen": "2026-12-12T00:05:46+05:30",
       "publisher": "PW",
       "kind": "admit-card",
+      "alsoIn": 1
+    },
+    {
+      "id": "cd131c7f3cbf09be",
+      "examId": "concor-mt-2026",
+      "title": "CONCOR Exam Date 2026 Out for 77 Management Trainee and Assistant Officer Posts",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSdWd5SUFCN29ObVJrSmNlMUdoQlJfMGZzQW5QaWxycUpiMWhVaFlqY09ISmRTczM0MDZnZ0dCR1p1ek1veU1ZUVZUWEd6cnBfNGJvTlRkMzhhOU5kWlZNd2laMA?oc=5",
+      "source": "CONCOR news (Google News)",
+      "publishedAt": "2026-11-26",
+      "firstSeen": "2026-12-31T15:17:21+05:30",
+      "publisher": "Adda247",
+      "kind": "exam-date",
       "alsoIn": 1
     },
     {
@@ -2504,7 +2528,7 @@
       "firstSeen": "2026-11-12T15:40:06+05:30",
       "publisher": "Education Times",
       "kind": "result",
-      "alsoIn": 13
+      "alsoIn": 14
     },
     {
       "id": "faa0987318d8aa74",
@@ -2612,7 +2636,7 @@
       "firstSeen": "2026-12-05T16:35:34+05:30",
       "publisher": "Hindustan Times",
       "kind": "result",
-      "alsoIn": 27
+      "alsoIn": 28
     },
     {
       "id": "77c410fd88914dc6",
@@ -2660,7 +2684,7 @@
       "firstSeen": "2026-11-11T15:17:10+05:30",
       "publisher": "Career Power",
       "kind": "notification",
-      "alsoIn": 44
+      "alsoIn": 45
     },
     {
       "id": "e59cba7045e0a07c",
@@ -2720,7 +2744,7 @@
       "firstSeen": "2026-11-10T15:47:33+05:30",
       "publisher": "Education Times",
       "kind": "admit-card",
-      "alsoIn": 187
+      "alsoIn": 191
     },
     {
       "id": "ebc9090c35be358f",
@@ -2732,7 +2756,7 @@
       "firstSeen": "2026-11-10T15:47:33+05:30",
       "publisher": "NDTV Profit",
       "kind": "admit-card",
-      "alsoIn": 20
+      "alsoIn": 21
     },
     {
       "id": "580045898f513c7d",
@@ -3008,7 +3032,7 @@
       "firstSeen": "2026-11-07T14:39:36+05:30",
       "publisher": "College Mentor",
       "kind": "answer-key",
-      "alsoIn": 18
+      "alsoIn": 19
     },
     {
       "id": "bd548f66b21a09a9",
@@ -3056,7 +3080,7 @@
       "firstSeen": "2026-11-05T15:17:19+05:30",
       "publisher": "The Times of India",
       "kind": "answer-key",
-      "alsoIn": 88
+      "alsoIn": 91
     },
     {
       "id": "937f4a42e9d47e46",
@@ -3104,7 +3128,7 @@
       "firstSeen": "2026-11-05T15:17:19+05:30",
       "publisher": "Education Times",
       "kind": "answer-key",
-      "alsoIn": 29
+      "alsoIn": 30
     },
     {
       "id": "1167ab9a721d953e",
@@ -3128,7 +3152,7 @@
       "firstSeen": "2026-11-15T15:18:27+05:30",
       "publisher": "Jagran Josh",
       "kind": "answer-key",
-      "alsoIn": 31
+      "alsoIn": 32
     },
     {
       "id": "f36e2628e88e958e",
@@ -3512,7 +3536,7 @@
       "firstSeen": "2026-11-03T15:26:47+05:30",
       "publisher": "Jagran Josh",
       "kind": "exam-date",
-      "alsoIn": 61
+      "alsoIn": 62
     },
     {
       "id": "8632c69031c36bde",
@@ -3584,102 +3608,6 @@
       "firstSeen": "2026-11-01T15:06:45+05:30",
       "publisher": "Dainik Jagran MP CG",
       "kind": "exam-date",
-      "alsoIn": 1
-    },
-    {
-      "id": "958ed5f5b0a17a6c",
-      "examId": "concor-mt-2026",
-      "title": "CONCOR Exam Date 2026 Out - Download Management Trainee and Assistant Officer CBT Exam Schedule",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMjhhNjNRMHZETVYtU0JROFdmQ0gzRmpNeWJHUkVRMGdrOWpodXIzSU1sajFvTVZTb09uZ212MDdHX1BPU0lxTTVKdy1uamZlRWNYVzZONWw0dGxDSVVsdVpaSGZmb1RldmZtZkJUZzVjUTk4RDM0RjJwbkItR1gyN3pRWQ?oc=5",
-      "source": "CONCOR news (Google News)",
-      "publishedAt": "2026-10-31",
-      "firstSeen": "2026-10-31T14:15:56+05:30",
-      "publisher": "FreeJobAlert.Com",
-      "kind": "exam-date",
-      "alsoIn": 1
-    },
-    {
-      "id": "1bb13aa5e8589c12",
-      "examId": "lic-hfl-mt-2026",
-      "title": "LIC HFL Apprentice Recruitment 2026 - Apply Online for 232 Posts",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNemtITnJ0a2pmeHZQNlBFaEF1RDU0SFlScXozTXp3MU1xNVh4c3hwQi1hR2htcWdTNjliNHY5UmZqNm5Pd1RiOWxnZzRHeVB3Wm9SeFRBUldoTXZ6a0FnTlZNT25wLUVSQkRhRzNxa0FOSzFFeW5XSFJ6cWlDYzR6Uk82LXRMRlJD?oc=5",
-      "source": "LIC HFL news (Google News)",
-      "publishedAt": "2026-10-31",
-      "firstSeen": "2026-10-31T14:15:56+05:30",
-      "publisher": "FreeJobAlert.Com",
-      "kind": "notification",
-      "alsoIn": 5
-    },
-    {
-      "id": "118898c1a703c07d",
-      "examId": "lic-hfl-mt-2026",
-      "title": "LIC HFL Recruitment 2026 : Apply Online Last Date For 232 Apprentice Vacancies, Check Direct Link Here",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONFFNa1BKXzVGbWN6U09ZZk0yaGx2dEl2elFaWW83TF83RkZwZW15VVZPdU5hTXZFX3pKX1hBNTJHTE05WHJueE5KYUtCUk5jbC1ZTUp2TnE5SVNfWnJremlXRHgzTk1aNWNtZGlvX2RfTVk1VDlRcWFSajNJYWhRd0ozYVpQUmxyMmljMjZzQjBQS2kxVDJfYk1WYW9mYXctNjNaeG9SSTVheDJBZkwwUEdMM3VRUWhsOVV4Tl9hRE1wUllvV3RzdWhRWVNWRWx0RXBVMzdPNmRSWEhvcDRBbkV3VDJSbmVo0gHoAUFVX3lxTE40UU1rUEpfNUZtY3pTT1lmTTJobHZ0SXZ6UVpZbzdMXzdGRnBlbXlVVk91TmFNdkVfekpfWEE1MkdMTTlYcm54TkphS0JSTmNsLVlNSnZOcTlJU19acmt6aVdEeDNOTVo1Y21kaW9fZF9NWTVUOVFxYVJqM0lhaFF3SjNhWlBSbHIyaWMyNnNCMFBLaTFUMl9iTVZhb2Zhdy02M1p4b1JJNWF4MkFmTDBQR0wzdVFRaGw5VXhOX2FETXBSWW9XdHN1aFFZU1ZFbHRFcFUzN082ZFJYSG9wNEFuRXdUMlJuZWg?oc=5",
-      "source": "LIC HFL news (Google News)",
-      "publishedAt": "2026-10-31",
-      "firstSeen": "2026-10-31T14:15:56+05:30",
-      "publisher": "Jagran Josh",
-      "kind": "notification",
-      "alsoIn": 37
-    },
-    {
-      "id": "cd131c7f3cbf09be",
-      "examId": "concor-mt-2026",
-      "title": "CONCOR Exam Date 2026 Out for 77 Management Trainee and Assistant Officer Posts",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSdWd5SUFCN29ObVJrSmNlMUdoQlJfMGZzQW5QaWxycUpiMWhVaFlqY09ISmRTczM0MDZnZ0dCR1p1ek1veU1ZUVZUWEd6cnBfNGJvTlRkMzhhOU5kWlZNd2laMA?oc=5",
-      "source": "CONCOR news (Google News)",
-      "publishedAt": "2026-10-31",
-      "firstSeen": "2026-11-01T15:06:45+05:30",
-      "publisher": "Adda247",
-      "kind": "exam-date",
-      "alsoIn": 1
-    },
-    {
-      "id": "5f7c3191429c5719",
-      "examId": "concor-mt-2026",
-      "title": "CONCOR Exam Date 2026 Out, Check CBT Schedule for 77 Vacancies",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPX1lUd1pXN19Qbk8xQmlXRnVnWnlhZVFvX0M1X042Q1FRbHpJTTFWUzVOVGJKTVd2S0JaTnliWE5NWVNHNUQ2T0xvOGY0WmNZdVptalRmUC10dEpLYUJB?oc=5",
-      "source": "CONCOR news (Google News)",
-      "publishedAt": "2026-10-31",
-      "firstSeen": "2026-11-01T15:06:45+05:30",
-      "publisher": "PW",
-      "kind": "exam-date",
-      "alsoIn": 1
-    },
-    {
-      "id": "0861fdd8fa0cd1d7",
-      "examId": "upsc-epfo-apfc-2026",
-      "title": "UPSC EPFO Interview Schedule 2026 OUT: APFC Dates & DV",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2cU5OaVJpWnlzRDJ2bDdYTERKbTVEUk15QXROT2lHeUU2VUp6YmpnMHZlVzdQcWVEUmpyYndYWEFOTEo4aW1hcWtzdHNQaTJ0WFhnaHhjZ0VtbWlKVWRHNGdQWF9CSW9OUmV1WkFiNA?oc=5",
-      "source": "UPSC EPFO news (Google News)",
-      "publishedAt": "2026-10-31",
-      "firstSeen": "2026-11-01T15:06:45+05:30",
-      "publisher": "PW",
-      "kind": "interview",
-      "alsoIn": 1
-    },
-    {
-      "id": "1efd969067081252",
-      "examId": "nicl-ao-2026",
-      "title": "When Will NICL AO Admit Card 2026 Be Released?",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9heHVGR2NGUXMzdTBnVzZHUk5vNFZITmZQci1rR2phS0pYd2JLRHNVV0tFdFpTTFNZenNfNV9GNFJ2NlN4c3NieXNiNTRLSm9kM2lNanJkdERmZS1sVUx1d2VTYzNIMFV5N2tnZEF0Rk16WlNCd1RLekNR?oc=5",
-      "source": "NICL news (Google News)",
-      "publishedAt": "2026-10-31",
-      "firstSeen": "2026-11-01T15:06:45+05:30",
-      "publisher": "PW",
-      "kind": "admit-card",
-      "alsoIn": 1
-    },
-    {
-      "id": "1065c1c74828c6fb",
-      "examId": "lic-hfl-mt-2026",
-      "title": "LIC HFL Apprentice Recruitment 2026 Notification Out for 232, Last To Apply 1 November",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONEhYRnNyMGdXWE9VUm9nclVESmhOMEVyYVhabUZ5dWZlQTJNWWVla3NEeDRkX3pfZmxQanNIX0MxYW9FajNqTFR3cjFKOEU4UG1WQ19vR2RlR1BoNUNzVlE5NTdWaUktNWxVVGlKODFndVZWdEo1YnNSd0VvMk1JVF9n?oc=5",
-      "source": "LIC HFL news (Google News)",
-      "publishedAt": "2026-10-31",
-      "firstSeen": "2026-11-01T15:06:45+05:30",
-      "publisher": "Adda247",
-      "kind": "notification",
       "alsoIn": 1
     }
   ]
