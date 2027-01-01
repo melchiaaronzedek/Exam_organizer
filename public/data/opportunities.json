@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2026-12-31T15:19:18+05:30",
+  "discoveredAt": "2027-01-01T15:38:15+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,154 @@
     }
   ],
   "discovered": [
+    {
+      "id": "dd0ffe9ac292a0f9",
+      "org": "Sebi",
+      "post": "Sebi Job Alert! Market Regulator Invites Applications 184 Assistant Manager - ETV Bharat",
+      "title": "Sebi Job Alert! Market Regulator Invites Applications For 184 Assistant Manager Posts - ETV Bharat",
+      "track": "general",
+      "sector": "regulator",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTURIdHN6RGxGRUR6T1VZM3Fpb3ViMmx0TlpHdWxtbXBGNnZ4a05DSTM3VWNrOExvUlZUZm1yZFlPdktQUWRFSmxqUENuak1WQTA5My01VTlkNF9QeGJodnFia0pHNnB3ZU5tWkI1cnZxcl9IWGRmdExUQlRWc0dhb3ZRNkNxZkh2R05JOFhDU0d3T0ZLSXRMTzh3Mk0tWE9yV0pqekF5WmRvRjlCaU9HbFUyb2Z0bkhoVmlZM09fN25BZnhFeDJDNnFDWlN2c0ctc0hJ0gHYAUFVX3lxTE1YdEdTS1ZWRHpiUGZTeUJ4cGUyT0lleFlVTWtINlI4NTVzS2lYRFo5TlVQSkhFNWdydk5rMVZQSU1yNVdyMGdMbFlKZkNCSUNVQ3p0S2JpbE9zZDB1cnN1MWNKb2VTeVdKc1pzZ3psWDVMWU5DTDctODZsV0NzLU9OQzZwTXc5cTBxclN1dW9taGtpTmNUU3hMTnFGU2VtWlF5NVp4bFFGSFo2UEpsZDJyZFV6VGRpSUZYa2xweHdvSmF5RGNaWVVlR244b2c5TXdEc2tPTmFaMA?oc=5",
+      "source": "News · grade A regulator",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: assistant manager",
+        "regulator"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-25",
+      "firstSeen": "2027-01-01T15:38:15+05:30",
+      "curated": false
+    },
+    {
+      "id": "25ab68f798cc32bc",
+      "org": "APPSC",
+      "post": "APPSC Social Welfare Officer Exam Date , Check Official Schedule 11 - Career Power",
+      "title": "APPSC Social Welfare Officer Exam Date 2026 Out, Check Official Schedule for 11 Vacancies - Career Power",
+      "track": "state",
+      "sector": "state",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xZFFFaGl5cTMwVTdJVmZmQWdGREF1WTduV0JMZWJRMlN3YVA2UVdsS3loQmVsa25ZYmZTQVRVdXVHYW1RNWIzVVpuZFpSRVpQdVZVd3VTS3JCMTROQ0RpSFN6b3hxVE5CRVRj?oc=5",
+      "source": "News · APPSC",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: officer",
+        "state"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-31",
+      "firstSeen": "2027-01-01T15:38:15+05:30",
+      "curated": false
+    },
+    {
+      "id": "1555a409ef673abf",
+      "org": "AIIMS New Delhi Veterinary Officer",
+      "post": "AIIMS New Delhi Veterinary Officer",
+      "title": "AIIMS New Delhi Veterinary Officer Recruitment 2027 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/aiims-new-delhi-veterinary-officer-contract-basis-recruitment-2027-3095807",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: officer"
+      ],
+      "status": "open",
+      "publishedAt": "2027-01-01",
+      "firstSeen": "2027-01-01T15:38:15+05:30",
+      "curated": false
+    },
+    {
+      "id": "ed86f9093434f7a7",
+      "org": "SIDBI",
+      "post": "SIDBI – 3 Assistant Communication Officer, Market Risk Manager and More",
+      "title": "SIDBI Recruitment 2027 – Apply Online for 3 Assistant Communication Officer, Market Risk Manager and More Posts",
+      "track": "general",
+      "sector": "regulator",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/sidbi-recruitment-2027-assistant-communication-officer-3095801",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 55,
+      "fitWhy": [
+        "role: officer",
+        "regulator"
+      ],
+      "status": "open",
+      "publishedAt": "2027-01-01",
+      "firstSeen": "2027-01-01T15:38:15+05:30",
+      "curated": false
+    },
+    {
+      "id": "7acc5b928c90708c",
+      "org": "IIT Delhi Consultant",
+      "post": "IIT Delhi Consultant",
+      "title": "IIT Delhi Consultant Recruitment 2027 – Apply Online",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/iit-delhi-consultant-type-iii-recruitment-2027-3095793",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: consultant"
+      ],
+      "status": "open",
+      "publishedAt": "2027-01-01",
+      "firstSeen": "2027-01-01T15:38:15+05:30",
+      "curated": false
+    },
+    {
+      "id": "328534b27630c219",
+      "org": "RBI Liaison Officer",
+      "post": "RBI Liaison Officer",
+      "title": "RBI Liaison Officer Recruitment 2027 – Apply Online",
+      "track": "general",
+      "sector": "regulator",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/rbi-liaison-officer-recruitment-2027-3095753",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 55,
+      "fitWhy": [
+        "role: officer",
+        "regulator"
+      ],
+      "status": "open",
+      "publishedAt": "2027-01-01",
+      "firstSeen": "2027-01-01T15:38:15+05:30",
+      "curated": false
+    },
     {
       "id": "2996f41a1376217a",
       "org": "IBPS",
@@ -11190,150 +11338,6 @@
       "publishedAt": "2026-11-06",
       "firstSeen": "2026-11-06T15:17:27+05:30",
       "curated": false
-    },
-    {
-      "id": "d614f10bbdbf33c0",
-      "org": "ICSI Assistant Young Professional",
-      "post": "ICSI Assistant Young Professional – 8",
-      "title": "ICSI Assistant Young Professional Recruitment 2026 – Apply Online for 8 Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/icsi-assistant-young-professional-recruitment-2026-3078873",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: young professional"
-      ],
-      "status": "open",
-      "publishedAt": "2026-11-05",
-      "firstSeen": "2026-11-05T15:19:20+05:30",
-      "curated": false
-    },
-    {
-      "id": "83f3271c474cbd98",
-      "org": "ICAR",
-      "post": "ICAR CMFRI Young Professional-I",
-      "title": "ICAR CMFRI Young Professional-I Recruitment 2026 – Apply Online",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/icar-cmfri-young-professional-recruitment-2026-3078864",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: young professional"
-      ],
-      "status": "open",
-      "publishedAt": "2026-11-05",
-      "firstSeen": "2026-11-05T15:19:20+05:30",
-      "curated": false
-    },
-    {
-      "id": "a36fbd98c2439041",
-      "org": "CGPDTM",
-      "post": "CGPDTM – 5 Young Professional, Consultant and More",
-      "title": "CGPDTM Recruitment 2026 – Apply Online for 5 Young Professional, Consultant and More Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/cgpdtm-recruitment-2026-young-professional-consultant-3078862",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: young professional"
-      ],
-      "status": "open",
-      "publishedAt": "2026-11-05",
-      "firstSeen": "2026-11-05T15:19:20+05:30",
-      "curated": false
-    },
-    {
-      "id": "ef7b6132157e2adc",
-      "org": "RGU",
-      "post": "RGU – 2 Internal Audit Officer, Executive Engineer",
-      "title": "RGU Recruitment 2026 – Apply Online for 2 Internal Audit Officer, Executive Engineer Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/rgu-recruitment-2026-internal-audit-officer-executive-engineer-3078859",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-11-05",
-      "firstSeen": "2026-11-05T15:19:20+05:30",
-      "curated": false
-    },
-    {
-      "id": "ec43657947f39dd0",
-      "org": "Sub-Divisional",
-      "post": "Sub-Divisional Officer, Dhule Revenue Servant – 24",
-      "title": "Sub-Divisional Officer, Dhule Revenue Servant Recruitment 2026 – Apply Online for 24 Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/sub-divisional-officer-dhule-revenue-servant-kotwal-recruitment-2026-3078853",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-11-05",
-      "firstSeen": "2026-11-05T15:19:20+05:30",
-      "curated": false
-    },
-    {
-      "id": "bc038a57326f2330",
-      "org": "ICAR-CIRCOT",
-      "post": "ICAR-CIRCOT – 16 Senior Research Fellow, Young Professional",
-      "title": "ICAR-CIRCOT Recruitment 2026 – Apply Online for 16 Senior Research Fellow, Young Professional Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/icar-circot-recruitment-2026-young-professional-senior-research-fellow-3078843",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: young professional"
-      ],
-      "status": "open",
-      "publishedAt": "2026-11-05",
-      "firstSeen": "2026-11-05T15:19:20+05:30",
-      "curated": false
     }
   ],
   "discoverBaseline": false,
@@ -11823,7 +11827,7 @@
       "summary": "Wipro is hiring for the Role of Management Trainee! Responsibilities of the Candidate: Support consulting, design, engineering, and operations initiatives for client digital transformation needs. Collaborate with cross-functional teams to deliver structured business solutions. Assist in project tracking,",
       "id": "portal-cb90026775b5",
       "firstSeen": "2026-12-22T14:58:56+05:30",
-      "lastSeen": "2026-12-31T15:19:28+05:30"
+      "lastSeen": "2027-01-01T15:38:21+05:30"
     },
     {
       "org": "DBS Bank",
@@ -11919,7 +11923,7 @@
       "summary": "Wipro is hiring for the Role of Management Trainee! Responsibilities of the Candidate: Support cash management and operational transformation initiatives. Assist cross-functional teams with analysis, documentation, and process tracking. Coordinate with internal stakeholders to meet operational and client targets. <l",
       "id": "portal-b67088bfe289",
       "firstSeen": "2026-12-21T15:03:24+05:30",
-      "lastSeen": "2026-12-31T15:19:28+05:30"
+      "lastSeen": "2027-01-01T15:38:21+05:30"
     },
     {
       "org": "Exide Industries Limited",
@@ -12069,7 +12073,7 @@
       "summary": null,
       "id": "portal-5ea5f57bc265",
       "firstSeen": "2026-12-14T23:27:38+05:30",
-      "lastSeen": "2026-12-31T15:19:28+05:30"
+      "lastSeen": "2027-01-01T15:38:21+05:30"
     },
     {
       "org": "nuvama group",
@@ -12468,7 +12472,7 @@
       "lastSeen": "2026-12-05T16:37:49+05:30"
     }
   ],
-  "portalAt": "2026-12-31T15:19:28+05:30",
+  "portalAt": "2027-01-01T15:38:21+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -12483,13 +12487,13 @@
     },
     {
       "name": "Glassdoor",
-      "ok": true,
-      "fetched": 60,
-      "errors": 0,
-      "error": null,
-      "state": "ok",
-      "reason": null,
-      "scanned": 60
+      "ok": false,
+      "fetched": 0,
+      "errors": 2,
+      "error": "blocked (cloudflare: just a moment)",
+      "state": "blocked",
+      "reason": "cloudflare: just a momen",
+      "scanned": 0
     },
     {
       "name": "Naukri",
@@ -12504,32 +12508,32 @@
     {
       "name": "Foundit",
       "ok": true,
-      "fetched": 320,
+      "fetched": 323,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 320
+      "scanned": 323
     },
     {
       "name": "Unstop",
       "ok": true,
-      "fetched": 336,
+      "fetched": 329,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 336
+      "scanned": 329
     },
     {
       "name": "LinkedIn",
       "ok": true,
-      "fetched": 30,
-      "errors": 7,
+      "fetched": 20,
+      "errors": 8,
       "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
       "state": "partial",
       "reason": "some queries failed",
-      "scanned": 30
+      "scanned": 20
     },
     {
       "name": "Internshala",
@@ -12555,7 +12559,7 @@
       "name": "TimesJobs",
       "ok": false,
       "fetched": 0,
-      "errors": 3,
+      "errors": 7,
       "error": "blocked (listing loads client-side)",
       "state": "blocked",
       "reason": "listing loads client-sid",
