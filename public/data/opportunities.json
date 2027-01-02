@@ -1,6 +1,6 @@
 {
   "curatedAt": "2026-10-14",
-  "discoveredAt": "2027-01-01T15:38:15+05:30",
+  "discoveredAt": "2027-01-02T15:03:16+05:30",
   "curated": [
     {
       "id": "cur-5cc3693d3d",
@@ -4035,6 +4035,55 @@
     }
   ],
   "discovered": [
+    {
+      "id": "1def443dc7ec3515",
+      "org": "Sebi",
+      "post": "Sebi invites applications 184 Assistant Manager - The Week",
+      "title": "Sebi invites applications for 184 Assistant Manager posts - The Week",
+      "track": "general",
+      "sector": "regulator",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSG5Nc0wxRG00RmVxb3UwRWhqcEhKUDJ3a0xHT2tidVhNVHhmUXdtM1VEbU1uSlJvakpWOFBfQUZsejdjbWlFbzVJOXBWbnFtbDFFZExxdTd2c0NiRlk2RW84VENybkZnY0tWY19EWE01Ym0xZXVJMmpBMTdRVk1pNWhwMjJ5THAwLUxQOV9iMWtZbDZEVW8tU0EyWGhHZjVENDVZb21SVHNCdmNvLVJwZHBfaEpZNjViREHSAb8BQVVfeXFMTUp6WEFhYlZNLXN2OXI1amE2NEEwZ29WdmpHU0wzTm0yei1Ub21ha05NV1Zlc0d2TS1FQ0FtczZVWHFCYWZOTnR5ZGV2ZWt3RlFXQ2RmUXRKUUxKVFBad2NUZm1RVHdIM2p1WW02MXZ1dGJrYmczMTR0RHlBRGRQWmI5d2ZVZWdRUFM5cHlSLTA1eEFSWTg0WG5BSklaVkNzZXRQX044aF9uZm9lOGxPMjFadGFPLUNNVTVBVTY2Zjg?oc=5",
+      "source": "News · grade A regulator",
+      "sourceType": "news",
+      "fit": 55,
+      "fitWhy": [
+        "role: assistant manager",
+        "regulator"
+      ],
+      "status": "open",
+      "publishedAt": "2026-12-25",
+      "firstSeen": "2027-01-02T15:03:16+05:30",
+      "curated": false
+    },
+    {
+      "id": "80db7cacd2a07f90",
+      "org": "DGE Young Professionals",
+      "post": "DGE Young Professionals – 140",
+      "title": "DGE Young Professionals Recruitment 2027 – Apply Online for 140 Posts",
+      "track": "general",
+      "sector": "",
+      "eligibility": "",
+      "applyCloses": null,
+      "examDate": null,
+      "examDateType": "tba",
+      "locations": [],
+      "link": "https://www.freejobalert.com/articles/dge-young-professionals-recruitment-2027-apply-online-for-140-posts-3096001",
+      "source": "FreeJobAlert feed",
+      "sourceType": "aggregator",
+      "fit": 40,
+      "fitWhy": [
+        "role: young professional"
+      ],
+      "status": "open",
+      "publishedAt": "2027-01-02",
+      "firstSeen": "2027-01-02T15:03:16+05:30",
+      "curated": false
+    },
     {
       "id": "dd0ffe9ac292a0f9",
       "org": "Sebi",
@@ -11290,54 +11339,6 @@
       "publishedAt": "2026-11-06",
       "firstSeen": "2026-11-06T15:17:27+05:30",
       "curated": false
-    },
-    {
-      "id": "c3564ecefc8de3fa",
-      "org": "NEDFL",
-      "post": "NEDFL Assistant Manager/Deputy Manager",
-      "title": "NEDFL Assistant Manager/Deputy Manager Recruitment 2026 – Apply Online",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/nedfl-assistant-manager-deputy-manager-recruitment-2026-apply-online-3079264",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: assistant manager"
-      ],
-      "status": "open",
-      "publishedAt": "2026-11-06",
-      "firstSeen": "2026-11-06T15:17:27+05:30",
-      "curated": false
-    },
-    {
-      "id": "9e959a570e4ad8b3",
-      "org": "WBPSC IDO",
-      "post": "WBPSC IDO - 247 Industrial Development Officer",
-      "title": "WBPSC IDO Recruitment 2026 - Apply Online for 247 Industrial Development Officer Posts",
-      "track": "general",
-      "sector": "",
-      "eligibility": "",
-      "applyCloses": null,
-      "examDate": null,
-      "examDateType": "tba",
-      "locations": [],
-      "link": "https://www.freejobalert.com/articles/wbpsc-ido-recruitment-2026-3078772",
-      "source": "FreeJobAlert feed",
-      "sourceType": "aggregator",
-      "fit": 40,
-      "fitWhy": [
-        "role: officer"
-      ],
-      "status": "open",
-      "publishedAt": "2026-11-06",
-      "firstSeen": "2026-11-06T15:17:27+05:30",
-      "curated": false
     }
   ],
   "discoverBaseline": false,
@@ -11827,7 +11828,7 @@
       "summary": "Wipro is hiring for the Role of Management Trainee! Responsibilities of the Candidate: Support consulting, design, engineering, and operations initiatives for client digital transformation needs. Collaborate with cross-functional teams to deliver structured business solutions. Assist in project tracking,",
       "id": "portal-cb90026775b5",
       "firstSeen": "2026-12-22T14:58:56+05:30",
-      "lastSeen": "2027-01-01T15:38:21+05:30"
+      "lastSeen": "2027-01-02T15:03:22+05:30"
     },
     {
       "org": "DBS Bank",
@@ -11923,7 +11924,7 @@
       "summary": "Wipro is hiring for the Role of Management Trainee! Responsibilities of the Candidate: Support cash management and operational transformation initiatives. Assist cross-functional teams with analysis, documentation, and process tracking. Coordinate with internal stakeholders to meet operational and client targets. <l",
       "id": "portal-b67088bfe289",
       "firstSeen": "2026-12-21T15:03:24+05:30",
-      "lastSeen": "2027-01-01T15:38:21+05:30"
+      "lastSeen": "2027-01-02T15:03:22+05:30"
     },
     {
       "org": "Exide Industries Limited",
@@ -12073,7 +12074,7 @@
       "summary": null,
       "id": "portal-5ea5f57bc265",
       "firstSeen": "2026-12-14T23:27:38+05:30",
-      "lastSeen": "2027-01-01T15:38:21+05:30"
+      "lastSeen": "2027-01-02T15:03:22+05:30"
     },
     {
       "org": "nuvama group",
@@ -12472,7 +12473,7 @@
       "lastSeen": "2026-12-05T16:37:49+05:30"
     }
   ],
-  "portalAt": "2027-01-01T15:38:21+05:30",
+  "portalAt": "2027-01-02T15:03:22+05:30",
   "portalBaseline": false,
   "portalStatus": [
     {
@@ -12508,42 +12509,42 @@
     {
       "name": "Foundit",
       "ok": true,
-      "fetched": 323,
+      "fetched": 321,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 323
+      "scanned": 321
     },
     {
       "name": "Unstop",
       "ok": true,
-      "fetched": 329,
+      "fetched": 324,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 329
+      "scanned": 324
     },
     {
       "name": "LinkedIn",
       "ok": true,
-      "fetched": 20,
-      "errors": 8,
+      "fetched": 50,
+      "errors": 5,
       "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
       "state": "partial",
       "reason": "some queries failed",
-      "scanned": 20
+      "scanned": 50
     },
     {
       "name": "Internshala",
       "ok": true,
-      "fetched": 360,
+      "fetched": 361,
       "errors": 0,
       "error": null,
       "state": "ok",
       "reason": null,
-      "scanned": 360
+      "scanned": 361
     },
     {
       "name": "iimjobs",
